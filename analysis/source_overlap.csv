@@ -1,9 +1,9 @@
-source,kmsec DPRK npm tracker,Socket Threat Research,FBI,CISA (joint advisory),Genians,ReversingLabs,Security Alliance (SEAL),ENKI
-kmsec DPRK npm tracker,4974,859,0,0,1,3,0,0
-Socket Threat Research,859,1191,0,0,0,0,0,0
+source,kmsec DPRK npm tracker,Socket Threat Research,FBI,CISA (joint advisory),Genians,Security Alliance (SEAL),ReversingLabs,ENKI
+kmsec DPRK npm tracker,4989,860,0,0,2,0,4,0
+Socket Threat Research,860,1196,0,0,0,0,0,0
 FBI,0,0,967,0,0,0,0,0
 CISA (joint advisory),0,0,0,720,0,0,0,0
-Genians,1,0,0,0,556,0,0,4
-ReversingLabs,3,0,0,0,0,475,1,0
-Security Alliance (SEAL),0,0,0,0,0,1,442,0
-ENKI,0,0,0,0,4,0,0,325
+Genians,2,0,0,0,656,0,0,4
+Security Alliance (SEAL),0,0,0,0,0,516,1,0
+ReversingLabs,4,0,0,0,0,1,478,0
+ENKI,0,0,0,0,4,0,0,346

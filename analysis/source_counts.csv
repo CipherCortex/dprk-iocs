@@ -1,119 +1,122 @@
 source,rows
-kmsec DPRK npm tracker,4974
-Socket Threat Research,1191
+kmsec DPRK npm tracker,4989
+Socket Threat Research,1196
 FBI,916
 CISA (joint advisory),720
-Genians,556
-ReversingLabs,475
-Security Alliance (SEAL),442
-ENKI,325
-Cisco Talos,301
+Genians,656
+Shodan (host lookup),637
+Security Alliance (SEAL),516
+ReversingLabs,478
+ENKI,346
+Recorded Future,311
+Cisco Talos,303
+Validin,255
 Kaspersky GReAT,253
-Recorded Future,249
-Validin,246
-wezard4u (Sakai),229
-ESET Research,222
-Stormshield,209
-Logpresso,207
-Proofpoint,191
-Symantec,156
+ESET Research,235
+wezard4u (Sakai),234
+Stormshield,220
+Logpresso,213
+Proofpoint,197
+GitLab Threat Intelligence,169
+Symantec,160
 U.S. Treasury OFAC,154
-AhnLab ASEC,142
-Shodan (host lookup),139
-GitLab Threat Intelligence,134
-Ransom-ISAC,129
+AhnLab ASEC,148
+Ransom-ISAC,133
 Elastic Security Labs,129
-Silent Push,122
+Silent Push,129
+Palo Alto Unit 42,123
 Volexity,122
-Palo Alto Unit 42,108
-Microsoft Threat Intelligence,90
-OpenSourceMalware,88
-Break Glass Intelligence,88
-Hunt.io,87
+Break Glass Intelligence,103
+Microsoft Threat Intelligence,102
+OpenSourceMalware,91
+Hunt.io,88
 Poly Swarm,82
+SafeDep,71
+Igloo,71
 Field Effect,70
-Igloo,66
-Bitso Quetzal,66
-SafeDep,62
+Bitso Quetzal,69
+Newton Paul,66
+Wiz,62
 Dancho Danchev,62
 Group-IB,59
-Wiz,56
+Cyfirma,58
+X post,56
 Domaintools,56
-X post,55
-Newton Paul,53
+ANY.RUN,54
 FBI IC3,51
+Moonlock,51
 Fox-IT,51
-ANY.RUN,50
-Moonlock,50
+Panther,48
 Rewterz,48
 Chollima Group,47
-Cyfirma,47
-Checkpoint,45
+Checkpoint,46
 Bitquery,44
+JPCERT/CC,42
 Kucoin,40
-Panther,39
-JPCERT/CC,39
 CrowdStrike,38
+NTT Security,38
 Quill Audits,36
+Michael Koczwara,36
+Red Asgard,33
 Piolink,33
+Jumpsec,33
 CrowdStrike (r/crowdstrike),33
-Jumpsec,31
-SOCRadar,30
+Blue Cyber,32
+SOCRadar,31
+Decryption Digest,30
 Sophos X-Ops,30
-Red Asgard,29
-NTT Security,29
 Gen Digital,28
 ESTSecurity,28
 Hive Pro,28
-Decryption Digest,27
+Zscaler ThreatLabz,27
 Netlas,27
-Blue Cyber,26
-Zscaler ThreatLabz,26
-Michael Koczwara,26
-IIJSECT,23
+Levelblue,26
+Arctic Wolf,25
+IIJSECT,24
 NVISO,22
+Hybrid Analysis,22
 Lookout,21
-Arctic Wolf,21
-Levelblue,21
-Hybrid Analysis,21
 Rekt,19
 Rapid7,19
 Huntabil,18
 Darkatlas,18
 Veracode,18
+Have IBeen Squatted,18
 Seqrite,18
 Jfrog,17
+Abstract Security,17
+Priya Patel,17
+Trend Micro,16
 Gitlab,16
-Abstract Security,16
-Have IBeen Squatted,16
-Priya Patel,16
+Jamf Threat Labs,16
 Google GTIG/Mandiant,16
 Blackpoint Cyber,15
-Jamf Threat Labs,15
+HISolutions,15
 dmpdump,14
 0x0v1,14
-HISolutions,14
+Daylight,12
+Darktrace,12
 Ossprey,12
 Mandiant,12
 Joe Security,12
-Daylight,11
-Trend Micro,11
 Ketman,11
 Nextron Systems,11
 Threat Book,11
 Isotope13,10
+SICERT,10
+Mal Beacon,10
 Threat Mon,9
-SICERT,9
 Cyber Centre,9
+Aikido,9
 ZW01f,9
-Darktrace,8
-Mal Beacon,8
-Aikido,8
+Git Guardian,8
 skybreaker,8
-Git Guardian,7
+Snyk,7
 Flashpoint,7
 Google TAG,7
+Birmingham Cyber,6
 Objective-See,6
+e Sentire,6
 Zscaler,6
 Navneet,6
 Bi Zone,6
@@ -121,9 +124,6 @@ Synaptic Security,6
 Blue Eye,6
 Humanity,5
 Invictus IR,5
-Birmingham Cyber,5
-e Sentire,5
-Snyk,5
 S2W,5
 N3mes1s,5
 Fortinet,5
@@ -131,17 +131,17 @@ Step Security,4
 Bitget,4
 Amazon,4
 Dshield,4
+Denv,4
+Vulone,4
+Expel,4
 Rakesh Krish,4
 Kandji,4
-Denv,3
+Cyber And Ramen,3
+Abnormal,3
 Security Scorecard,3
-Expel,3
 Octoprobe,3
 Wazuh,3
 AMLBot,2
-Cyber And Ramen,2
-Abnormal,2
-Vulone,2
 Open Source Malware,2
 Constella,2
 Pulsedive,2

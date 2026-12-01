@@ -1,12 +1,12 @@
 {
  "generated": "2026-12-01",
- "rows": 13929,
+ "rows": 14427,
  "leads": 968,
  "types": {
   "wallet": 1243,
   "package": 1907,
   "ipv4": 1328,
-  "host": 139,
+  "host": 637,
   "domain": 1917,
   "url": 1106,
   "email": 1741,
@@ -16,18 +16,18 @@
   "filename": 8
  },
  "clusters": {
-  "Contagious Interview": 7158,
-  "DPRK (unspecified cluster)": 354,
+  "Contagious Interview": 7334,
+  "DPRK (unspecified cluster)": 362,
   "DPRK laundering network": 146,
-  "Lazarus Group": 1409,
-  "TraderTraitor": 919,
-  "UNC1069": 457,
-  "Andariel": 558,
+  "Lazarus Group": 1434,
+  "TraderTraitor": 947,
+  "UNC1069": 535,
+  "Andariel": 563,
   "AppleJeus": 192,
-  "APT37": 242,
-  "BlueNoroff": 435,
-  "Kimsuky": 1685,
-  "Konni": 310,
+  "APT37": 256,
+  "BlueNoroff": 447,
+  "Kimsuky": 1826,
+  "Konni": 321,
   "Moonstone Sleet": 64
  },
  "unique_ipv4": 1332,
@@ -150,11 +150,11 @@
  "runs": 25,
  "free_infra": [
   [
-   "kro.kr (KR free DNS)",
+   "o-r.kr (KR free DNS)",
    23
   ],
   [
-   "o-r.kr (KR free DNS)",
+   "kro.kr (KR free DNS)",
    23
   ],
   [
@@ -174,15 +174,15 @@
    9
   ],
   [
-   "dothome.co.kr",
-   8
-  ],
-  [
    "p-e.kr (KR free DNS)",
    8
   ],
   [
    "servehttp.com (No-IP)",
+   8
+  ],
+  [
+   "dothome.co.kr",
    8
   ],
   [
@@ -260,7 +260,7 @@
   "Bybit (2025)": 56
  },
  "multi_source": 134,
- "cross_cluster": 433,
+ "cross_cluster": 462,
  "peak_months": [
   [
    "2026-10",

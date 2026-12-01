@@ -112,9 +112,21 @@ ipv4,192.200.115.226,UNC1069; Lazarus Group,ANY.RUN
 ipv4,206.217.134.34,UNC1069; Lazarus Group,ANY.RUN
 ipv4,45.77.71.42,UNC1069; Lazarus Group,ANY.RUN
 host,217.60.37.55,APT37; Konni,Shodan (host lookup) | wezard4u (Sakai)
+host,89.187.161.220,APT37; Contagious Interview,Shodan (host lookup) | Genians | Recorded Future
+host,38.110.228.112,BlueNoroff; Contagious Interview,Shodan (host lookup) | Validin | Birmingham Cyber
 host,104.168.143.111,BlueNoroff; UNC1069,Shodan (host lookup) | Validin
 host,198.54.117.242,BlueNoroff; UNC1069,Shodan (host lookup) | Darkatlas | Security Alliance (SEAL)
 host,38.146.28.177,BlueNoroff; Contagious Interview,Shodan (host lookup) | Kucoin | Recorded Future
+host,188.227.197.32,BlueNoroff; UNC1069,Shodan (host lookup) | Arctic Wolf | Security Alliance (SEAL)
+host,104.223.97.2,Contagious Interview; Lazarus Group,Shodan (host lookup) | Silent Push
+host,204.188.233.66,Contagious Interview; Lazarus Group,Shodan (host lookup) | Silent Push
+host,23.106.161.1,Contagious Interview; Lazarus Group,Shodan (host lookup) | Silent Push | Recorded Future
+host,77.247.126.189,Contagious Interview; Kimsuky; Lazarus Group,Shodan (host lookup) | Silent Push | Genians | kmsec DPRK npm tracker | Recorded Future
+host,172.86.84.38,Contagious Interview; Lazarus Group,Shodan (host lookup) | Igloo | Logpresso | Socket Threat Research
+host,144.172.86.27,Contagious Interview; Lazarus Group,Shodan (host lookup) | Igloo | Logpresso | kmsec DPRK npm tracker
+host,45.61.151.71,Contagious Interview; Lazarus Group,Shodan (host lookup) | Igloo | Socket Threat Research | kmsec DPRK npm tracker
+host,185.27.134.140,Kimsuky; Contagious Interview,Shodan (host lookup) | Genians
+host,74.50.94.175,Kimsuky; Konni,Shodan (host lookup) | Igloo | ENKI
 host,111.92.189.12,Kimsuky; Contagious Interview,Shodan (host lookup) | Genians
 host,112.175.184.4,Kimsuky; Contagious Interview,Shodan (host lookup) | Genians
 host,183.111.161.96,Kimsuky; Contagious Interview,Shodan (host lookup) | Genians
@@ -128,6 +140,14 @@ host,59.25.184.83,Kimsuky; Contagious Interview,Shodan (host lookup) | Genians
 host,142.11.248.98,Kimsuky; Konni,Shodan (host lookup) | ENKI | Logpresso
 host,23.27.140.49,Kimsuky; Lazarus Group,Shodan (host lookup) | Hunt.io | Gen Digital | Symantec
 host,162.220.11.202,Kimsuky; Konni,Shodan (host lookup) | Logpresso
+host,170.205.29.83,Kimsuky; Contagious Interview,Shodan (host lookup) | Stormshield | Genians | Proofpoint
+host,170.205.30.227,Kimsuky; Contagious Interview,Shodan (host lookup) | Genians | Proofpoint
+host,27.102.137.126,Kimsuky; Contagious Interview,Shodan (host lookup) | Genians
+host,27.102.137.159,Kimsuky; Contagious Interview,Shodan (host lookup) | Genians
+host,27.102.138.44,Kimsuky; Contagious Interview,Shodan (host lookup) | Genians
+host,111.92.246.145,Kimsuky; Konni,Shodan (host lookup) | Genians | SOCRadar
+host,193.160.32.10,Kimsuky; Contagious Interview,Shodan (host lookup) | Stormshield | SafeDep
+host,208.84.100.64,Kimsuky; Contagious Interview,Shodan (host lookup) | Stormshield | SafeDep
 host,116.202.99.218,Konni; Kimsuky,Shodan (host lookup) | Genians | 0x0v1 | JPCERT/CC
 host,23.254.211.230,Lazarus Group; Kimsuky,Shodan (host lookup) | ESET Research | Hunt.io
 host,131.226.2.120,Lazarus Group; TraderTraitor,Shodan (host lookup) | Netlas | Palo Alto Unit 42 | Validin
@@ -137,6 +157,15 @@ host,192.64.119.25,Lazarus Group; Konni,Shodan (host lookup) | Logpresso
 host,198.54.116.177,Lazarus Group; Konni,Shodan (host lookup) | Logpresso
 host,198.54.119.94,Lazarus Group; Konni,Shodan (host lookup) | Logpresso
 host,69.10.53.86,Lazarus Group; Konni,Shodan (host lookup) | Logpresso
+host,23.254.164.123,Lazarus Group; BlueNoroff,Shodan (host lookup) | OpenSourceMalware | SafeDep | Microsoft Threat Intelligence | Snyk
+host,23.254.164.92,Lazarus Group; BlueNoroff,Shodan (host lookup) | OpenSourceMalware | SafeDep | Microsoft Threat Intelligence | Snyk
+host,136.244.93.248,TraderTraitor; Lazarus Group,Shodan (host lookup) | Palo Alto Unit 42 | Validin
+host,195.133.26.32,TraderTraitor; Lazarus Group,Shodan (host lookup) | Palo Alto Unit 42 | Validin
+host,5.206.227.51,TraderTraitor; Lazarus Group,Shodan (host lookup) | Palo Alto Unit 42 | Validin
+host,104.253.175.177,TraderTraitor; Kimsuky,Shodan (host lookup) | AhnLab ASEC
+host,31.59.138.144,TraderTraitor; Kimsuky,Shodan (host lookup) | AhnLab ASEC
+host,185.152.67.39,UNC1069; Lazarus Group; Contagious Interview,Shodan (host lookup) | ANY.RUN | Recorded Future
+host,45.77.71.42,UNC1069; Lazarus Group,Shodan (host lookup) | ANY.RUN
 domain,blessdayservices.org,APT37; Kimsuky,wezard4u (Sakai)
 domain,caller.3utilities.com,APT37; Kimsuky,wezard4u (Sakai)
 domain,api.jz-aws.info,BlueNoroff; Contagious Interview,Kucoin | ENKI | dmpdump

@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-01 (sweep)
+
+- +498 host rows (Shodan free host lookups of already-reported IPs; no new IOCs of other types from sources). Contagious Interview 169, Kimsuky 131, UNC1069 76, Lazarus 23, TraderTraitor 23, others 76.
+- Shodan: 0 query credits used.
+
 ## 2026-12-01
 
 Initial seed.
