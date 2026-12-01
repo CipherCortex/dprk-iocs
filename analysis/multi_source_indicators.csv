@@ -1,0 +1,135 @@
+type,indicator,cluster,n_sources,sources
+domain,sfrclak.com,UNC1069; BlueNoroff,14,OpenSourceMalware | Igloo | Decryption Digest | NVISO | Axios Http | Palo Alto Unit 42 | Hunt.io | CrowdStrike | Microsoft Threat Intelligence | Elastic Security Labs | Google GTIG/Mandiant | Symantec | Invictus IR | N3mes1s
+sha256,617b67a8e1210e4fc87c92d1d1da45a2f311c08d26e89b12307cf583c900d101,UNC1069; BlueNoroff; Lazarus Group,9,Igloo | Poly Swarm | NVISO | Palo Alto Unit 42 | Hunt.io | Microsoft Threat Intelligence | Elastic Security Labs | Google GTIG/Mandiant | Threat Book
+domain,getstockprice.com,Contagious Interview; Lazarus Group; TraderTraitor,8,Flashpoint | Netlas | Wiz | Elastic Security Labs | Palo Alto Unit 42 | Sygnia | Rekt | Validin
+domain,jsonkeeper.com,Contagious Interview; Lazarus Group,8,Ossprey | Jfrog | Domaintools | Panther | SafeDep | kmsec DPRK npm tracker | GitLab Threat Intelligence | Abstract Security
+sha256,fcb81618bb15edfdedfb638b4c08a2af9cac9ecfa551af135a8402bf980375cf,UNC1069; BlueNoroff; Lazarus Group,8,Igloo | Poly Swarm | NVISO | Palo Alto Unit 42 | Hunt.io | Microsoft Threat Intelligence | Elastic Security Labs | Threat Book
+ipv4,142.11.206.73,BlueNoroff; UNC1069,7,Igloo | NVISO | Palo Alto Unit 42 | Hunt.io | CrowdStrike | Microsoft Threat Intelligence | Elastic Security Labs
+sha256,f7d335205b8d7b20208fb3ef93ee6dc817905dc3ae0c10a0b164f4e7d07121cd,BlueNoroff; UNC1069; Lazarus Group,7,Igloo | NVISO | Palo Alto Unit 42 | Hunt.io | Microsoft Threat Intelligence | Google GTIG/Mandiant | Threat Book
+sha256,92ff08773995ebc8d55ec4b8e1a225d0d1e51efa4ef88b8849d0071230c9645a,UNC1069; Lazarus Group,7,Igloo | Poly Swarm | NVISO | Palo Alto Unit 42 | Microsoft Threat Intelligence | Elastic Security Labs | Threat Book
+wallet,0xa322E5f3D311D3080e6f0121063e9aDC2490Ef1a,Contagious Interview,6,Step Security | Jfrog | Blue Cyber | OpenSourceMalware | Socket Threat Research | Isotope13
+ipv4,23.254.167.216,BlueNoroff; UNC1069,6,Hunt.io | Wiz | Igloo | NVISO | CrowdStrike | Invictus IR
+domain,check02id.com,UNC1069; BlueNoroff,6,Security Alliance (SEAL) | Darktrace | Levelblue | Decryption Digest | Arctic Wolf | Microsoft Threat Intelligence
+url,http://sfrclak.com:8000/6202033,UNC1069; BlueNoroff,6,Igloo | Palo Alto Unit 42 | Microsoft Threat Intelligence | Elastic Security Labs | Google GTIG/Mandiant | N3mes1s
+ipv4,104.145.210.107,BlueNoroff,5,Darktrace | Levelblue | Decryption Digest | Arctic Wolf | Microsoft Threat Intelligence
+ipv4,83.136.208.246,BlueNoroff,5,Darktrace | Levelblue | Decryption Digest | Arctic Wolf | Microsoft Threat Intelligence
+ipv4,135.181.123.177,Contagious Interview,5,Cisco Talos | Socket Threat Research | Veracode | NTT Security | Bitso Quetzal
+ipv4,23.27.202.27,Contagious Interview,5,Ransom-ISAC | X post | SafeDep | Panther | Cyber Centre
+domain,o-r.kr,Kimsuky,5,Hunt.io | Genians | wezard4u (Sakai) | ENKI | ESTSecurity
+sha256,e10b1fa84f1d6481625f741b69892780140d4e0e7769e7491e5f4d894c2e0e09,BlueNoroff; UNC1069,5,Igloo | NVISO | Palo Alto Unit 42 | Hunt.io | Google GTIG/Mandiant
+sha256,ff32bc1c756d560d8a9815db458f438d63b1dcb7e9930ef5b8639a55fa7762c9,Kimsuky; Lazarus Group; Andariel,5,Hunt.io | Fox-IT | Domaintools | Poly Swarm | CrowdStrike
+ipv4,83.136.209.22,BlueNoroff,4,Levelblue | Decryption Digest | Arctic Wolf | Microsoft Threat Intelligence
+ipv4,77.247.126.189,Contagious Interview; Kimsuky; Lazarus Group,4,Silent Push | Genians | kmsec DPRK npm tracker | Recorded Future
+ipv4,185.153.182.241,Contagious Interview; Lazarus Group,4,Igloo | Socket Threat Research | Logpresso | kmsec DPRK npm tracker
+ipv4,144.172.105.235,Contagious Interview,4,Socket Threat Research | Veracode | Recorded Future | kmsec DPRK npm tracker
+ipv4,146.70.253.107,Contagious Interview,4,NVISO | Socket Threat Research | Ossprey | Recorded Future
+ipv4,23.227.202.244,Contagious Interview,4,Cisco Talos | Socket Threat Research | Ossprey | Recorded Future
+ipv4,198.105.127.210,Contagious Interview,4,X post | SafeDep | Panther | e Sentire
+ipv4,23.254.164.123,Lazarus Group; BlueNoroff,4,OpenSourceMalware | SafeDep | Microsoft Threat Intelligence | Snyk
+ipv4,23.254.164.92,Lazarus Group; BlueNoroff,4,OpenSourceMalware | SafeDep | Microsoft Threat Intelligence | Snyk
+domain,api.nvidia-release.org,Contagious Interview; Lazarus Group,4,Cisco Talos | Silent Push | Moonlock | Validin
+domain,callnrwise.com,DPRK (unspecified cluster),4,Igloo | NVISO | Palo Alto Unit 42 | Invictus IR
+domain,n-e.kr,Kimsuky,4,Hunt.io | Genians | wezard4u (Sakai) | ENKI
+domain,journalide.org,Lazarus Group; AppleJeus,4,ESET Research | Volexity | CrowdStrike (r/crowdstrike) | Mandiant
+url,https://jsonkeeper.com/b/XRGF3,Contagious Interview,4,SafeDep | Panther | GitLab Threat Intelligence | kmsec DPRK npm tracker
+url,https://content.dropboxapi.com/2/files/download,Kimsuky; APT37; Konni,4,wezard4u (Sakai) | Seqrite | Genians | Logpresso
+url,https://content.dropboxapi.com/2/files/upload,Kimsuky; APT37; Konni,4,wezard4u (Sakai) | Seqrite | Genians | Logpresso
+sha256,e6bbc33815b9f20b0cf832d7401dd893fbc467c800728b5891336706da0dbcec,AppleJeus; Kimsuky,4,Volexity | Sophos X-Ops | CrowdStrike (r/crowdstrike) | Symantec
+sha256,58401c195fe0a6204b42f5f90995ece5fab74ce7c69c67a24c61a057325af668,DPRK (unspecified cluster),4,Igloo | NVISO | Palo Alto Unit 42 | SOCRadar
+sha256,6a104f07ab6c5711b6bc8bf6ff956ab8cd597a388002a966e980c5ec9678b5b0,Lazarus Group; Contagious Interview,4,Logpresso | Socket Threat Research | SICERT | ANY.RUN
+sha256,221c45a790dec2a296af57969e1165a16f8f49733aeab64c0bbd768d9943badf,Lazarus Group; BlueNoroff,4,OpenSourceMalware | SafeDep | Microsoft Threat Intelligence | Snyk
+sha256,9ba02f8a985ec1a99ab7b78fa678f26c0273d91ae7cbe45b814e6775ec477598,TraderTraitor; Andariel; Lazarus Group,4,CISA (joint advisory) | Domaintools | Poly Swarm | CrowdStrike
+sha256,dced1acbbe11db2b9e7ae44a617f3c12d6613a8188f6a1ece0451e4cd4205156,TraderTraitor; Andariel; Lazarus Group,4,CISA (joint advisory) | Domaintools | Poly Swarm | CrowdStrike
+sha256,ed8560c1ac7ceb6983ba995124d5917dc1a00288912387a6389296637d5f815c,UNC1069; Lazarus Group,4,Igloo | NVISO | Microsoft Threat Intelligence | Threat Book
+wallet,0xbe037400670fbf1c32364f762975908dc43eeb38759263e7dfcdabc76380811e,Contagious Interview,3,OpenSourceMalware | SafeDep | Socket Threat Research
+wallet,TMfKQEd7TJJa5xNZJZ2Lep838vrzrs7mAP,Contagious Interview,3,OpenSourceMalware | SafeDep | Socket Threat Research
+wallet,0xD1ea823D421E0c829ee11F772AF487fd352678EA,DPRK (unspecified cluster),3,Quill Audits | Rekt | Humanity
+wallet,0x8532FA14ACAf483729C449b8458aedDb900543D4,TraderTraitor,3,FBI | Bitquery | Threat Mon
+ipv4,83.136.208.48,BlueNoroff,3,Darktrace | Levelblue | Microsoft Threat Intelligence
+ipv4,83.136.210.180,BlueNoroff,3,Darktrace | Levelblue | Microsoft Threat Intelligence
+ipv4,95.164.17.24,Contagious Interview,3,ESET Research | Objective-See | Break Glass Intelligence
+ipv4,216.74.123.191,Contagious Interview,3,Moonlock | ENKI | dmpdump
+ipv4,147.124.214.129,Contagious Interview,3,ESET Research | ANY.RUN | Recorded Future
+ipv4,38.32.68.195,Contagious Interview; Lazarus Group; APT37,3,Silent Push | Genians | Recorded Future
+ipv4,172.86.84.38,Contagious Interview; Lazarus Group,3,Igloo | Logpresso | Socket Threat Research
+ipv4,144.172.86.27,Contagious Interview; Lazarus Group,3,Igloo | Logpresso | kmsec DPRK npm tracker
+ipv4,45.61.151.71,Contagious Interview; Lazarus Group,3,Igloo | Socket Threat Research | kmsec DPRK npm tracker
+ipv4,144.172.112.106,Contagious Interview,3,Gen Digital | Socket Threat Research | Recorded Future
+ipv4,45.59.163.23,Contagious Interview,3,Break Glass Intelligence | ENKI | Recorded Future
+ipv4,67.203.7.205,Contagious Interview,3,Palo Alto Unit 42 | ENKI | Recorded Future
+ipv4,147.124.202.208,Contagious Interview,3,NTT Security | Ransom-ISAC | Microsoft Threat Intelligence
+ipv4,163.245.194.216,Contagious Interview,3,NTT Security | Ransom-ISAC | Microsoft Threat Intelligence
+ipv4,66.235.168.136,Contagious Interview,3,NTT Security | Ransom-ISAC | Microsoft Threat Intelligence
+ipv4,87.236.177.9,Contagious Interview,3,NTT Security | Ransom-ISAC | Microsoft Threat Intelligence
+ipv4,216.126.237.71,Contagious Interview,3,Panther | Cyber And Ramen | SafeDep
+ipv4,166.88.54.158,Contagious Interview,3,X post | SafeDep | Panther
+ipv4,23.27.13.135,Contagious Interview,3,Blue Cyber | Socket Threat Research | Mal Beacon
+ipv4,104.168.151.116,Kimsuky; BlueNoroff,3,Hunt.io | Darkatlas | Huntabil
+ipv4,192.119.116.231,Kimsuky; BlueNoroff,3,Hunt.io | Darkatlas | Huntabil
+ipv4,103.149.98.247,Kimsuky; Konni,3,Genians | Igloo | wezard4u (Sakai)
+ipv4,23.27.140.49,Kimsuky; Lazarus Group,3,Hunt.io | Gen Digital | Symantec
+ipv4,170.205.29.83,Kimsuky; Contagious Interview,3,Stormshield | Genians | Proofpoint
+ipv4,116.202.99.218,Konni; Kimsuky,3,Genians | 0x0v1 | JPCERT/CC
+ipv4,45.128.52.14,Lazarus Group; Contagious Interview,3,Logpresso | Igloo | Security Scorecard
+ipv4,185.235.241.208,Lazarus Group; Contagious Interview,3,Logpresso | ESET Research | Igloo
+ipv4,131.226.2.120,Lazarus Group; TraderTraitor,3,Netlas | Palo Alto Unit 42 | Validin
+ipv4,70.34.245.118,Lazarus Group; TraderTraitor,3,Netlas | Palo Alto Unit 42 | Validin
+ipv4,151.243.101.229,Lazarus Group; Contagious Interview,3,wezard4u (Sakai) | ANY.RUN | Recorded Future
+domain,msedgepackageinfo.com,AppleJeus,3,Volexity | CrowdStrike (r/crowdstrike) | Mandiant
+domain,pbxphonenetwork.com,AppleJeus,3,Volexity | CrowdStrike (r/crowdstrike) | Mandiant
+domain,api.jz-aws.info,BlueNoroff; Contagious Interview,3,Kucoin | ENKI | dmpdump
+domain,chainlink-api-v3.cloud,Contagious Interview,3,ANY.RUN | Bitso Quetzal | GitLab Threat Intelligence
+domain,googlemail.com,Contagious Interview,3,Socket Threat Research | Panther | kmsec DPRK npm tracker
+domain,p-e.kr,Kimsuky,3,Genians | wezard4u (Sakai) | ENKI
+domain,r-e.kr,Kimsuky,3,Genians | AhnLab ASEC | ENKI
+domain,www.pyrotech.co.kr,Kimsuky,3,Hive Pro | Logpresso | Kaspersky GReAT
+domain,www.yespp.co.kr,Kimsuky,3,Hive Pro | Logpresso | Kaspersky GReAT
+domain,ausbildungsbuddy.de,Konni,3,Igloo | wezard4u (Sakai) | Navneet
+domain,hiringinterview.org,Lazarus Group; Contagious Interview,3,Silent Push | Moonlock | Validin
+domain,talentcompetency.com,Lazarus Group; Contagious Interview,3,Silent Push | Moonlock | Validin
+domain,willoassessment.com,Lazarus Group; Contagious Interview,3,Silent Push | Moonlock | Validin
+domain,getstockprice.info,Lazarus Group; TraderTraitor,3,Netlas | Palo Alto Unit 42 | Validin
+domain,calendly.com,Lazarus Group; Contagious Interview; UNC1069,3,ANY.RUN | Silent Push | Moonlock
+domain,delay.servehttp.com,TraderTraitor,3,Michael Koczwara | ReversingLabs | Zscaler ThreatLabz
+domain,supportzm.com,UNC1069; Lazarus Group,3,Moonlock | Google GTIG/Mandiant | Daylight
+url,https://api.pcloud.com/getfilelink?path=%s&forcedownload=1&skipfilename=1,APT37; Konni,3,Seqrite | Genians | Logpresso
+url,https://api.pcloud.com/uploadfile?path=%s&filename=%s&nopartial=1,APT37; Konni,3,Seqrite | Genians | Logpresso
+url,https://cloud-api.yandex.net/v1/disk/resources/download?path=%s,APT37; Konni,3,Seqrite | Genians | Logpresso
+url,https://cloud-api.yandex.net/v1/disk/resources/upload?path=%s&overwrite=%s,APT37; Konni,3,Seqrite | Genians | Logpresso
+url,https://mocki.io/v1/32f16c80-602a-4c80-80af-32a9b8220a6b,Contagious Interview; Lazarus Group,3,Igloo | Socket Threat Research | kmsec DPRK npm tracker
+url,https://jsonkeeper.com/b/4NAKK,Contagious Interview,3,SafeDep | Panther | GitLab Threat Intelligence
+url,https://www.yespp.co.kr/common/include/code/out.php,Kimsuky,3,Logpresso | Kaspersky GReAT | Darktrace
+url,https://ausbildungsbuddy.de/modules/mod_mail/inc/get.php?ra=iew&zw=lk0100,Konni,3,Igloo | wezard4u (Sakai) | Navneet
+url,https://ausbildungsbuddy.de/modules/mod_mail/src/upload.php,Konni,3,Igloo | wezard4u (Sakai) | Navneet
+url,https://23.254.164.92:8000/update/49890878,Lazarus Group; BlueNoroff,3,OpenSourceMalware | Microsoft Threat Intelligence | Snyk
+email,ifstap@proton.me,Contagious Interview,3,ESET | Elastic Security Labs | Invictus IR
+email,trevorgreer9312@gmail.com,Lazarus Group; Contagious Interview,3,skybreaker | Flashpoint | Silent Push
+sha256,f32f6b229913d68daad937cc72a57aa45291a9d623109ed48938815aa7b6005c,Andariel; Lazarus Group; Moonstone Sleet,3,CISA (joint advisory) | Cisco Talos | Poly Swarm
+sha256,db6a9934570fa98a93a979e7e0e218e0c9710e5a787b18c6948f2eedd9338984,Andariel; Kimsuky,3,CISA (joint advisory) | Cisco Talos | Symantec
+sha256,05feed9762bc46b47a7dc5c469add9f163c16df4ddaafe81983a628da5714461,Andariel; Lazarus Group,3,Domaintools | Poly Swarm | CrowdStrike
+sha256,453d8bd3e2069bc50703eb4c5d278aad02304d4dc5d804ad2ec00b2343feb7a4,Andariel; Lazarus Group,3,Domaintools | Poly Swarm | CrowdStrike
+sha256,4fe3c853ab237005f7d62324535dd641e1e095d1615a416a9b39e042f136cf6b,Andariel; Lazarus Group,3,Domaintools | Poly Swarm | CrowdStrike
+sha256,512877c98fd83cd51bb287da4462b44f9d276d7ce51890f4ded1b915a6d2d5e1,Andariel; Lazarus Group,3,Domaintools | Poly Swarm | CrowdStrike
+sha256,56e51244e258c39293463c8cf02f5dddb085be90728fab147a60741cf014aa4d,Andariel; Lazarus Group,3,Domaintools | Poly Swarm | CrowdStrike
+sha256,73edc54abb3d6b8df6bd1e4a77c373314cbe99a660c8c6eea770673063f55503,Andariel; Lazarus Group,3,Domaintools | Poly Swarm | CrowdStrike
+sha256,7dee2bd4e317d12c9a2923d0531526822cfd37eabfd7aecc74258bb4f2d3a643,Andariel; Lazarus Group,3,Domaintools | Poly Swarm | CrowdStrike
+sha256,a61ecbe8a5372c85dcf5d077487f09d01e144128243793d2b97012440dcf106e,Andariel; Lazarus Group,3,Domaintools | Poly Swarm | CrowdStrike
+sha256,a795964bc2be442f142f5aea9886ddfd297ec898815541be37f18ffeae02d32f,Andariel; Lazarus Group,3,Domaintools | Poly Swarm | CrowdStrike
+sha256,d0cf9c1f87eac9b8879684a041dd6a2e1a0c15e185d4814a51adda19f9399a9b,Andariel; Lazarus Group,3,Domaintools | Poly Swarm | CrowdStrike
+sha256,d2359630e84f59984ac7ddebdece9313f0c05f4a1e7db90abadfd86047c12dd6,Andariel; Lazarus Group,3,Domaintools | Poly Swarm | CrowdStrike
+sha256,d2e743216d17e97c8d1913d376d46095b740015f26a3c62a05e286573721d26c,Andariel; Lazarus Group,3,Domaintools | Poly Swarm | CrowdStrike
+sha256,f749c7e84809ffc3939eaed06ad90e15b0e11375f98d7348c0aa1bf35d3f0b8e,Andariel; Lazarus Group,3,Domaintools | Poly Swarm | CrowdStrike
+sha256,f9586fdf4e0a65b17ee32bc3c3f493a055409abde373720d594d27fd24adffa0,Andariel; Lazarus Group,3,Domaintools | Poly Swarm | CrowdStrike
+sha256,fe948451df90df80c8028b969bf89ecbf501401e7879805667c134080976ce2e,AppleJeus; Andariel; Lazarus Group,3,Volexity | Domaintools | CrowdStrike
+sha256,59e1edf4d82fae4978e97512b0331b7eb21dd4b838b850ba46794d9c7a2c0983,AppleJeus,3,Volexity | Sophos X-Ops | CrowdStrike (r/crowdstrike)
+sha256,a64fa9f1c76457ecc58402142a8728ce34ccba378c17318b3340083eeb7acc67,AppleJeus; Kimsuky,3,Volexity | Sophos X-Ops | Symantec
+sha256,506690fcbd10fbe6f2b85b49a1fffa9d984c376c25ef6b73f764f670e932cab4,BlueNoroff; Lazarus Group,3,Palo Alto Unit 42 | Hunt.io | Threat Book
+sha256,ae70dd4f6bc0d1c8c2848e4e6b51934626c4818dcb5af99d080ddbd7dc337185,BlueNoroff,3,Decryption Digest | SafeDep | Microsoft Threat Intelligence
+sha256,b72653bf747b962c67a5999afbc1d9156e1758e4ad959412ed7385abaedb21b6,Contagious Interview,3,Kandji | Moonlock | dmpdump
+sha256,83c145aedfdf61feb02292a6eb5091ea78d8d0ffaebf41585c614723f36641d8,Contagious Interview,3,Poly Swarm | Cisco Talos | kmsec DPRK npm tracker
+sha256,59336a964f110c25c112bcc5adca7090296b54ab33fa95c0744b94f8a0d80c0f,DPRK (unspecified cluster),3,Igloo | NVISO | Palo Alto Unit 42
+sha256,5bb67e88846096f1f8d42a0f0350c9c46260591567612ff9af46f98d1b7571cd,DPRK (unspecified cluster),3,Igloo | NVISO | Palo Alto Unit 42
+sha256,081804b491c70bfa63ecdbe9fd4618d3570706ad8b71dba13e234069648e5e48,Kimsuky; Andariel; Lazarus Group,3,Symantec | Domaintools | CrowdStrike
+sha256,2360a69e5fd7217e977123c81d3dbb60bf4763a9dae6949bc1900234f7762df1,Lazarus Group; Kimsuky,3,Elastic Security Labs | Symantec | Provendata
+sha256,58f2972c6a8fc743543f7b8c4df085c5cf2c6e674e5601e85eec60cd269cfb3c,Lazarus Group; Andariel,3,Rewterz | Domaintools | CrowdStrike
+sha256,4a8860240e4231c3a74c81949be655a28e096a7d72f38fbe84e5b37636b98417,Lazarus Group; BlueNoroff,3,OpenSourceMalware | SafeDep | Microsoft Threat Intelligence

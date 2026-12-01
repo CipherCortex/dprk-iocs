@@ -1,0 +1,168 @@
+block,ips,asn,org,cc,clusters
+27.102.137.0/24,12,AS45996,DAOU-AS-KR-KR - DAOU TECHNOLOGY,KR,"Kimsuky:12, Contagious Interview:2"
+192.64.119.0/24,12,AS22612,"NAMECHEAP-NET - Namecheap, Inc.",US,"UNC1069:10, Lazarus Group:1, Konni:1, BlueNoroff:1"
+162.255.119.0/24,10,AS22612,"NAMECHEAP-NET - Namecheap, Inc.",US,UNC1069:10
+68.65.123.0/24,8,AS22612,"NAMECHEAP-NET - Namecheap, Inc.",US,UNC1069:8
+91.242.241.0/24,8,AS62005,BV-EU-AS BlueVPS OU,EE,Contagious Interview:8
+152.26.229.0/24,7,AS81,NCREN - MCNC,US,Contagious Interview:7
+27.102.113.0/24,6,AS45996,DAOU-AS-KR-KR - DAOU TECHNOLOGY,KR,"Kimsuky:5, Andariel:1"
+38.92.47.0/24,6,AS397423,TIER-NET - Tier.Net Technologies LLC,US,Contagious Interview:6
+66.235.168.0/24,6,AS397423,TIER-NET - Tier.Net Technologies LLC,US,Contagious Interview:6
+165.140.86.0/24,6,AS397423,TIER-NET - Tier.Net Technologies LLC,US,Contagious Interview:6
+185.27.134.0/24,6,AS34119,WILDCARD-AS Wildcard UK Limited,GB,"Kimsuky:6, Contagious Interview:1"
+23.254.164.0/24,5,AS54290,HOSTWINDS - Hostwinds LLC.,US,"BlueNoroff:3, Lazarus Group:2, Kimsuky:1, DPRK (unspecified cluster):1, Contagious Interview:1"
+45.59.163.0/24,5,AS397423,TIER-NET - Tier.Net Technologies LLC,US,"Contagious Interview:4, Lazarus Group:1"
+78.25.123.0/24,5,AS31213,MF-NWGSM-AS PJSC MegaFon,RU,Contagious Interview:5
+152.26.231.0/24,5,AS81,NCREN - MCNC,US,Contagious Interview:5
+198.54.117.0/24,5,AS22612,"NAMECHEAP-NET - Namecheap, Inc.",US,"AppleJeus:4, UNC1069:1, BlueNoroff:1"
+27.102.138.0/24,4,AS45996,DAOU-AS-KR-KR - DAOU TECHNOLOGY,KR,"Kimsuky:4, Contagious Interview:1"
+67.203.7.0/24,4,AS21769,AS-COLOAM - Colocation America Corporation,US,Contagious Interview:4
+68.65.121.0/24,4,AS22612,"NAMECHEAP-NET - Namecheap, Inc.",US,UNC1069:4
+101.36.114.0/24,4,AS135377,UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,HK,Kimsuky:4
+103.125.234.0/24,4,AS3258,XTOM-JAPAN xTom Japan Corporation,JP,Contagious Interview:4
+118.194.248.0/24,4,AS135377,UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,HK,Kimsuky:4
+152.32.138.0/24,4,AS135377,UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,HK,"Kimsuky:3, DPRK (unspecified cluster):1"
+152.32.243.0/24,4,AS135377,UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,HK,Kimsuky:4
+183.111.174.0/24,4,AS4766,KIXS-AS-KR-KR - Korea Telecom,KR,"Kimsuky:3, Contagious Interview:2, APT37:1"
+198.54.115.0/24,4,AS22612,"NAMECHEAP-NET - Namecheap, Inc.",US,"UNC1069:3, AppleJeus:1"
+198.54.116.0/24,4,AS22612,"NAMECHEAP-NET - Namecheap, Inc.",US,"UNC1069:3, Lazarus Group:1, Konni:1"
+13.140.40.0/24,3,AS40021,CONTABO-40021 - Contabo Inc.,US,Contagious Interview:3
+23.27.13.0/24,3,AS149440,EVOXTSDNBHD-AS-AP - Evoxt Sdn. Bhd.,MY,Contagious Interview:3
+23.27.140.0/24,3,AS149440,EVOXTSDNBHD-AS-AP - Evoxt Sdn. Bhd.,MY,"Lazarus Group:3, Kimsuky:1"
+23.254.167.0/24,3,AS54290,HOSTWINDS - Hostwinds LLC.,US,"UNC1069:3, BlueNoroff:1"
+31.57.243.0/24,3,AS262287,AS262287 - Latitude.sh LTDA,BR,Contagious Interview:3
+45.11.59.0/24,3,AS43641,Sollutium-NL SOLLUTIUM EU Sp z.o.o.,PL,TraderTraitor:3
+45.61.150.0/24,3,AS14956,ROUTERHOSTING - RouterHosting LLC,US,"Contagious Interview:3, Lazarus Group:1"
+61.221.116.0/24,3,AS3462,HINET - Data Communication Business Group,TW,Contagious Interview:3
+83.136.208.0/24,3,AS400897,PETROSKY - PETROSKY CLOUD LLC,US,"BlueNoroff:2, UNC1069:1"
+83.136.210.0/24,3,AS400897,PETROSKY - PETROSKY CLOUD LLC,US,"UNC1069:2, BlueNoroff:1"
+89.147.101.0/24,3,,,,APT37:3
+95.163.59.0/24,3,AS47764,VK-AS LLC VK,RU,Kimsuky:3
+103.149.98.0/24,3,AS135905,VNPT-AS-VN - VIETNAM POSTS AND TELECOMMUNICATIONS GROUP,VN,"Kimsuky:3, Konni:1"
+118.193.69.0/24,3,AS135377,UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,HK,Kimsuky:3
+118.194.249.0/24,3,AS135377,UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,HK,"Kimsuky:2, DPRK (unspecified cluster):1"
+144.172.93.0/24,3,AS14956,ROUTERHOSTING - RouterHosting LLC,US,Contagious Interview:3
+144.172.104.0/24,3,AS14956,ROUTERHOSTING - RouterHosting LLC,US,Contagious Interview:3
+144.172.106.0/24,3,AS14956,ROUTERHOSTING - RouterHosting LLC,US,"Contagious Interview:2, APT37:1"
+144.172.110.0/24,3,AS14956,ROUTERHOSTING - RouterHosting LLC,US,Contagious Interview:3
+147.124.214.0/24,3,AS396073,"MAJESTIC-HOSTING-01 - Majestic Hosting Solutions, LLC",US,Contagious Interview:3
+172.86.113.0/24,3,AS14956,ROUTERHOSTING - RouterHosting LLC,US,"Contagious Interview:2, Lazarus Group:1"
+186.2.163.0/24,3,AS59692,IQWEB IQWeb FZ-LLC,AE,UNC1069:3
+188.43.33.0/24,3,AS20485,TRANSTELECOM Joint Stock Company TransTeleCom,RU,Contagious Interview:3
+193.118.55.0/24,3,AS21859,ZEN-ECN - Zenlayer Inc,US,Contagious Interview:3
+193.160.32.0/24,3,AS206216,ADVIN-AS Advin Services LLC,US,"Kimsuky:3, Contagious Interview:1"
+198.54.114.0/24,3,AS22612,"NAMECHEAP-NET - Namecheap, Inc.",US,"AppleJeus:2, UNC1069:1"
+199.188.200.0/24,3,AS22612,"NAMECHEAP-NET - Namecheap, Inc.",US,"Lazarus Group:2, UNC1069:1, Contagious Interview:1, Konni:1"
+206.206.127.0/24,3,AS396356,LATITUDE-SH - Latitude.sh,US,"Contagious Interview:2, Konni:1"
+212.85.29.0/24,3,AS47583,AS-HOSTINGER Hostinger International Limited,CY,"BlueNoroff:2, Contagious Interview:1"
+216.74.123.0/24,3,AS396356,LATITUDE-SH - Latitude.sh,US,"Kimsuky:1, BlueNoroff:1, Contagious Interview:1"
+222.231.2.0/24,3,AS3786,LGDACOM-KR - LG DACOM Corporation,KR,APT37:3
+5.180.208.0/24,2,AS62240,Clouvider Clouvider Limited,GB,APT37:2
+23.27.20.0/24,2,AS149440,EVOXTSDNBHD-AS-AP - Evoxt Sdn. Bhd.,MY,"Contagious Interview:1, DPRK (unspecified cluster):1"
+23.27.202.0/24,2,AS149440,EVOXTSDNBHD-AS-AP - Evoxt Sdn. Bhd.,MY,Contagious Interview:2
+23.106.253.0/24,2,AS59253,LEASEWEB-APAC-SIN-11 - LEASEWEB SINGAPORE PTE. LTD.,SG,Contagious Interview:2
+23.137.105.0/24,2,AS22295,ADVIN - Advin Services LLC,US,Contagious Interview:2
+23.254.244.0/24,2,AS54290,HOSTWINDS - Hostwinds LLC.,US,"Contagious Interview:1, BlueNoroff:1"
+23.254.247.0/24,2,AS54290,HOSTWINDS - Hostwinds LLC.,US,BlueNoroff:2
+27.255.80.0/24,2,AS45382,EHOSTIDC-AS-KR-KR - Hostcenter,KR,Kimsuky:2
+38.75.137.0/24,2,AS63023,AS-GLOBALTELEHOST - GTHost,US,"Contagious Interview:2, Lazarus Group:1"
+38.146.28.0/24,2,AS174,"COGENT-174 - Cogent Communications, LLC",US,"BlueNoroff:2, Contagious Interview:1"
+43.230.201.0/24,2,AS132335,LEAPSWITCH-IN-AS-AP - LEAPSWITCH NETWORKS PRIVATE LIMITED,IN,Contagious Interview:2
+45.8.22.0/24,2,AS206216,ADVIN-AS Advin Services LLC,US,Contagious Interview:2
+45.42.40.0/24,2,AS212238,CDNEXT Datacamp Limited,GB,BlueNoroff:2
+45.43.11.0/24,2,AS397423,TIER-NET - Tier.Net Technologies LLC,US,Contagious Interview:2
+45.61.128.0/24,2,AS14956,ROUTERHOSTING - RouterHosting LLC,US,"Contagious Interview:1, Lazarus Group:1"
+45.61.144.0/24,2,AS14956,ROUTERHOSTING - RouterHosting LLC,US,UNC1069:2
+45.61.161.0/24,2,AS14956,ROUTERHOSTING - RouterHosting LLC,US,"Kimsuky:1, Contagious Interview:1"
+45.133.194.0/24,2,AS206804,EstNOC-GLOBAL Realcloud OU,EE,Kimsuky:2
+45.159.248.0/24,2,,,,"Contagious Interview:2, Lazarus Group:1, Konni:1"
+45.250.255.0/24,2,AS396356,LATITUDE-SH - Latitude.sh,US,Contagious Interview:2
+51.210.235.0/24,2,AS16276,OVH OVH SAS,FR,BlueNoroff:2
+59.125.159.0/24,2,AS3462,HINET - Data Communication Business Group,TW,Kimsuky:2
+62.33.223.0/24,2,AS20485,TRANSTELECOM Joint Stock Company TransTeleCom,RU,"Contagious Interview:1, Lazarus Group:1"
+64.92.82.0/24,2,AS25645,"MOMENTUM-ACCESS - Momentum Telecom, Inc.",US,Contagious Interview:2
+66.29.141.0/24,2,AS22612,"NAMECHEAP-NET - Namecheap, Inc.",US,UNC1069:2
+66.29.153.0/24,2,AS22612,"NAMECHEAP-NET - Namecheap, Inc.",US,UNC1069:2
+66.235.175.0/24,2,AS397423,TIER-NET - Tier.Net Technologies LLC,US,Contagious Interview:2
+67.43.227.0/24,2,AS36666,GTCOMM - GloboTech Communications,CA,Contagious Interview:2
+67.43.236.0/24,2,AS36666,GTCOMM - GloboTech Communications,CA,Contagious Interview:2
+67.223.118.0/24,2,AS22612,"NAMECHEAP-NET - Namecheap, Inc.",US,UNC1069:2
+68.65.122.0/24,2,AS22612,"NAMECHEAP-NET - Namecheap, Inc.",US,UNC1069:2
+69.57.162.0/24,2,AS22612,"NAMECHEAP-NET - Namecheap, Inc.",US,UNC1069:2
+72.10.160.0/24,2,AS36666,GTCOMM - GloboTech Communications,CA,Contagious Interview:2
+74.50.94.0/24,2,AS19318,"IS-AS-1 - Interserver, Inc",US,"Konni:2, Kimsuky:1"
+74.119.194.0/24,2,,,,"Contagious Interview:1, DPRK (unspecified cluster):1"
+74.222.14.0/24,2,AS22439,"PERFECT-INTERNATIONAL - Perfect International, Inc",US,"Contagious Interview:2, Lazarus Group:1"
+84.32.84.0/24,2,AS47583,AS-HOSTINGER Hostinger International Limited,CY,UNC1069:2
+85.137.56.0/24,2,AS43641,Sollutium-NL SOLLUTIUM EU Sp z.o.o.,PL,TraderTraitor:2
+86.104.74.0/24,2,,,,"Contagious Interview:2, Lazarus Group:1"
+86.106.85.0/24,2,AS9009,M247 M247 Europe SRL,RO,Contagious Interview:2
+89.187.161.0/24,2,AS60068,CDN77 Datacamp Limited,GB,"Contagious Interview:2, APT37:1"
+89.221.237.0/24,2,AS47764,VK-AS LLC VK,RU,Kimsuky:2
+95.169.180.0/24,2,AS262287,AS262287 - Latitude.sh LTDA,BR,Contagious Interview:2
+104.21.13.0/24,2,AS13335,"CLOUDFLARENET - Cloudflare, Inc.",US,Kimsuky:2
+104.21.36.0/24,2,AS13335,"CLOUDFLARENET - Cloudflare, Inc.",US,Kimsuky:2
+104.21.43.0/24,2,AS13335,"CLOUDFLARENET - Cloudflare, Inc.",US,Kimsuky:2
+104.21.48.0/24,2,AS13335,"CLOUDFLARENET - Cloudflare, Inc.",US,Kimsuky:2
+104.21.51.0/24,2,AS13335,"CLOUDFLARENET - Cloudflare, Inc.",US,Kimsuky:2
+104.21.62.0/24,2,AS13335,"CLOUDFLARENET - Cloudflare, Inc.",US,Kimsuky:2
+104.21.86.0/24,2,AS13335,"CLOUDFLARENET - Cloudflare, Inc.",US,Kimsuky:2
+104.168.167.0/24,2,AS54290,HOSTWINDS - Hostwinds LLC.,US,"AppleJeus:1, BlueNoroff:1"
+104.200.67.0/24,2,AS199959,CrownCloud GWY IT PTY LTD,AU,"Kimsuky:1, AppleJeus:1"
+104.234.94.0/24,2,AS16276,OVH OVH SAS,FR,Contagious Interview:2
+108.174.194.0/24,2,AS54290,HOSTWINDS - Hostwinds LLC.,US,BlueNoroff:2
+111.92.189.0/24,2,AS4766,KIXS-AS-KR-KR - Korea Telecom,KR,"Contagious Interview:1, Kimsuky:1, Konni:1"
+112.175.185.0/24,2,AS4766,KIXS-AS-KR-KR - Korea Telecom,KR,Kimsuky:2
+118.163.30.0/24,2,AS3462,HINET - Data Communication Business Group,TW,Kimsuky:2
+118.193.68.0/24,2,AS135377,UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,HK,Kimsuky:2
+121.179.161.0/24,2,AS4766,KIXS-AS-KR-KR - Korea Telecom,KR,Kimsuky:2
+121.254.222.0/24,2,AS3786,LGDACOM-KR - LG DACOM Corporation,KR,APT37:2
+123.58.200.0/24,2,AS135377,UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,HK,Kimsuky:2
+124.5.163.0/24,2,AS10036,CNM-AS-KR-KR - DLIVE,KR,Kimsuky:2
+131.226.2.0/24,2,AS965,WEBHOSTINGHOLDINGS - Webhosting Holdings LLC,US,"Lazarus Group:2, TraderTraitor:1"
+142.11.206.0/24,2,AS54290,HOSTWINDS - Hostwinds LLC.,US,"UNC1069:2, BlueNoroff:1"
+144.172.96.0/24,2,AS14956,ROUTERHOSTING - RouterHosting LLC,US,Contagious Interview:2
+144.172.99.0/24,2,AS14956,ROUTERHOSTING - RouterHosting LLC,US,Contagious Interview:2
+144.172.100.0/24,2,AS14956,ROUTERHOSTING - RouterHosting LLC,US,Contagious Interview:2
+144.172.102.0/24,2,AS14956,ROUTERHOSTING - RouterHosting LLC,US,Contagious Interview:2
+144.172.103.0/24,2,AS14956,ROUTERHOSTING - RouterHosting LLC,US,Contagious Interview:2
+144.172.105.0/24,2,AS14956,ROUTERHOSTING - RouterHosting LLC,US,Contagious Interview:2
+144.172.109.0/24,2,AS14956,ROUTERHOSTING - RouterHosting LLC,US,Contagious Interview:2
+144.172.112.0/24,2,AS14956,ROUTERHOSTING - RouterHosting LLC,US,Contagious Interview:2
+144.172.115.0/24,2,AS14956,ROUTERHOSTING - RouterHosting LLC,US,"BlueNoroff:1, Contagious Interview:1"
+144.172.116.0/24,2,AS14956,ROUTERHOSTING - RouterHosting LLC,US,"UNC1069:1, Contagious Interview:1"
+146.70.114.0/24,2,AS9009,M247 M247 Europe SRL,RO,Lazarus Group:2
+146.70.253.0/24,2,AS9009,M247 M247 Europe SRL,RO,Contagious Interview:2
+147.78.168.0/24,2,AS209531,OSTV OSTV s.r.o.,SK,Lazarus Group:2
+147.124.202.0/24,2,AS397423,TIER-NET - Tier.Net Technologies LLC,US,Contagious Interview:2
+147.124.213.0/24,2,AS396073,"MAJESTIC-HOSTING-01 - Majestic Hosting Solutions, LLC",US,Contagious Interview:2
+149.102.232.0/24,2,AS212238,CDNEXT Datacamp Limited,GB,Lazarus Group:2
+158.247.250.0/24,2,AS20473,"AS-VULTR - The Constant Company, LLC",US,Kimsuky:2
+160.238.37.0/24,2,,,,APT37:2
+166.88.134.0/24,2,AS149440,EVOXTSDNBHD-AS-AP - Evoxt Sdn. Bhd.,MY,Contagious Interview:2
+167.88.61.0/24,2,AS63023,AS-GLOBALTELEHOST - GTHost,US,Contagious Interview:2
+170.205.30.0/24,2,AS206216,ADVIN-AS Advin Services LLC,US,"Kimsuky:2, Contagious Interview:1"
+172.67.177.0/24,2,AS13335,"CLOUDFLARENET - Cloudflare, Inc.",US,Kimsuky:2
+172.67.185.0/24,2,AS13335,"CLOUDFLARENET - Cloudflare, Inc.",US,Kimsuky:2
+172.67.193.0/24,2,AS13335,"CLOUDFLARENET - Cloudflare, Inc.",US,"Kimsuky:1, Lazarus Group:1"
+172.67.208.0/24,2,AS13335,"CLOUDFLARENET - Cloudflare, Inc.",US,Kimsuky:2
+172.86.73.0/24,2,AS14956,ROUTERHOSTING - RouterHosting LLC,US,Contagious Interview:2
+175.45.176.0/24,2,AS131279,STAR-KP - Ryugyong-dong,KP,Contagious Interview:2
+181.214.149.0/24,2,AS397423,TIER-NET - Tier.Net Technologies LLC,US,DPRK (unspecified cluster):2
+184.168.221.0/24,2,AS26496,"AS-26496-GO-DADDY-COM-LLC - GoDaddy.com, LLC",US,AppleJeus:2
+185.29.8.0/24,2,AS60567,RixHost SIA RixHost,LV,"Andariel:1, Lazarus Group:1"
+185.62.58.0/24,2,AS62370,Snel Snel.com B.V.,NL,TraderTraitor:2
+185.100.85.0/24,2,AS200651,FlokiNET FlokiNET ehf,IS,DPRK (unspecified cluster):2
+185.135.76.0/24,2,AS132825,MYTEK-AS-AP - MYTEK TRADING PTY LTD,AU,Contagious Interview:2
+188.43.136.0/24,2,AS20485,TRANSTELECOM Joint Stock Company TransTeleCom,RU,Contagious Interview:2
+188.227.197.0/24,2,AS400897,PETROSKY - PETROSKY CLOUD LLC,US,"UNC1069:2, BlueNoroff:1"
+192.236.146.0/24,2,AS54290,HOSTWINDS - Hostwinds LLC.,US,Kimsuky:2
+192.236.233.0/24,2,AS54290,HOSTWINDS - Hostwinds LLC.,US,Kimsuky:2
+198.187.29.0/24,2,AS22612,"NAMECHEAP-NET - Namecheap, Inc.",US,"AppleJeus:1, UNC1069:1"
+211.21.6.0/24,2,AS3462,HINET - Data Communication Business Group,TW,Contagious Interview:2
+211.72.35.0/24,2,AS3462,HINET - Data Communication Business Group,TW,Contagious Interview:2
+213.111.148.0/24,2,AS6698,virtualsystems Virtual Systems LLC,UA,TraderTraitor:2
+216.126.225.0/24,2,AS14956,ROUTERHOSTING - RouterHosting LLC,US,Contagious Interview:2
+216.250.251.0/24,2,AS396073,"MAJESTIC-HOSTING-01 - Majestic Hosting Solutions, LLC",US,Contagious Interview:2
+218.150.78.0/24,2,AS152232,"KTCC-AS-KR-KR - kt cloud Co., Ltd",KR,APT37:2
+222.252.194.0/24,2,AS45899,VNPT-AS-VN - VNPT Corp,VN,Contagious Interview:2

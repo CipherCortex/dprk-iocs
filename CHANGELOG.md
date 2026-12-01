@@ -1,0 +1,9 @@
+# Changelog
+
+## 2026-12-01
+
+Initial seed.
+
+- sha256 2,978, domain 1,917, package 1,907, email 1,741, ipv4 1,328, wallet 1,243, url 1,106, md5 793, sha1 769, host 123, filename 8 (confirmed), plus 968 unconfirmed leads.
+- Sources: OFAC SDN (DPRK cyber/laundering entries), FBI (Bybit, Stake, Harmony, Binance), DOJ, CISA joint advisories AA20-239A/AA20-301A/AA21-048A/AA22-108A/AA22-187A/AA23-040A/AA24-207A; ESET, Cisco Talos, Elastic, Volexity, Unit 42, Sophos and Neo23x0 IOC repos; lazarus.day-indexed DPRK reports Dec 2024–Nov 2026 re-verified against the original reports; kmsec DPRK npm tracker; Socket.
+- Shodan: free host lookups only (0 query credits). Censys not connected.

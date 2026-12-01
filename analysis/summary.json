@@ -1,0 +1,407 @@
+{
+ "generated": "2026-12-01",
+ "rows": 13929,
+ "leads": 968,
+ "types": {
+  "wallet": 1243,
+  "package": 1907,
+  "ipv4": 1328,
+  "host": 139,
+  "domain": 1917,
+  "url": 1106,
+  "email": 1741,
+  "sha256": 2978,
+  "sha1": 769,
+  "md5": 793,
+  "filename": 8
+ },
+ "clusters": {
+  "Contagious Interview": 7158,
+  "DPRK (unspecified cluster)": 354,
+  "DPRK laundering network": 146,
+  "Lazarus Group": 1409,
+  "TraderTraitor": 919,
+  "UNC1069": 457,
+  "Andariel": 558,
+  "AppleJeus": 192,
+  "APT37": 242,
+  "BlueNoroff": 435,
+  "Kimsuky": 1685,
+  "Konni": 310,
+  "Moonstone Sleet": 64
+ },
+ "unique_ipv4": 1332,
+ "asns": 310,
+ "top_asns": [
+  [
+   "AS14956",
+   "ROUTERHOSTING - RouterHosting LLC",
+   90,
+   "6.8%",
+   "Contagious Interview:65, Lazarus Group:11, UNC1069:7"
+  ],
+  [
+   "AS22612",
+   "NAMECHEAP-NET - Namecheap, Inc.",
+   78,
+   "5.9%",
+   "UNC1069:58, AppleJeus:8, Lazarus Group:7"
+  ],
+  [
+   "AS13335",
+   "CLOUDFLARENET - Cloudflare, Inc.",
+   67,
+   "5.0%",
+   "Kimsuky:64, Lazarus Group:2, TraderTraitor:1"
+  ],
+  [
+   "AS54290",
+   "HOSTWINDS - Hostwinds LLC.",
+   48,
+   "3.6%",
+   "BlueNoroff:18, Kimsuky:14, Lazarus Group:10"
+  ],
+  [
+   "AS24940",
+   "HETZNER-AS Hetzner Online GmbH",
+   36,
+   "2.7%",
+   "Contagious Interview:26, Lazarus Group:5, Konni:4"
+  ],
+  [
+   "AS397423",
+   "TIER-NET - Tier.Net Technologies LLC",
+   36,
+   "2.7%",
+   "Contagious Interview:33, DPRK (unspecified cluster):2, Lazarus Group:1"
+  ],
+  [
+   "AS4766",
+   "KIXS-AS-KR-KR - Korea Telecom",
+   33,
+   "2.5%",
+   "Kimsuky:24, Contagious Interview:10, APT37:3"
+  ],
+  [
+   "AS9009",
+   "M247 M247 Europe SRL",
+   30,
+   "2.3%",
+   "Contagious Interview:14, TraderTraitor:7, Lazarus Group:3"
+  ],
+  [
+   "AS135377",
+   "UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
+   30,
+   "2.3%",
+   "Kimsuky:28, DPRK (unspecified cluster):2"
+  ],
+  [
+   "AS16276",
+   "OVH OVH SAS",
+   25,
+   "1.9%",
+   "Contagious Interview:11, DPRK (unspecified cluster):4, Lazarus Group:3"
+  ]
+ ],
+ "countries": [
+  [
+   "US",
+   615
+  ],
+  [
+   "KR",
+   92
+  ],
+  [
+   "DE",
+   66
+  ],
+  [
+   "GB",
+   54
+  ],
+  [
+   "??",
+   43
+  ],
+  [
+   "HK",
+   42
+  ],
+  [
+   "RU",
+   32
+  ],
+  [
+   "FR",
+   31
+  ],
+  [
+   "RO",
+   31
+  ],
+  [
+   "MY",
+   26
+  ]
+ ],
+ "b24_ge3": 58,
+ "runs": 25,
+ "free_infra": [
+  [
+   "kro.kr (KR free DNS)",
+   23
+  ],
+  [
+   "o-r.kr (KR free DNS)",
+   23
+  ],
+  [
+   "n-e.kr (KR free DNS)",
+   15
+  ],
+  [
+   "linkpc.net",
+   13
+  ],
+  [
+   "onrender.com",
+   10
+  ],
+  [
+   "r-e.kr (KR free DNS)",
+   9
+  ],
+  [
+   "dothome.co.kr",
+   8
+  ],
+  [
+   "p-e.kr (KR free DNS)",
+   8
+  ],
+  [
+   "servehttp.com (No-IP)",
+   8
+  ],
+  [
+   "publicvm.com",
+   4
+  ]
+ ],
+ "url_ports": [
+  [
+   1224,
+   42
+  ],
+  [
+   8080,
+   7
+  ],
+  [
+   3000,
+   7
+  ],
+  [
+   27017,
+   7
+  ],
+  [
+   8443,
+   6
+  ],
+  [
+   8000,
+   6
+  ],
+  [
+   8010,
+   4
+  ],
+  [
+   443,
+   4
+  ],
+  [
+   8082,
+   3
+  ],
+  [
+   8086,
+   2
+  ]
+ ],
+ "packages": 1907,
+ "registry": {
+  "live": 572,
+  "security-holder": 1328,
+  "removed": 2,
+  "n": 5
+ },
+ "wallet_chains": {
+  "ETH/EVM": 867,
+  "TRX": 74,
+  "SOL?": 7,
+  "BTC": 295
+ },
+ "wallet_incidents": {
+  "other / unspecified": 94,
+  "Binance (2026)": 651,
+  "Tian/Li launderers": 20,
+  "Blender.io mixer": 46,
+  "Wu Huihui OTC": 17,
+  "Tornado Cash (Semenov)": 8,
+  "Sinbad mixer": 2,
+  "Cheil Credit Bank (OFAC 2025)": 53,
+  "Ronin (2022)": 8,
+  "Harmony Horizon (2022)": 255,
+  "Stake.com (2023)": 33,
+  "Bybit (2025)": 56
+ },
+ "multi_source": 134,
+ "cross_cluster": 433,
+ "peak_months": [
+  [
+   "2026-10",
+   1060
+  ],
+  [
+   "2025-10",
+   899
+  ],
+  [
+   "2026-04",
+   763
+  ],
+  [
+   "2025-11",
+   546
+  ],
+  [
+   "2026-02",
+   477
+  ]
+ ],
+ "dated": 9782,
+ "nonhost": 13790,
+ "lag_median_days": 46,
+ "tlds": [
+  [
+   "com",
+   881
+  ],
+  [
+   "xyz",
+   195
+  ],
+  [
+   "kr",
+   123
+  ],
+  [
+   "org",
+   112
+  ],
+  [
+   "us",
+   79
+  ],
+  [
+   "ink",
+   47
+  ],
+  [
+   "online",
+   43
+  ],
+  [
+   "work",
+   29
+  ],
+  [
+   "store",
+   27
+  ],
+  [
+   "live",
+   21
+  ]
+ ],
+ "kw": [
+  [
+   "meet",
+   89
+  ],
+  [
+   "api",
+   87
+  ],
+  [
+   "cloud",
+   78
+  ],
+  [
+   "zoom",
+   68
+  ],
+  [
+   "naver",
+   54
+  ],
+  [
+   "talent",
+   52
+  ],
+  [
+   "mail",
+   49
+  ],
+  [
+   "drive",
+   42
+  ],
+  [
+   "assess",
+   38
+  ],
+  [
+   "teams",
+   36
+  ]
+ ],
+ "email_domains": [
+  [
+   "gmail.com",
+   789
+  ],
+  [
+   "outlook.com",
+   417
+  ],
+  [
+   "hotmail.com",
+   216
+  ],
+  [
+   "proton.me",
+   43
+  ],
+  [
+   "googlemail.com",
+   10
+  ],
+  [
+   "freyaglam.shop",
+   9
+  ],
+  [
+   "outlook.kr",
+   7
+  ],
+  [
+   "tandlplith.se",
+   6
+  ]
+ ]
+}

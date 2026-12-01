@@ -1,0 +1,26 @@
+port,urls,clusters
+1224,42,Contagious Interview 40; DPRK (unspecified cluster) 2
+8080,7,Contagious Interview 5; BlueNoroff 1; Lazarus Group 1
+3000,7,Contagious Interview 7
+27017,7,Contagious Interview 7
+8443,6,Kimsuky 5; BlueNoroff 1
+8000,6,Lazarus Group 2; UNC1069 2; DPRK (unspecified cluster) 1
+8010,4,Contagious Interview 4
+443,4,Contagious Interview 1; DPRK (unspecified cluster) 1; Kimsuky 1
+8082,3,Andariel 3
+8086,2,Contagious Interview 2
+4809,2,Lazarus Group 2
+7443,1,Andariel 1
+7365,1,BlueNoroff 1
+8001,1,Contagious Interview 1
+6168,1,Contagious Interview 1
+5961,1,Contagious Interview 1
+1418,1,Contagious Interview 1
+1476,1,Contagious Interview 1
+8087,1,Contagious Interview 1
+3001,1,Kimsuky 1
+2096,1,Lazarus Group 1
+4806,1,Lazarus Group 1
+57877,1,TraderTraitor 1
+80,1,UNC1069 1
+9089,1,UNC1069 1
