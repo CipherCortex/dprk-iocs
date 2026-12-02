@@ -18645,6 +18645,21 @@
 "section": "confirmed"
 },
 {
+"type": "wallet",
+"indicator": "0xF7cA7d3614224F807202696Ecfe32dE055a38832",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "chain=ETH/EVM; SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance); on-chain address named in report; role per report (theft/laundering) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
 "type": "package",
 "indicator": "npm:2fa-exe",
 "cluster": "Contagious Interview",
@@ -57361,6 +57376,36 @@
 },
 {
 "type": "ipv4",
+"indicator": "193.160.32.10",
+"cluster": "Contagious Interview",
+"aliases": "Famous Chollima, DeceptiveDevelopment, Void Dokkaebi, Tenacious Pungsan, DEV#POPPER, PurpleBravo, UNC5342, CL-STA-0240 (MITRE G1052)",
+"date_reported": "2026-11-03",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://safedep.io/blog/antd-img-crop-forged-commit-overlord-stealer",
+"source_name": "SafeDep",
+"confidence": "confirmed",
+"notes": "antd-img-crop GitHub Repository Hijacked to Deliver OverLord Stealer (Safe Dep) tags=contagiousinterview,overlord,vscode",
+"added": "2026-12-01",
+"section": "confirmed"
+},
+{
+"type": "ipv4",
+"indicator": "208.84.100.64",
+"cluster": "Contagious Interview",
+"aliases": "Famous Chollima, DeceptiveDevelopment, Void Dokkaebi, Tenacious Pungsan, DEV#POPPER, PurpleBravo, UNC5342, CL-STA-0240 (MITRE G1052)",
+"date_reported": "2026-11-03",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://safedep.io/blog/antd-img-crop-forged-commit-overlord-stealer",
+"source_name": "SafeDep",
+"confidence": "confirmed",
+"notes": "antd-img-crop GitHub Repository Hijacked to Deliver OverLord Stealer (Safe Dep) tags=contagiousinterview,overlord,vscode",
+"added": "2026-12-01",
+"section": "confirmed"
+},
+{
+"type": "ipv4",
 "indicator": "103.179.142.155",
 "cluster": "Contagious Interview",
 "aliases": "Famous Chollima, DeceptiveDevelopment, Void Dokkaebi, Tenacious Pungsan, DEV#POPPER, PurpleBravo, UNC5342, CL-STA-0240 (MITRE G1052)",
@@ -61702,10 +61747,10 @@
 "date_reported": "2026-06-08",
 "date_observed_first": "",
 "date_observed_last": "",
-"source_url": "https://www.stormshield.com/news/cti-trigram-campaign | https://www.genians.co.kr/en/blog/threat_intelligence/kimsuky_ai_llm | https://www.genians.co.kr/blog/threat_intelligence/kimsuky_ai_llm | https://www.proofpoint.com/us/blog/threat-insight/dont-fear-repo-unkdeaddrop-phishing-campaign-targets-developers-steal",
-"source_name": "Stormshield | Genians | Proofpoint",
+"source_url": "https://www.genians.co.kr/en/blog/threat_intelligence/kimsuky_ai_llm | https://www.genians.co.kr/blog/threat_intelligence/kimsuky_ai_llm | https://www.proofpoint.com/us/blog/threat-insight/dont-fear-repo-unkdeaddrop-phishing-campaign-targets-developers-steal",
+"source_name": "Genians | Proofpoint",
 "confidence": "confirmed",
-"notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara || Kimsuky Integrates AI into Attack Operations, From AI-Generated Decoy Documents to a Local LLM (Genians) tags=asyncrat,gitpower,kimsuky,lnk,phishing || AI를 공격 체계에 접목하는 김수키, 미끼 문서 제작부터 로컬 LLM 구축까지 (Genians) tags=asyncrat,contagiousinterview,cryptocurrency,cve-2026-68820,deepfake,dreamjob,famouschollima,foresttiger,fudmodule,gitpower,gunra,itworker,jaspersleet,kimsuky,la || Don't Fear the Repo: UNK_DeadDrop Phishing Campaign Targets Developers to Steal Cryptocurrency (Proofpoint) tags=contagiousinterview,githu",
+"notes": "Kimsuky Integrates AI into Attack Operations, From AI-Generated Decoy Documents to a Local LLM (Genians) tags=asyncrat,gitpower,kimsuky,lnk,phishing || AI를 공격 체계에 접목하는 김수키, 미끼 문서 제작부터 로컬 LLM 구축까지 (Genians) tags=asyncrat,contagiousinterview,cryptocurrency,cve-2026-68820,deepfake,dreamjob,famouschollima,foresttiger,fudmodule,gitpower,gunra,itworker,jaspersleet,kimsuky,la || Don't Fear the Repo: UNK_DeadDrop Phishing Campaign Targets Developers to Steal Cryptocurrency (Proofpoint) tags=contagiousinterview,github,phishing,unk_deaddrop,vscode",
 "added": "2026-12-01",
 "section": "confirmed"
 },
@@ -62116,36 +62161,6 @@
 },
 {
 "type": "ipv4",
-"indicator": "193.160.32.10",
-"cluster": "Kimsuky; Contagious Interview",
-"aliases": "APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094) | Famous Chollima, DeceptiveDevelopment, Void Dokkaebi, Tenacious Pungsan, DEV#POPPER, PurpleBravo, UNC5342, CL-STA-0240 (MITRE G1052)",
-"date_reported": "2026-11-03",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://www.stormshield.com/news/cti-trigram-campaign | https://safedep.io/blog/antd-img-crop-forged-commit-overlord-stealer",
-"source_name": "Stormshield | SafeDep",
-"confidence": "confirmed",
-"notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara || antd-img-crop GitHub Repository Hijacked to Deliver OverLord Stealer (Safe Dep) tags=contagiousinterview,overlord,vscode",
-"added": "2026-12-01",
-"section": "confirmed"
-},
-{
-"type": "ipv4",
-"indicator": "208.84.100.64",
-"cluster": "Kimsuky; Contagious Interview",
-"aliases": "APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094) | Famous Chollima, DeceptiveDevelopment, Void Dokkaebi, Tenacious Pungsan, DEV#POPPER, PurpleBravo, UNC5342, CL-STA-0240 (MITRE G1052)",
-"date_reported": "2026-11-03",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://www.stormshield.com/news/cti-trigram-campaign | https://safedep.io/blog/antd-img-crop-forged-commit-overlord-stealer",
-"source_name": "Stormshield | SafeDep",
-"confidence": "confirmed",
-"notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara || antd-img-crop GitHub Repository Hijacked to Deliver OverLord Stealer (Safe Dep) tags=contagiousinterview,overlord,vscode",
-"added": "2026-12-01",
-"section": "confirmed"
-},
-{
-"type": "ipv4",
 "indicator": "146.19.215.187",
 "cluster": "Kimsuky",
 "aliases": "APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094)",
@@ -62156,7 +62171,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -62171,7 +62186,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -62186,7 +62201,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -62201,7 +62216,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -62216,7 +62231,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -62231,7 +62246,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -62246,7 +62261,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -62261,7 +62276,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -62276,7 +62291,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -62291,7 +62306,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -62366,6 +62381,36 @@
 "source_name": "Genians",
 "confidence": "confirmed",
 "notes": "Analysis of NodeLinkRAT, a New North Korea-Linked RAT Abusing Public Note Services as C2 (Genians) tags=fileless,kimsuky,lnk,phishing,xenorat || 공개 메모 서비스를 C2로 악용한 북한 연계 신종 NodeLinkRAT 분석 (Genians) tags=fileless,kimsuky,lnk,phishing,xenorat",
+"added": "2026-12-01",
+"section": "confirmed"
+},
+{
+"type": "ipv4",
+"indicator": "104.253.175.177",
+"cluster": "Kimsuky",
+"aliases": "APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094)",
+"date_reported": "2026-11-19",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
+"source_name": "AhnLab ASEC",
+"confidence": "confirmed",
+"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
+"added": "2026-12-01",
+"section": "confirmed"
+},
+{
+"type": "ipv4",
+"indicator": "31.59.138.144",
+"cluster": "Kimsuky",
+"aliases": "APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094)",
+"date_reported": "2026-11-19",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
+"source_name": "AhnLab ASEC",
+"confidence": "confirmed",
+"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
 "added": "2026-12-01",
 "section": "confirmed"
 },
@@ -65756,37 +65801,7 @@
 "source_name": "Security Alliance (SEAL)",
 "confidence": "confirmed",
 "notes": "SEAL weekly stats: 4-11 Nov, 2026 (Security Alliance) tags=accurasofthire,binance,bitrefill,bluenoroff,clickfix,cloudzy,contagiousinterview,deepfake,devpopper,driftprotocol,etherhiding,facestealer,fileless,kimsuky,lazar",
-"added": "2026-12-01",
-"section": "confirmed"
-},
-{
-"type": "ipv4",
-"indicator": "104.253.175.177",
-"cluster": "TraderTraitor; Kimsuky",
-"aliases": "Jade Sleet, Slow Pisces, UNC4899, Pukchong, TEMP.Hermit-adjacent | APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094)",
-"date_reported": "2026-11-19",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
-"source_name": "AhnLab ASEC",
-"confidence": "confirmed",
-"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=accurasofthire,apt38,artex,autoit,beavertail,binance,contagiousinterview,etherhiding,forfeiture,kimsuky,lazarus,lnk,macos,meshagent,moneylaundering,nullreceiver || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
-"added": "2026-12-01",
-"section": "confirmed"
-},
-{
-"type": "ipv4",
-"indicator": "31.59.138.144",
-"cluster": "TraderTraitor; Kimsuky",
-"aliases": "Jade Sleet, Slow Pisces, UNC4899, Pukchong, TEMP.Hermit-adjacent | APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094)",
-"date_reported": "2026-11-19",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
-"source_name": "AhnLab ASEC",
-"confidence": "confirmed",
-"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=accurasofthire,apt38,artex,autoit,beavertail,binance,contagiousinterview,etherhiding,forfeiture,kimsuky,lazarus,lnk,macos,meshagent,moneylaundering,nullreceiver || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -71056,6 +71071,36 @@
 },
 {
 "type": "host",
+"indicator": "193.160.32.10",
+"cluster": "Contagious Interview",
+"aliases": "Famous Chollima, DeceptiveDevelopment, Void Dokkaebi, Tenacious Pungsan, DEV#POPPER, PurpleBravo, UNC5342, CL-STA-0240 (MITRE G1052)",
+"date_reported": "2026-11-03",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://www.shodan.io/host/193.160.32.10 | https://safedep.io/blog/antd-img-crop-forged-commit-overlord-stealer",
+"source_name": "Shodan (host lookup) | SafeDep",
+"confidence": "confirmed",
+"notes": "Shodan host lookup 2026-12-01: ports=80,8090,443,3269,22; org=Shock Hosting LLC; asn=AS206216; cc=US; shodan_last_update=2026-11-30; hostnames=api.fallgganata.ink; titles=503 Service Temporarily Unavailable / Directory listing for / / DocSeal — Sealed Document; cert_cn=api.fallgganata.ink; basis=pinned reported IP (not a pivot), reported by SafeDep",
+"added": "2026-12-01",
+"section": "confirmed"
+},
+{
+"type": "host",
+"indicator": "208.84.100.64",
+"cluster": "Contagious Interview",
+"aliases": "Famous Chollima, DeceptiveDevelopment, Void Dokkaebi, Tenacious Pungsan, DEV#POPPER, PurpleBravo, UNC5342, CL-STA-0240 (MITRE G1052)",
+"date_reported": "2026-11-03",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://www.shodan.io/host/208.84.100.64 | https://safedep.io/blog/antd-img-crop-forged-commit-overlord-stealer",
+"source_name": "Shodan (host lookup) | SafeDep",
+"confidence": "confirmed",
+"notes": "Shodan host lookup 2026-12-01: ports=80,443,8765,22; org=Fro LLC; asn=AS22295; cc=CA; shodan_last_update=2026-11-29; hostnames=animocacouncil.xyz,www.animocacouncil.xyz; titles=CARV | Careers / Private Invitation | Animoca Brands Careers; cert_cn=animocacouncil.xyz; basis=pinned reported IP (not a pivot), reported by SafeDep",
+"added": "2026-12-01",
+"section": "confirmed"
+},
+{
+"type": "host",
 "indicator": "138.226.247.154",
 "cluster": "Contagious Interview",
 "aliases": "Famous Chollima, DeceptiveDevelopment, Void Dokkaebi, Tenacious Pungsan, DEV#POPPER, PurpleBravo, UNC5342, CL-STA-0240 (MITRE G1052)",
@@ -73567,10 +73612,10 @@
 "date_reported": "2026-06-08",
 "date_observed_first": "",
 "date_observed_last": "",
-"source_url": "https://www.shodan.io/host/170.205.29.83 | https://www.stormshield.com/news/cti-trigram-campaign | https://www.genians.co.kr/en/blog/threat_intelligence/kimsuky_ai_llm | https://www.genians.co.kr/blog/threat_intelligence/kimsuky_ai_llm | https://www.proofpoint.com/us/blog/threat-insight/dont-fear-repo-unkdeaddrop-phishing-campaign-targets-developers-steal",
-"source_name": "Shodan (host lookup) | Stormshield | Genians | Proofpoint",
+"source_url": "https://www.shodan.io/host/170.205.29.83 | https://www.genians.co.kr/en/blog/threat_intelligence/kimsuky_ai_llm | https://www.genians.co.kr/blog/threat_intelligence/kimsuky_ai_llm | https://www.proofpoint.com/us/blog/threat-insight/dont-fear-repo-unkdeaddrop-phishing-campaign-targets-developers-steal",
+"source_name": "Shodan (host lookup) | Genians | Proofpoint",
 "confidence": "confirmed",
-"notes": "Shodan host lookup 2026-12-01: ports=3389; org=Advin Services LLC; asn=AS206216; cc=JP; shodan_last_update=2026-11-28; cert_cn=s8415; basis=pinned reported IP (not a pivot), reported by Stormshield | Genians | Proofpoint",
+"notes": "Shodan host lookup 2026-12-01: ports=3389; org=Advin Services LLC; asn=AS206216; cc=JP; shodan_last_update=2026-11-28; cert_cn=s8415; basis=pinned reported IP (not a pivot), reported by Genians | Proofpoint",
 "added": "2026-12-01",
 "section": "confirmed"
 },
@@ -73876,36 +73921,6 @@
 },
 {
 "type": "host",
-"indicator": "193.160.32.10",
-"cluster": "Kimsuky; Contagious Interview",
-"aliases": "APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094) | Famous Chollima, DeceptiveDevelopment, Void Dokkaebi, Tenacious Pungsan, DEV#POPPER, PurpleBravo, UNC5342, CL-STA-0240 (MITRE G1052)",
-"date_reported": "2026-11-03",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://www.shodan.io/host/193.160.32.10 | https://www.stormshield.com/news/cti-trigram-campaign | https://safedep.io/blog/antd-img-crop-forged-commit-overlord-stealer",
-"source_name": "Shodan (host lookup) | Stormshield | SafeDep",
-"confidence": "confirmed",
-"notes": "Shodan host lookup 2026-12-01: ports=80,8090,443,3269,22; org=Shock Hosting LLC; asn=AS206216; cc=US; shodan_last_update=2026-11-30; hostnames=api.fallgganata.ink; titles=503 Service Temporarily Unavailable / Directory listing for / / DocSeal — Sealed Document; cert_cn=api.fallgganata.ink; basis=pinned reported IP (not a pivot), reported by Stormshield | SafeDep",
-"added": "2026-12-01",
-"section": "confirmed"
-},
-{
-"type": "host",
-"indicator": "208.84.100.64",
-"cluster": "Kimsuky; Contagious Interview",
-"aliases": "APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094) | Famous Chollima, DeceptiveDevelopment, Void Dokkaebi, Tenacious Pungsan, DEV#POPPER, PurpleBravo, UNC5342, CL-STA-0240 (MITRE G1052)",
-"date_reported": "2026-11-03",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://www.shodan.io/host/208.84.100.64 | https://www.stormshield.com/news/cti-trigram-campaign | https://safedep.io/blog/antd-img-crop-forged-commit-overlord-stealer",
-"source_name": "Shodan (host lookup) | Stormshield | SafeDep",
-"confidence": "confirmed",
-"notes": "Shodan host lookup 2026-12-01: ports=80,443,8765,22; org=Fro LLC; asn=AS22295; cc=CA; shodan_last_update=2026-11-29; hostnames=animocacouncil.xyz,www.animocacouncil.xyz; titles=CARV | Careers / Private Invitation | Animoca Brands Careers; cert_cn=animocacouncil.xyz; basis=pinned reported IP (not a pivot), reported by Stormshield | SafeDep",
-"added": "2026-12-01",
-"section": "confirmed"
-},
-{
-"type": "host",
 "indicator": "170.205.28.251",
 "cluster": "Kimsuky",
 "aliases": "APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094)",
@@ -73916,7 +73931,7 @@
 "source_name": "Shodan (host lookup) | Stormshield",
 "confidence": "medium",
 "notes": "Shodan host lookup 2026-12-01: ports=80,443; org=Advin Services LLC; asn=AS22295; cc=US; shodan_last_update=2026-11-20; hostnames=www.albedorb.world,albedorb.world; titles=301 Moved Permanently / 502 Bad Gateway; cert_cn=albedorb.world; basis=pinned reported IP (not a pivot), reported by Stormshield",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -73931,7 +73946,7 @@
 "source_name": "Shodan (host lookup) | Stormshield",
 "confidence": "medium",
 "notes": "Shodan host lookup 2026-12-01: ports=80,8000,443,22; org=Advin Services LLC; asn=AS206216; cc=US; shodan_last_update=2026-11-28; hostnames=almanac.3dscenebox.online; titles=301 Moved Permanently / Dashboard / Home; cert_cn=almanac.3dscenebox.online; basis=pinned reported IP (not a pivot), reported by Stormshield",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -73946,7 +73961,7 @@
 "source_name": "Shodan (host lookup) | Stormshield",
 "confidence": "medium",
 "notes": "Shodan host lookup 2026-12-01: ports=80,443,22; org=Advin Services LLC; asn=AS206216; cc=US; shodan_last_update=2026-11-25; hostnames=api.fallgganata.ink; titles=301 Moved Permanently / Error; cert_cn=api.fallgganata.ink; basis=pinned reported IP (not a pivot), reported by Stormshield",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -73961,7 +73976,7 @@
 "source_name": "Shodan (host lookup) | Stormshield",
 "confidence": "medium",
 "notes": "Shodan host lookup 2026-12-01: ports=80,443,22; org=Advin Services LLC; asn=AS22295; cc=US; shodan_last_update=2026-12-01; titles=301 Moved Permanently; basis=pinned reported IP (not a pivot), reported by Stormshield",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -73976,7 +73991,7 @@
 "source_name": "Shodan (host lookup) | Stormshield",
 "confidence": "medium",
 "notes": "Shodan host lookup 2026-12-01: ports=80,443,22; org=Shock Hosting LLC; asn=AS206216; cc=US; shodan_last_update=2026-11-30; hostnames=www.apexbuilders.site,apexbuilders.site; titles=301 Moved Permanently / 502 Bad Gateway; cert_cn=apexbuilders.site; basis=pinned reported IP (not a pivot), reported by Stormshield",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -73991,7 +74006,7 @@
 "source_name": "Shodan (host lookup) | Stormshield",
 "confidence": "medium",
 "notes": "Shodan host lookup 2026-12-01: ports=80,443,22; org=Shock Hosting LLC; asn=AS206216; cc=US; shodan_last_update=2026-11-30; hostnames=ip-193-160-32-243.my-advin.com; titles=301 Moved Permanently; basis=pinned reported IP (not a pivot), reported by Stormshield",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -74006,7 +74021,7 @@
 "source_name": "Shodan (host lookup) | Stormshield",
 "confidence": "medium",
 "notes": "Shodan host lookup 2026-12-01: ports=8000,80,6001,6002,22,443; org=Advin Services LLC; asn=AS22295; cc=US; shodan_last_update=2026-11-30; titles=Coolify; cert_cn=TRAEFIK DEFAULT CERT; basis=pinned reported IP (not a pivot), reported by Stormshield",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -74021,7 +74036,7 @@
 "source_name": "Shodan (host lookup) | Stormshield",
 "confidence": "medium",
 "notes": "Shodan host lookup 2026-12-01: ports=80,443; org=Internet Utilities NA LLC; asn=AS22295; cc=FR; shodan_last_update=2026-11-19; hostnames=www.buildwithsaga.site,buildwithsaga.site; titles=301 Moved Permanently / 502 Bad Gateway; cert_cn=buildwithsaga.site; basis=pinned reported IP (not a pivot), reported by Stormshield",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -74096,6 +74111,36 @@
 "source_name": "Shodan (host lookup) | Genians",
 "confidence": "confirmed",
 "notes": "Shodan host lookup 2026-12-01: ports=80,3389; org=Korea Telecom; asn=AS4766; cc=KR; shodan_last_update=2026-12-01; titles=\r\n\t\t\tHYUNDAI TELECOM-입주자 사이트\r\n\t\t; cert_cn=MGNT; basis=pinned reported IP (not a pivot), reported by Genians",
+"added": "2026-12-01",
+"section": "confirmed"
+},
+{
+"type": "host",
+"indicator": "104.253.175.177",
+"cluster": "Kimsuky",
+"aliases": "APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094)",
+"date_reported": "2026-11-19",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://www.shodan.io/host/104.253.175.177 | https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
+"source_name": "Shodan (host lookup) | AhnLab ASEC",
+"confidence": "confirmed",
+"notes": "Shodan host lookup 2026-12-01: ports=80,22; org=EGIHosting; asn=AS211273; cc=US; shodan_last_update=2026-11-30; titles=Apache2 Ubuntu Default Page: It works; basis=pinned reported IP (not a pivot), reported by AhnLab ASEC",
+"added": "2026-12-01",
+"section": "confirmed"
+},
+{
+"type": "host",
+"indicator": "31.59.138.144",
+"cluster": "Kimsuky",
+"aliases": "APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094)",
+"date_reported": "2026-11-19",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://www.shodan.io/host/31.59.138.144 | https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
+"source_name": "Shodan (host lookup) | AhnLab ASEC",
+"confidence": "confirmed",
+"notes": "Shodan host lookup 2026-12-01: ports=80,22; org=Private Customer; asn=AS56971; cc=DE; shodan_last_update=2026-11-24; titles=OPFS Error Recovery Demo; basis=pinned reported IP (not a pivot), reported by AhnLab ASEC",
 "added": "2026-12-01",
 "section": "confirmed"
 },
@@ -75521,37 +75566,7 @@
 "source_name": "Shodan (host lookup) | Security Alliance (SEAL)",
 "confidence": "confirmed",
 "notes": "Shodan host lookup 2026-12-01: ports=2096,2082,2083,2052,2053,2086,2087,2095,80,8880,8080,8443,443; org=Cloudflare, Inc.; asn=AS13335; cc=US; shodan_last_update=2026-12-01; hostnames=thekimfoundation.org; titles=400 The plain HTTP request was sent to HTTPS port / Home - The Kim Foundation; cert_cn=thekimfoundation.org; basis=pinned reported IP (not a pivot), reported by Security Alliance (SEAL)",
-"added": "2026-12-01",
-"section": "confirmed"
-},
-{
-"type": "host",
-"indicator": "104.253.175.177",
-"cluster": "TraderTraitor; Kimsuky",
-"aliases": "Jade Sleet, Slow Pisces, UNC4899, Pukchong, TEMP.Hermit-adjacent | APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094)",
-"date_reported": "2026-11-19",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://www.shodan.io/host/104.253.175.177 | https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
-"source_name": "Shodan (host lookup) | AhnLab ASEC",
-"confidence": "confirmed",
-"notes": "Shodan host lookup 2026-12-01: ports=80,22; org=EGIHosting; asn=AS211273; cc=US; shodan_last_update=2026-11-30; titles=Apache2 Ubuntu Default Page: It works; basis=pinned reported IP (not a pivot), reported by AhnLab ASEC",
-"added": "2026-12-01",
-"section": "confirmed"
-},
-{
-"type": "host",
-"indicator": "31.59.138.144",
-"cluster": "TraderTraitor; Kimsuky",
-"aliases": "Jade Sleet, Slow Pisces, UNC4899, Pukchong, TEMP.Hermit-adjacent | APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094)",
-"date_reported": "2026-11-19",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://www.shodan.io/host/31.59.138.144 | https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
-"source_name": "Shodan (host lookup) | AhnLab ASEC",
-"confidence": "confirmed",
-"notes": "Shodan host lookup 2026-12-01: ports=80,22; org=Private Customer; asn=AS56971; cc=DE; shodan_last_update=2026-11-24; titles=OPFS Error Recovery Demo; basis=pinned reported IP (not a pivot), reported by AhnLab ASEC",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -85561,6 +85576,21 @@
 },
 {
 "type": "domain",
+"indicator": "api.fallgganata.ink",
+"cluster": "Contagious Interview",
+"aliases": "Famous Chollima, DeceptiveDevelopment, Void Dokkaebi, Tenacious Pungsan, DEV#POPPER, PurpleBravo, UNC5342, CL-STA-0240 (MITRE G1052)",
+"date_reported": "2026-11-03",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://safedep.io/blog/antd-img-crop-forged-commit-overlord-stealer",
+"source_name": "SafeDep",
+"confidence": "confirmed",
+"notes": "antd-img-crop GitHub Repository Hijacked to Deliver OverLord Stealer (Safe Dep) tags=contagiousinterview,overlord,vscode",
+"added": "2026-12-01",
+"section": "confirmed"
+},
+{
+"type": "domain",
 "indicator": "api.gaganata.ink",
 "cluster": "Contagious Interview",
 "aliases": "Famous Chollima, DeceptiveDevelopment, Void Dokkaebi, Tenacious Pungsan, DEV#POPPER, PurpleBravo, UNC5342, CL-STA-0240 (MITRE G1052)",
@@ -85591,6 +85621,21 @@
 },
 {
 "type": "domain",
+"indicator": "dashboard.gaganata.ink",
+"cluster": "Contagious Interview",
+"aliases": "Famous Chollima, DeceptiveDevelopment, Void Dokkaebi, Tenacious Pungsan, DEV#POPPER, PurpleBravo, UNC5342, CL-STA-0240 (MITRE G1052)",
+"date_reported": "2026-11-03",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://safedep.io/blog/antd-img-crop-forged-commit-overlord-stealer",
+"source_name": "SafeDep",
+"confidence": "confirmed",
+"notes": "antd-img-crop GitHub Repository Hijacked to Deliver OverLord Stealer (Safe Dep) tags=contagiousinterview,overlord,vscode",
+"added": "2026-12-01",
+"section": "confirmed"
+},
+{
+"type": "domain",
 "indicator": "fallgganata.ink",
 "cluster": "Contagious Interview",
 "aliases": "Famous Chollima, DeceptiveDevelopment, Void Dokkaebi, Tenacious Pungsan, DEV#POPPER, PurpleBravo, UNC5342, CL-STA-0240 (MITRE G1052)",
@@ -85607,6 +85652,21 @@
 {
 "type": "domain",
 "indicator": "gaganata.ink",
+"cluster": "Contagious Interview",
+"aliases": "Famous Chollima, DeceptiveDevelopment, Void Dokkaebi, Tenacious Pungsan, DEV#POPPER, PurpleBravo, UNC5342, CL-STA-0240 (MITRE G1052)",
+"date_reported": "2026-11-03",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://safedep.io/blog/antd-img-crop-forged-commit-overlord-stealer",
+"source_name": "SafeDep",
+"confidence": "confirmed",
+"notes": "antd-img-crop GitHub Repository Hijacked to Deliver OverLord Stealer (Safe Dep) tags=contagiousinterview,overlord,vscode",
+"added": "2026-12-01",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "icagllmbt.space",
 "cluster": "Contagious Interview",
 "aliases": "Famous Chollima, DeceptiveDevelopment, Void Dokkaebi, Tenacious Pungsan, DEV#POPPER, PurpleBravo, UNC5342, CL-STA-0240 (MITRE G1052)",
 "date_reported": "2026-11-03",
@@ -87611,36 +87671,6 @@
 "source_name": "Security Alliance (SEAL)",
 "confidence": "medium",
 "notes": "SEAL weekly stats: Sept 1-8, 2026 (Security Alliance) tags=phishing,trend",
-"added": "2026-12-01",
-"section": "confirmed"
-},
-{
-"type": "domain",
-"indicator": "macdev.slab.com",
-"cluster": "DPRK (unspecified cluster)",
-"aliases": "Source attributes to North Korea without naming a cluster",
-"date_reported": "2026-11-11",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://constella.ai/blog/a-potential-binance-employees-mac-was-infected-seconds-after-a-fake-homebrew-ad",
-"source_name": "Constella",
-"confidence": "medium",
-"notes": "A Potential Binance Employee's Mac Was Infected Seconds After a Fake Homebrew Ad (Constella) tags=binance,macos",
-"added": "2026-12-01",
-"section": "confirmed"
-},
-{
-"type": "domain",
-"indicator": "pilautfile.com",
-"cluster": "DPRK (unspecified cluster)",
-"aliases": "Source attributes to North Korea without naming a cluster",
-"date_reported": "2026-11-11",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://constella.ai/blog/a-potential-binance-employees-mac-was-infected-seconds-after-a-fake-homebrew-ad",
-"source_name": "Constella",
-"confidence": "medium",
-"notes": "A Potential Binance Employee's Mac Was Infected Seconds After a Fake Homebrew Ad (Constella) tags=binance,macos",
 "added": "2026-12-01",
 "section": "confirmed"
 },
@@ -93796,141 +93826,6 @@
 },
 {
 "type": "domain",
-"indicator": "celestiatalents.xyz",
-"cluster": "Kimsuky; UNC1069",
-"aliases": "APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094) | GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
-"date_reported": "2026-10-27",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://www.stormshield.com/news/cti-trigram-campaign | https://radar.securityalliance.org/seal-weekly-stats-20-27-oct-2026",
-"source_name": "Stormshield | Security Alliance (SEAL)",
-"confidence": "confirmed",
-"notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara || SEAL weekly stats: 20-27 Oct, 2026 (Security Alliance) tags=contagiousinterview,sint-69,unc1069",
-"added": "2026-12-01",
-"section": "confirmed"
-},
-{
-"type": "domain",
-"indicator": "initiatalents.xyz",
-"cluster": "Kimsuky; UNC1069",
-"aliases": "APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094) | GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
-"date_reported": "2026-10-27",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://www.stormshield.com/news/cti-trigram-campaign | https://radar.securityalliance.org/seal-weekly-stats-20-27-oct-2026",
-"source_name": "Stormshield | Security Alliance (SEAL)",
-"confidence": "confirmed",
-"notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara || SEAL weekly stats: 20-27 Oct, 2026 (Security Alliance) tags=contagiousinterview,sint-69,unc1069",
-"added": "2026-12-01",
-"section": "confirmed"
-},
-{
-"type": "domain",
-"indicator": "lineahires.xyz",
-"cluster": "Kimsuky; UNC1069",
-"aliases": "APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094) | GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
-"date_reported": "2026-10-27",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://www.stormshield.com/news/cti-trigram-campaign | https://radar.securityalliance.org/seal-weekly-stats-20-27-oct-2026",
-"source_name": "Stormshield | Security Alliance (SEAL)",
-"confidence": "confirmed",
-"notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara || SEAL weekly stats: 20-27 Oct, 2026 (Security Alliance) tags=contagiousinterview,sint-69,unc1069",
-"added": "2026-12-01",
-"section": "confirmed"
-},
-{
-"type": "domain",
-"indicator": "minatalents.xyz",
-"cluster": "Kimsuky; UNC1069",
-"aliases": "APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094) | GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
-"date_reported": "2026-10-27",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://www.stormshield.com/news/cti-trigram-campaign | https://radar.securityalliance.org/seal-weekly-stats-20-27-oct-2026",
-"source_name": "Stormshield | Security Alliance (SEAL)",
-"confidence": "confirmed",
-"notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara || SEAL weekly stats: 20-27 Oct, 2026 (Security Alliance) tags=contagiousinterview,sint-69,unc1069",
-"added": "2026-12-01",
-"section": "confirmed"
-},
-{
-"type": "domain",
-"indicator": "movementhires.xyz",
-"cluster": "Kimsuky; UNC1069",
-"aliases": "APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094) | GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
-"date_reported": "2026-10-27",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://www.stormshield.com/news/cti-trigram-campaign | https://radar.securityalliance.org/seal-weekly-stats-20-27-oct-2026",
-"source_name": "Stormshield | Security Alliance (SEAL)",
-"confidence": "confirmed",
-"notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara || SEAL weekly stats: 20-27 Oct, 2026 (Security Alliance) tags=contagiousinterview,sint-69,unc1069",
-"added": "2026-12-01",
-"section": "confirmed"
-},
-{
-"type": "domain",
-"indicator": "ritualhires.xyz",
-"cluster": "Kimsuky; UNC1069",
-"aliases": "APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094) | GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
-"date_reported": "2026-10-27",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://www.stormshield.com/news/cti-trigram-campaign | https://radar.securityalliance.org/seal-weekly-stats-20-27-oct-2026",
-"source_name": "Stormshield | Security Alliance (SEAL)",
-"confidence": "confirmed",
-"notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara || SEAL weekly stats: 20-27 Oct, 2026 (Security Alliance) tags=contagiousinterview,sint-69,unc1069",
-"added": "2026-12-01",
-"section": "confirmed"
-},
-{
-"type": "domain",
-"indicator": "seihires.xyz",
-"cluster": "Kimsuky; UNC1069",
-"aliases": "APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094) | GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
-"date_reported": "2026-10-27",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://www.stormshield.com/news/cti-trigram-campaign | https://radar.securityalliance.org/seal-weekly-stats-20-27-oct-2026",
-"source_name": "Stormshield | Security Alliance (SEAL)",
-"confidence": "confirmed",
-"notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara || SEAL weekly stats: 20-27 Oct, 2026 (Security Alliance) tags=contagiousinterview,sint-69,unc1069",
-"added": "2026-12-01",
-"section": "confirmed"
-},
-{
-"type": "domain",
-"indicator": "workwithbera.xyz",
-"cluster": "Kimsuky; UNC1069",
-"aliases": "APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094) | GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
-"date_reported": "2026-10-27",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://www.stormshield.com/news/cti-trigram-campaign | https://radar.securityalliance.org/seal-weekly-stats-20-27-oct-2026",
-"source_name": "Stormshield | Security Alliance (SEAL)",
-"confidence": "confirmed",
-"notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara || SEAL weekly stats: 20-27 Oct, 2026 (Security Alliance) tags=contagiousinterview,sint-69,unc1069",
-"added": "2026-12-01",
-"section": "confirmed"
-},
-{
-"type": "domain",
-"indicator": "api.fallgganata.ink",
-"cluster": "Kimsuky; Contagious Interview",
-"aliases": "APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094) | Famous Chollima, DeceptiveDevelopment, Void Dokkaebi, Tenacious Pungsan, DEV#POPPER, PurpleBravo, UNC5342, CL-STA-0240 (MITRE G1052)",
-"date_reported": "2026-11-03",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://www.stormshield.com/news/cti-trigram-campaign | https://safedep.io/blog/antd-img-crop-forged-commit-overlord-stealer",
-"source_name": "Stormshield | SafeDep",
-"confidence": "confirmed",
-"notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara || antd-img-crop GitHub Repository Hijacked to Deliver OverLord Stealer (Safe Dep) tags=contagiousinterview,overlord,vscode",
-"added": "2026-12-01",
-"section": "confirmed"
-},
-{
-"type": "domain",
 "indicator": "asdkjcn30r9.mygamesonline.org",
 "cluster": "Kimsuky",
 "aliases": "APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094)",
@@ -93946,36 +93841,6 @@
 },
 {
 "type": "domain",
-"indicator": "dashboard.gaganata.ink",
-"cluster": "Kimsuky; Contagious Interview",
-"aliases": "APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094) | Famous Chollima, DeceptiveDevelopment, Void Dokkaebi, Tenacious Pungsan, DEV#POPPER, PurpleBravo, UNC5342, CL-STA-0240 (MITRE G1052)",
-"date_reported": "2026-11-03",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://www.stormshield.com/news/cti-trigram-campaign | https://safedep.io/blog/antd-img-crop-forged-commit-overlord-stealer",
-"source_name": "Stormshield | SafeDep",
-"confidence": "confirmed",
-"notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara || antd-img-crop GitHub Repository Hijacked to Deliver OverLord Stealer (Safe Dep) tags=contagiousinterview,overlord,vscode",
-"added": "2026-12-01",
-"section": "confirmed"
-},
-{
-"type": "domain",
-"indicator": "icagllmbt.space",
-"cluster": "Kimsuky; Contagious Interview",
-"aliases": "APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094) | Famous Chollima, DeceptiveDevelopment, Void Dokkaebi, Tenacious Pungsan, DEV#POPPER, PurpleBravo, UNC5342, CL-STA-0240 (MITRE G1052)",
-"date_reported": "2026-11-03",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://www.stormshield.com/news/cti-trigram-campaign | https://safedep.io/blog/antd-img-crop-forged-commit-overlord-stealer",
-"source_name": "Stormshield | SafeDep",
-"confidence": "confirmed",
-"notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara || antd-img-crop GitHub Repository Hijacked to Deliver OverLord Stealer (Safe Dep) tags=contagiousinterview,overlord,vscode",
-"added": "2026-12-01",
-"section": "confirmed"
-},
-{
-"type": "domain",
 "indicator": "albedorb.space",
 "cluster": "Kimsuky",
 "aliases": "APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094)",
@@ -93986,7 +93851,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94001,7 +93866,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94016,7 +93881,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94031,7 +93896,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94046,7 +93911,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94061,7 +93926,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94076,7 +93941,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94091,7 +93956,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94106,7 +93971,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94121,7 +93986,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94136,7 +94001,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94151,7 +94016,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94166,7 +94031,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94181,7 +94046,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94196,7 +94061,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94211,7 +94076,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94226,7 +94091,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94241,7 +94106,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94256,7 +94121,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94271,7 +94136,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94286,7 +94151,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94301,7 +94166,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94316,7 +94181,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94331,7 +94196,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94346,7 +94211,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94361,7 +94226,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94376,7 +94241,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94391,7 +94256,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94406,7 +94271,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94421,7 +94286,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94436,7 +94301,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94451,7 +94316,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94466,7 +94331,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94481,7 +94346,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94496,7 +94361,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94511,7 +94376,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94526,7 +94391,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94541,7 +94406,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94556,7 +94421,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94571,7 +94436,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94586,7 +94451,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94601,7 +94466,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94616,7 +94481,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94631,7 +94496,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94646,7 +94511,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94661,7 +94526,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94676,7 +94541,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94691,7 +94556,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94706,7 +94571,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94721,7 +94586,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94736,7 +94601,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94751,7 +94616,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94766,7 +94631,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94781,7 +94646,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94796,7 +94661,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94811,7 +94676,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94826,7 +94691,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94841,7 +94706,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94856,7 +94721,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94871,7 +94736,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94886,7 +94751,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94901,7 +94766,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94916,7 +94781,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94931,7 +94796,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94946,7 +94811,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94961,7 +94826,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94976,7 +94841,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -94991,7 +94856,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95006,7 +94871,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95021,7 +94886,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95036,7 +94901,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95051,7 +94916,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95066,7 +94931,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95081,7 +94946,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95096,7 +94961,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95111,7 +94976,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95126,7 +94991,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95141,7 +95006,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95156,7 +95021,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95171,7 +95036,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95186,7 +95051,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95201,7 +95066,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95216,7 +95081,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95231,7 +95096,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95246,7 +95111,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95261,7 +95126,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95276,7 +95141,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95291,7 +95156,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95306,7 +95171,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95321,7 +95186,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95336,7 +95201,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95351,7 +95216,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95366,7 +95231,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95381,7 +95246,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95396,7 +95261,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95411,7 +95276,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95426,7 +95291,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95441,7 +95306,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95456,7 +95321,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95471,7 +95336,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95486,7 +95351,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95501,7 +95366,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95516,7 +95381,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95531,7 +95396,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95546,7 +95411,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95561,7 +95426,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95576,7 +95441,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95591,7 +95456,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95606,7 +95471,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95621,7 +95486,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95636,7 +95501,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95651,7 +95516,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95666,7 +95531,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95681,7 +95546,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95696,7 +95561,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95711,7 +95576,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95726,7 +95591,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95741,7 +95606,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95756,7 +95621,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95771,7 +95636,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95786,7 +95651,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95801,7 +95666,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95816,7 +95681,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95831,7 +95696,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95846,7 +95711,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95861,7 +95726,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95876,7 +95741,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95891,7 +95756,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95906,7 +95771,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95921,7 +95786,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95936,7 +95801,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95951,7 +95816,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95966,7 +95831,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95981,7 +95846,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -95996,7 +95861,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96011,7 +95876,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96026,7 +95891,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96041,7 +95906,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96056,7 +95921,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96071,7 +95936,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96086,7 +95951,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96101,7 +95966,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96116,7 +95981,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96131,7 +95996,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96146,7 +96011,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96161,7 +96026,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96176,7 +96041,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96191,7 +96056,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96206,7 +96071,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96221,7 +96086,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96236,7 +96101,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96251,7 +96116,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96266,7 +96131,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96281,7 +96146,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96296,7 +96161,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96311,7 +96176,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96326,7 +96191,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96341,7 +96206,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96356,7 +96221,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96371,7 +96236,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96386,7 +96251,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96401,7 +96266,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96416,7 +96281,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96431,7 +96296,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96446,7 +96311,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96461,7 +96326,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96476,7 +96341,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96491,7 +96356,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96506,7 +96371,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96521,7 +96386,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96536,7 +96401,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96551,7 +96416,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96566,7 +96431,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96581,7 +96446,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96596,7 +96461,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -96611,7 +96476,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -101051,7 +100916,7 @@
 "source_name": "Security Alliance (SEAL)",
 "confidence": "confirmed",
 "notes": "SEAL weekly stats: 4-11 Nov, 2026 (Security Alliance) tags=accurasofthire,binance,bitrefill,bluenoroff,clickfix,cloudzy,contagiousinterview,deepfake,devpopper,driftprotocol,etherhiding,facestealer,fileless,kimsuky,lazar",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -101066,7 +100931,7 @@
 "source_name": "Security Alliance (SEAL)",
 "confidence": "confirmed",
 "notes": "SEAL weekly stats: 4-11 Nov, 2026 (Security Alliance) tags=accurasofthire,binance,bitrefill,bluenoroff,clickfix,cloudzy,contagiousinterview,deepfake,devpopper,driftprotocol,etherhiding,facestealer,fileless,kimsuky,lazar",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -101081,7 +100946,7 @@
 "source_name": "Security Alliance (SEAL)",
 "confidence": "confirmed",
 "notes": "SEAL weekly stats: 4-11 Nov, 2026 (Security Alliance) tags=accurasofthire,binance,bitrefill,bluenoroff,clickfix,cloudzy,contagiousinterview,deepfake,devpopper,driftprotocol,etherhiding,facestealer,fileless,kimsuky,lazar",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -101096,6 +100961,21 @@
 "source_name": "Security Alliance (SEAL)",
 "confidence": "confirmed",
 "notes": "SEAL weekly stats: 4-11 Nov, 2026 (Security Alliance) tags=accurasofthire,binance,bitrefill,bluenoroff,clickfix,cloudzy,contagiousinterview,deepfake,devpopper,driftprotocol,etherhiding,facestealer,fileless,kimsuky,lazar",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "macdev.slab.com",
+"cluster": "TraderTraitor",
+"aliases": "Jade Sleet, Slow Pisces, UNC4899, Pukchong, TEMP.Hermit-adjacent",
+"date_reported": "2026-11-11",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://constella.ai/blog/a-potential-binance-employees-mac-was-infected-seconds-after-a-fake-homebrew-ad",
+"source_name": "Constella",
+"confidence": "medium",
+"notes": "A Potential Binance Employee's Mac Was Infected Seconds After a Fake Homebrew Ad (Constella) tags=accurasofthire,binance,bitrefill,bluenoroff,clickfix,cloudzy,contagiousinterview,deepfake,devpopper,driftprotocol,etherhiding,facestealer,fileless,itworker,jade",
 "added": "2026-12-01",
 "section": "confirmed"
 },
@@ -101111,7 +100991,7 @@
 "source_name": "Security Alliance (SEAL)",
 "confidence": "confirmed",
 "notes": "SEAL weekly stats: 4-11 Nov, 2026 (Security Alliance) tags=accurasofthire,binance,bitrefill,bluenoroff,clickfix,cloudzy,contagiousinterview,deepfake,devpopper,driftprotocol,etherhiding,facestealer,fileless,kimsuky,lazar",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -101126,7 +101006,7 @@
 "source_name": "Security Alliance (SEAL)",
 "confidence": "confirmed",
 "notes": "SEAL weekly stats: 4-11 Nov, 2026 (Security Alliance) tags=accurasofthire,binance,bitrefill,bluenoroff,clickfix,cloudzy,contagiousinterview,deepfake,devpopper,driftprotocol,etherhiding,facestealer,fileless,kimsuky,lazar",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -101141,7 +101021,7 @@
 "source_name": "Security Alliance (SEAL)",
 "confidence": "confirmed",
 "notes": "SEAL weekly stats: 4-11 Nov, 2026 (Security Alliance) tags=accurasofthire,binance,bitrefill,bluenoroff,clickfix,cloudzy,contagiousinterview,deepfake,devpopper,driftprotocol,etherhiding,facestealer,fileless,kimsuky,lazar",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -101156,6 +101036,21 @@
 "source_name": "Security Alliance (SEAL)",
 "confidence": "confirmed",
 "notes": "SEAL weekly stats: 4-11 Nov, 2026 (Security Alliance) tags=accurasofthire,binance,bitrefill,bluenoroff,clickfix,cloudzy,contagiousinterview,deepfake,devpopper,driftprotocol,etherhiding,facestealer,fileless,kimsuky,lazar",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "pilautfile.com",
+"cluster": "TraderTraitor",
+"aliases": "Jade Sleet, Slow Pisces, UNC4899, Pukchong, TEMP.Hermit-adjacent",
+"date_reported": "2026-11-11",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://constella.ai/blog/a-potential-binance-employees-mac-was-infected-seconds-after-a-fake-homebrew-ad",
+"source_name": "Constella",
+"confidence": "medium",
+"notes": "A Potential Binance Employee's Mac Was Infected Seconds After a Fake Homebrew Ad (Constella) tags=accurasofthire,binance,bitrefill,bluenoroff,clickfix,cloudzy,contagiousinterview,deepfake,devpopper,driftprotocol,etherhiding,facestealer,fileless,itworker,jade",
 "added": "2026-12-01",
 "section": "confirmed"
 },
@@ -101171,7 +101066,7 @@
 "source_name": "Security Alliance (SEAL)",
 "confidence": "confirmed",
 "notes": "SEAL weekly stats: 4-11 Nov, 2026 (Security Alliance) tags=accurasofthire,binance,bitrefill,bluenoroff,clickfix,cloudzy,contagiousinterview,deepfake,devpopper,driftprotocol,etherhiding,facestealer,fileless,kimsuky,lazar",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -101186,7 +101081,7 @@
 "source_name": "Security Alliance (SEAL)",
 "confidence": "confirmed",
 "notes": "SEAL weekly stats: 4-11 Nov, 2026 (Security Alliance) tags=accurasofthire,binance,bitrefill,bluenoroff,clickfix,cloudzy,contagiousinterview,deepfake,devpopper,driftprotocol,etherhiding,facestealer,fileless,kimsuky,lazar",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -101201,7 +101096,7 @@
 "source_name": "Security Alliance (SEAL)",
 "confidence": "confirmed",
 "notes": "SEAL weekly stats: 4-11 Nov, 2026 (Security Alliance) tags=accurasofthire,binance,bitrefill,bluenoroff,clickfix,cloudzy,contagiousinterview,deepfake,devpopper,driftprotocol,etherhiding,facestealer,fileless,kimsuky,lazar",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -101216,7 +101111,7 @@
 "source_name": "Security Alliance (SEAL)",
 "confidence": "confirmed",
 "notes": "SEAL weekly stats: 4-11 Nov, 2026 (Security Alliance) tags=accurasofthire,binance,bitrefill,bluenoroff,clickfix,cloudzy,contagiousinterview,deepfake,devpopper,driftprotocol,etherhiding,facestealer,fileless,kimsuky,lazar",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -101231,7 +101126,7 @@
 "source_name": "Security Alliance (SEAL)",
 "confidence": "confirmed",
 "notes": "SEAL weekly stats: 4-11 Nov, 2026 (Security Alliance) tags=accurasofthire,binance,bitrefill,bluenoroff,clickfix,cloudzy,contagiousinterview,deepfake,devpopper,driftprotocol,etherhiding,facestealer,fileless,kimsuky,lazar",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -101246,7 +101141,7 @@
 "source_name": "Security Alliance (SEAL)",
 "confidence": "confirmed",
 "notes": "SEAL weekly stats: 4-11 Nov, 2026 (Security Alliance) tags=accurasofthire,binance,bitrefill,bluenoroff,clickfix,cloudzy,contagiousinterview,deepfake,devpopper,driftprotocol,etherhiding,facestealer,fileless,kimsuky,lazar",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -101261,7 +101156,7 @@
 "source_name": "Security Alliance (SEAL)",
 "confidence": "confirmed",
 "notes": "SEAL weekly stats: 4-11 Nov, 2026 (Security Alliance) tags=accurasofthire,binance,bitrefill,bluenoroff,clickfix,cloudzy,contagiousinterview,deepfake,devpopper,driftprotocol,etherhiding,facestealer,fileless,kimsuky,lazar",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -101276,7 +101171,7 @@
 "source_name": "Security Alliance (SEAL)",
 "confidence": "confirmed",
 "notes": "SEAL weekly stats: 4-11 Nov, 2026 (Security Alliance) tags=accurasofthire,binance,bitrefill,bluenoroff,clickfix,cloudzy,contagiousinterview,deepfake,devpopper,driftprotocol,etherhiding,facestealer,fileless,kimsuky,lazar",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -101291,7 +101186,7 @@
 "source_name": "Security Alliance (SEAL)",
 "confidence": "confirmed",
 "notes": "SEAL weekly stats: 4-11 Nov, 2026 (Security Alliance) tags=accurasofthire,binance,bitrefill,bluenoroff,clickfix,cloudzy,contagiousinterview,deepfake,devpopper,driftprotocol,etherhiding,facestealer,fileless,kimsuky,lazar",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -101306,7 +101201,7 @@
 "source_name": "Security Alliance (SEAL)",
 "confidence": "confirmed",
 "notes": "SEAL weekly stats: 4-11 Nov, 2026 (Security Alliance) tags=accurasofthire,binance,bitrefill,bluenoroff,clickfix,cloudzy,contagiousinterview,deepfake,devpopper,driftprotocol,etherhiding,facestealer,fileless,kimsuky,lazar",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -101321,7 +101216,7 @@
 "source_name": "Security Alliance (SEAL)",
 "confidence": "confirmed",
 "notes": "SEAL weekly stats: 4-11 Nov, 2026 (Security Alliance) tags=accurasofthire,binance,bitrefill,bluenoroff,clickfix,cloudzy,contagiousinterview,deepfake,devpopper,driftprotocol,etherhiding,facestealer,fileless,kimsuky,lazar",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -101336,7 +101231,7 @@
 "source_name": "Security Alliance (SEAL)",
 "confidence": "confirmed",
 "notes": "SEAL weekly stats: 4-11 Nov, 2026 (Security Alliance) tags=accurasofthire,binance,bitrefill,bluenoroff,clickfix,cloudzy,contagiousinterview,deepfake,devpopper,driftprotocol,etherhiding,facestealer,fileless,kimsuky,lazar",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -101351,7 +101246,7 @@
 "source_name": "Security Alliance (SEAL)",
 "confidence": "confirmed",
 "notes": "SEAL weekly stats: 4-11 Nov, 2026 (Security Alliance) tags=accurasofthire,binance,bitrefill,bluenoroff,clickfix,cloudzy,contagiousinterview,deepfake,devpopper,driftprotocol,etherhiding,facestealer,fileless,kimsuky,lazar",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -101366,7 +101261,7 @@
 "source_name": "Security Alliance (SEAL)",
 "confidence": "confirmed",
 "notes": "SEAL weekly stats: 4-11 Nov, 2026 (Security Alliance) tags=accurasofthire,binance,bitrefill,bluenoroff,clickfix,cloudzy,contagiousinterview,deepfake,devpopper,driftprotocol,etherhiding,facestealer,fileless,kimsuky,lazar",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -101381,7 +101276,7 @@
 "source_name": "Security Alliance (SEAL)",
 "confidence": "confirmed",
 "notes": "SEAL weekly stats: 4-11 Nov, 2026 (Security Alliance) tags=accurasofthire,binance,bitrefill,bluenoroff,clickfix,cloudzy,contagiousinterview,deepfake,devpopper,driftprotocol,etherhiding,facestealer,fileless,kimsuky,lazar",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -101396,7 +101291,7 @@
 "source_name": "Security Alliance (SEAL)",
 "confidence": "confirmed",
 "notes": "SEAL weekly stats: 4-11 Nov, 2026 (Security Alliance) tags=accurasofthire,binance,bitrefill,bluenoroff,clickfix,cloudzy,contagiousinterview,deepfake,devpopper,driftprotocol,etherhiding,facestealer,fileless,kimsuky,lazar",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -104371,6 +104266,21 @@
 },
 {
 "type": "domain",
+"indicator": "celestiatalents.xyz",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-10-27",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-20-27-oct-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 20-27 Oct, 2026 (Security Alliance) tags=contagiousinterview,sint-69,unc1069",
+"added": "2026-12-01",
+"section": "confirmed"
+},
+{
+"type": "domain",
 "indicator": "certik.coach",
 "cluster": "UNC1069",
 "aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
@@ -104596,6 +104506,21 @@
 },
 {
 "type": "domain",
+"indicator": "initiatalents.xyz",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-10-27",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-20-27-oct-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 20-27 Oct, 2026 (Security Alliance) tags=contagiousinterview,sint-69,unc1069",
+"added": "2026-12-01",
+"section": "confirmed"
+},
+{
+"type": "domain",
 "indicator": "joingooglemeetings.help",
 "cluster": "UNC1069",
 "aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
@@ -104626,6 +104551,21 @@
 },
 {
 "type": "domain",
+"indicator": "lineahires.xyz",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-10-27",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-20-27-oct-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 20-27 Oct, 2026 (Security Alliance) tags=contagiousinterview,sint-69,unc1069",
+"added": "2026-12-01",
+"section": "confirmed"
+},
+{
+"type": "domain",
 "indicator": "meetingms.com",
 "cluster": "UNC1069",
 "aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
@@ -104641,7 +104581,52 @@
 },
 {
 "type": "domain",
+"indicator": "minatalents.xyz",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-10-27",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-20-27-oct-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 20-27 Oct, 2026 (Security Alliance) tags=contagiousinterview,sint-69,unc1069",
+"added": "2026-12-01",
+"section": "confirmed"
+},
+{
+"type": "domain",
 "indicator": "mirae.fund",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-10-27",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-20-27-oct-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 20-27 Oct, 2026 (Security Alliance) tags=contagiousinterview,sint-69,unc1069",
+"added": "2026-12-01",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "movementhires.xyz",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-10-27",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-20-27-oct-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 20-27 Oct, 2026 (Security Alliance) tags=contagiousinterview,sint-69,unc1069",
+"added": "2026-12-01",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "ritualhires.xyz",
 "cluster": "UNC1069",
 "aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
 "date_reported": "2026-10-27",
@@ -104672,6 +104657,21 @@
 {
 "type": "domain",
 "indicator": "securiteize.com",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-10-27",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-20-27-oct-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 20-27 Oct, 2026 (Security Alliance) tags=contagiousinterview,sint-69,unc1069",
+"added": "2026-12-01",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "seihires.xyz",
 "cluster": "UNC1069",
 "aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
 "date_reported": "2026-10-27",
@@ -104882,6 +104882,21 @@
 {
 "type": "domain",
 "indicator": "ventok.us",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-10-27",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-20-27-oct-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 20-27 Oct, 2026 (Security Alliance) tags=contagiousinterview,sint-69,unc1069",
+"added": "2026-12-01",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "workwithbera.xyz",
 "cluster": "UNC1069",
 "aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
 "date_reported": "2026-10-27",
@@ -105477,6 +105492,621 @@
 "confidence": "confirmed",
 "notes": "SEAL weekly stats: 18-24, Nov. 2026 (Security Alliance) tags=contagiousinterview,sint-69,trend,unc1069",
 "added": "2026-12-01",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "03zoom.us",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "06web.us.com",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "api.magicrypt.org",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "ashwick.cc",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "bravechat.org",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "call-in.co",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "call.eu.com",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "clusterbeacon.cc",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "deckview.online",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "globalcapitali.trade",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "host04es.com",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "host11us.com",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "investamcapital.trade",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "kakao-chat.org",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "legalspeckle.digital",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "lunatixcapital.live",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "momentumfx.trade",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "net06.us",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "reellisto.com",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "room-in.online",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "saylyapp.org",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "snairai.com",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "teams03eu.com",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "teams06eu.com",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "teams07eu.com",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "teamsonline.co",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "teannslive.co",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "tearn-li.me",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "typed.ltd",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "usweb04.us",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "web04.us.com",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "web04z.us",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "web06.us.com",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "web06n.us",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "web06n.us.com",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "web06s.us",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "westwindcapital.live",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "westwindcapital.trade",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "wf-capital.trade",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "workplace.lc",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "zoom03z.us",
+"cluster": "UNC1069",
+"aliases": "GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent",
+"date_reported": "2026-12-01",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+"source_name": "Security Alliance (SEAL)",
+"confidence": "confirmed",
+"notes": "SEAL weekly stats: 25 Nov - 1 Dec, 2026 (Security Alliance) tags=contagiousinterview,konni,npm,sint-01,sint-69,unc1069",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -117386,7 +118016,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -117401,7 +118031,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -117416,7 +118046,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -117431,6 +118061,81 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
+"added": "2026-12-02",
+"section": "confirmed"
+},
+{
+"type": "url",
+"indicator": "http://104.253.175.177/pee.php",
+"cluster": "Kimsuky",
+"aliases": "APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094)",
+"date_reported": "2026-11-19",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
+"source_name": "AhnLab ASEC",
+"confidence": "confirmed",
+"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
+"added": "2026-12-01",
+"section": "confirmed"
+},
+{
+"type": "url",
+"indicator": "http://104.253.175.177/pet.txt",
+"cluster": "Kimsuky",
+"aliases": "APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094)",
+"date_reported": "2026-11-19",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
+"source_name": "AhnLab ASEC",
+"confidence": "confirmed",
+"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
+"added": "2026-12-01",
+"section": "confirmed"
+},
+{
+"type": "url",
+"indicator": "http://104.253.175.177/test.bef_fri",
+"cluster": "Kimsuky",
+"aliases": "APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094)",
+"date_reported": "2026-11-19",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
+"source_name": "AhnLab ASEC",
+"confidence": "confirmed",
+"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
+"added": "2026-12-01",
+"section": "confirmed"
+},
+{
+"type": "url",
+"indicator": "http://31.59.138.144/gho.txt",
+"cluster": "Kimsuky",
+"aliases": "APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094)",
+"date_reported": "2026-11-19",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
+"source_name": "AhnLab ASEC",
+"confidence": "confirmed",
+"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
+"added": "2026-12-01",
+"section": "confirmed"
+},
+{
+"type": "url",
+"indicator": "http://31.59.138.144/gos.php",
+"cluster": "Kimsuky",
+"aliases": "APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094)",
+"date_reported": "2026-11-19",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
+"source_name": "AhnLab ASEC",
+"confidence": "confirmed",
+"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
 "added": "2026-12-01",
 "section": "confirmed"
 },
@@ -121871,81 +122576,6 @@
 "source_name": "ReversingLabs | Zscaler ThreatLabz",
 "confidence": "confirmed",
 "notes": "Binance heist: what we know, and what RL sees in TraderTraitor's toolkit (Reversing Labs) tags=accurasofthire,afx,beavertail,binance,bitget,bluenoroff,contagiousinterview,cve-2025-48384,etherhiding,flatroof,invisibleferret,itworker,kelpdao,kimsuky,lazarus || Suspected TraderTraitor Group Uses Trojanized Terraform Provider to Deliver Cross-Platform Malware (Zscaler) tags=flatroof,roofdeck,tradertraitor",
-"added": "2026-12-01",
-"section": "confirmed"
-},
-{
-"type": "url",
-"indicator": "http://104.253.175.177/pee.php",
-"cluster": "TraderTraitor; Kimsuky",
-"aliases": "Jade Sleet, Slow Pisces, UNC4899, Pukchong, TEMP.Hermit-adjacent | APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094)",
-"date_reported": "2026-11-19",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
-"source_name": "AhnLab ASEC",
-"confidence": "confirmed",
-"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=accurasofthire,apt38,artex,autoit,beavertail,binance,contagiousinterview,etherhiding,forfeiture,kimsuky,lazarus,lnk,macos,meshagent,moneylaundering,nullreceiver || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
-"added": "2026-12-01",
-"section": "confirmed"
-},
-{
-"type": "url",
-"indicator": "http://104.253.175.177/pet.txt",
-"cluster": "TraderTraitor; Kimsuky",
-"aliases": "Jade Sleet, Slow Pisces, UNC4899, Pukchong, TEMP.Hermit-adjacent | APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094)",
-"date_reported": "2026-11-19",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
-"source_name": "AhnLab ASEC",
-"confidence": "confirmed",
-"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=accurasofthire,apt38,artex,autoit,beavertail,binance,contagiousinterview,etherhiding,forfeiture,kimsuky,lazarus,lnk,macos,meshagent,moneylaundering,nullreceiver || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
-"added": "2026-12-01",
-"section": "confirmed"
-},
-{
-"type": "url",
-"indicator": "http://104.253.175.177/test.bef_fri",
-"cluster": "TraderTraitor; Kimsuky",
-"aliases": "Jade Sleet, Slow Pisces, UNC4899, Pukchong, TEMP.Hermit-adjacent | APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094)",
-"date_reported": "2026-11-19",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
-"source_name": "AhnLab ASEC",
-"confidence": "confirmed",
-"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=accurasofthire,apt38,artex,autoit,beavertail,binance,contagiousinterview,etherhiding,forfeiture,kimsuky,lazarus,lnk,macos,meshagent,moneylaundering,nullreceiver || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
-"added": "2026-12-01",
-"section": "confirmed"
-},
-{
-"type": "url",
-"indicator": "http://31.59.138.144/gho.txt",
-"cluster": "TraderTraitor; Kimsuky",
-"aliases": "Jade Sleet, Slow Pisces, UNC4899, Pukchong, TEMP.Hermit-adjacent | APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094)",
-"date_reported": "2026-11-19",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
-"source_name": "AhnLab ASEC",
-"confidence": "confirmed",
-"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=accurasofthire,apt38,artex,autoit,beavertail,binance,contagiousinterview,etherhiding,forfeiture,kimsuky,lazarus,lnk,macos,meshagent,moneylaundering,nullreceiver || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
-"added": "2026-12-01",
-"section": "confirmed"
-},
-{
-"type": "url",
-"indicator": "http://31.59.138.144/gos.php",
-"cluster": "TraderTraitor; Kimsuky",
-"aliases": "Jade Sleet, Slow Pisces, UNC4899, Pukchong, TEMP.Hermit-adjacent | APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094)",
-"date_reported": "2026-11-19",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
-"source_name": "AhnLab ASEC",
-"confidence": "confirmed",
-"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=accurasofthire,apt38,artex,autoit,beavertail,binance,contagiousinterview,etherhiding,forfeiture,kimsuky,lazarus,lnk,macos,meshagent,moneylaundering,nullreceiver || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
 "added": "2026-12-01",
 "section": "confirmed"
 },
@@ -146332,10 +146962,10 @@
 "date_reported": "2026-08-09",
 "date_observed_first": "",
 "date_observed_last": "",
-"source_url": "https://www.stormshield.com/news/cti-trigram-campaign | https://www.genians.co.kr/en/blog/threat_intelligence/kimsuky_ai_llm | https://www.genians.co.kr/blog/threat_intelligence/kimsuky_ai_llm",
-"source_name": "Stormshield | Genians",
+"source_url": "https://www.genians.co.kr/en/blog/threat_intelligence/kimsuky_ai_llm | https://www.genians.co.kr/blog/threat_intelligence/kimsuky_ai_llm",
+"source_name": "Genians",
 "confidence": "confirmed",
-"notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara || Kimsuky Integrates AI into Attack Operations, From AI-Generated Decoy Documents to a Local LLM (Genians) tags=asyncrat,gitpower,kimsuky,lnk,phishing || AI를 공격 체계에 접목하는 김수키, 미끼 문서 제작부터 로컬 LLM 구축까지 (Genians) tags=asyncrat,contagiousinterview,cryptocurrency,cve-2026-68820,deepfake,dreamjob,famouschollima,foresttiger,fudmodule,gitpower,gunra,itworker,jaspersleet,kimsuky,la",
+"notes": "Kimsuky Integrates AI into Attack Operations, From AI-Generated Decoy Documents to a Local LLM (Genians) tags=asyncrat,gitpower,kimsuky,lnk,phishing || AI를 공격 체계에 접목하는 김수키, 미끼 문서 제작부터 로컬 LLM 구축까지 (Genians) tags=asyncrat,contagiousinterview,cryptocurrency,cve-2026-68820,deepfake,dreamjob,famouschollima,foresttiger,fudmodule,gitpower,gunra,itworker,jaspersleet,kimsuky,la",
 "added": "2026-12-01",
 "section": "confirmed"
 },
@@ -146422,10 +147052,10 @@
 "date_reported": "2026-08-09",
 "date_observed_first": "",
 "date_observed_last": "",
-"source_url": "https://www.stormshield.com/news/cti-trigram-campaign | https://www.genians.co.kr/en/blog/threat_intelligence/kimsuky_ai_llm | https://www.genians.co.kr/blog/threat_intelligence/kimsuky_ai_llm",
-"source_name": "Stormshield | Genians",
+"source_url": "https://www.genians.co.kr/en/blog/threat_intelligence/kimsuky_ai_llm | https://www.genians.co.kr/blog/threat_intelligence/kimsuky_ai_llm",
+"source_name": "Genians",
 "confidence": "confirmed",
-"notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara || Kimsuky Integrates AI into Attack Operations, From AI-Generated Decoy Documents to a Local LLM (Genians) tags=asyncrat,gitpower,kimsuky,lnk,phishing || AI를 공격 체계에 접목하는 김수키, 미끼 문서 제작부터 로컬 LLM 구축까지 (Genians) tags=asyncrat,contagiousinterview,cryptocurrency,cve-2026-68820,deepfake,dreamjob,famouschollima,foresttiger,fudmodule,gitpower,gunra,itworker,jaspersleet,kimsuky,la",
+"notes": "Kimsuky Integrates AI into Attack Operations, From AI-Generated Decoy Documents to a Local LLM (Genians) tags=asyncrat,gitpower,kimsuky,lnk,phishing || AI를 공격 체계에 접목하는 김수키, 미끼 문서 제작부터 로컬 LLM 구축까지 (Genians) tags=asyncrat,contagiousinterview,cryptocurrency,cve-2026-68820,deepfake,dreamjob,famouschollima,foresttiger,fudmodule,gitpower,gunra,itworker,jaspersleet,kimsuky,la",
 "added": "2026-12-01",
 "section": "confirmed"
 },
@@ -147191,7 +147821,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -186326,7 +186956,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -186341,7 +186971,7 @@
 "source_name": "Stormshield",
 "confidence": "medium",
 "notes": "Trigram Campaign (Stormshield) tags=clickfix,kimsuky,npm,overlord,unk_deaddrop,yara",
-"added": "2026-12-01",
+"added": "2026-12-02",
 "section": "confirmed"
 },
 {
@@ -213631,6 +214261,81 @@
 },
 {
 "type": "md5",
+"indicator": "00fb5037e6a111c55f9d6673a103bf0a",
+"cluster": "Kimsuky",
+"aliases": "APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094)",
+"date_reported": "2026-11-19",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
+"source_name": "AhnLab ASEC",
+"confidence": "confirmed",
+"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
+"added": "2026-12-01",
+"section": "confirmed"
+},
+{
+"type": "md5",
+"indicator": "0121013a2620f58f26cf153da49002df",
+"cluster": "Kimsuky",
+"aliases": "APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094)",
+"date_reported": "2026-11-19",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
+"source_name": "AhnLab ASEC",
+"confidence": "confirmed",
+"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
+"added": "2026-12-01",
+"section": "confirmed"
+},
+{
+"type": "md5",
+"indicator": "0258676e0a3ca7eaa2002fbb546c34b8",
+"cluster": "Kimsuky",
+"aliases": "APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094)",
+"date_reported": "2026-11-19",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
+"source_name": "AhnLab ASEC",
+"confidence": "confirmed",
+"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
+"added": "2026-12-01",
+"section": "confirmed"
+},
+{
+"type": "md5",
+"indicator": "04e916be70a41dafc11e5719ee237b13",
+"cluster": "Kimsuky",
+"aliases": "APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094)",
+"date_reported": "2026-11-19",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
+"source_name": "AhnLab ASEC",
+"confidence": "confirmed",
+"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
+"added": "2026-12-01",
+"section": "confirmed"
+},
+{
+"type": "md5",
+"indicator": "0600c2f5b7ec59d2c97f15d39cb0820b",
+"cluster": "Kimsuky",
+"aliases": "APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094)",
+"date_reported": "2026-11-19",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
+"source_name": "AhnLab ASEC",
+"confidence": "confirmed",
+"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
+"added": "2026-12-01",
+"section": "confirmed"
+},
+{
+"type": "md5",
 "indicator": "18db9e11bd0829642df9f6774339fc85",
 "cluster": "Konni",
 "aliases": "Opal Sleet, TA406, Vedalia (overlaps Kimsuky/APT37)",
@@ -216191,81 +216896,6 @@
 "source_name": "ReversingLabs | Zscaler ThreatLabz",
 "confidence": "confirmed",
 "notes": "Binance heist: what we know, and what RL sees in TraderTraitor's toolkit (Reversing Labs) tags=accurasofthire,afx,beavertail,binance,bitget,bluenoroff,contagiousinterview,cve-2025-48384,etherhiding,flatroof,invisibleferret,itworker,kelpdao,kimsuky,lazarus || Suspected TraderTraitor Group Uses Trojanized Terraform Provider to Deliver Cross-Platform Malware (Zscaler) tags=flatroof,roofdeck,tradertraitor",
-"added": "2026-12-01",
-"section": "confirmed"
-},
-{
-"type": "md5",
-"indicator": "00fb5037e6a111c55f9d6673a103bf0a",
-"cluster": "TraderTraitor; Kimsuky",
-"aliases": "Jade Sleet, Slow Pisces, UNC4899, Pukchong, TEMP.Hermit-adjacent | APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094)",
-"date_reported": "2026-11-19",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
-"source_name": "AhnLab ASEC",
-"confidence": "confirmed",
-"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=accurasofthire,apt38,artex,autoit,beavertail,binance,contagiousinterview,etherhiding,forfeiture,kimsuky,lazarus,lnk,macos,meshagent,moneylaundering,nullreceiver || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
-"added": "2026-12-01",
-"section": "confirmed"
-},
-{
-"type": "md5",
-"indicator": "0121013a2620f58f26cf153da49002df",
-"cluster": "TraderTraitor; Kimsuky",
-"aliases": "Jade Sleet, Slow Pisces, UNC4899, Pukchong, TEMP.Hermit-adjacent | APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094)",
-"date_reported": "2026-11-19",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
-"source_name": "AhnLab ASEC",
-"confidence": "confirmed",
-"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=accurasofthire,apt38,artex,autoit,beavertail,binance,contagiousinterview,etherhiding,forfeiture,kimsuky,lazarus,lnk,macos,meshagent,moneylaundering,nullreceiver || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
-"added": "2026-12-01",
-"section": "confirmed"
-},
-{
-"type": "md5",
-"indicator": "0258676e0a3ca7eaa2002fbb546c34b8",
-"cluster": "TraderTraitor; Kimsuky",
-"aliases": "Jade Sleet, Slow Pisces, UNC4899, Pukchong, TEMP.Hermit-adjacent | APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094)",
-"date_reported": "2026-11-19",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
-"source_name": "AhnLab ASEC",
-"confidence": "confirmed",
-"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=accurasofthire,apt38,artex,autoit,beavertail,binance,contagiousinterview,etherhiding,forfeiture,kimsuky,lazarus,lnk,macos,meshagent,moneylaundering,nullreceiver || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
-"added": "2026-12-01",
-"section": "confirmed"
-},
-{
-"type": "md5",
-"indicator": "04e916be70a41dafc11e5719ee237b13",
-"cluster": "TraderTraitor; Kimsuky",
-"aliases": "Jade Sleet, Slow Pisces, UNC4899, Pukchong, TEMP.Hermit-adjacent | APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094)",
-"date_reported": "2026-11-19",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
-"source_name": "AhnLab ASEC",
-"confidence": "confirmed",
-"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=accurasofthire,apt38,artex,autoit,beavertail,binance,contagiousinterview,etherhiding,forfeiture,kimsuky,lazarus,lnk,macos,meshagent,moneylaundering,nullreceiver || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
-"added": "2026-12-01",
-"section": "confirmed"
-},
-{
-"type": "md5",
-"indicator": "0600c2f5b7ec59d2c97f15d39cb0820b",
-"cluster": "TraderTraitor; Kimsuky",
-"aliases": "Jade Sleet, Slow Pisces, UNC4899, Pukchong, TEMP.Hermit-adjacent | APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094)",
-"date_reported": "2026-11-19",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
-"source_name": "AhnLab ASEC",
-"confidence": "confirmed",
-"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=accurasofthire,apt38,artex,autoit,beavertail,binance,contagiousinterview,etherhiding,forfeiture,kimsuky,lazarus,lnk,macos,meshagent,moneylaundering,nullreceiver || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
 "added": "2026-12-01",
 "section": "confirmed"
 },

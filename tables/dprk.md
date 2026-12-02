@@ -2,7 +2,7 @@
 
 Aliases: Source attributes to North Korea without naming a cluster
 
-316 confirmed rows (wallets, packages and Shodan hosts are in [WALLETS.md](../WALLETS.md), [PACKAGES.md](../PACKAGES.md), [HOSTS.md](../HOSTS.md)). Indicators are defanged here; [iocs.csv](../iocs.csv) and [iocs.json](../iocs.json) hold raw values.
+314 confirmed rows (wallets, packages and Shodan hosts are in [WALLETS.md](../WALLETS.md), [PACKAGES.md](../PACKAGES.md), [HOSTS.md](../HOSTS.md)). Indicators are defanged here; [iocs.csv](../iocs.csv) and [iocs.json](../iocs.json) hold raw values.
 
 | Type | Indicator | Cluster | Date Reported | Date Observed | Source | Notes |
 |---|---|---|---|---|---|---|
@@ -120,8 +120,6 @@ Aliases: Source attributes to North Korea without naming a cluster
 | domain | `tezmslives[.]com` | DPRK (unspecified cluster) | 2026-09-09 |  | [Security Alliance (SEAL)](https://radar.securityalliance.org/seal-weekly-stats-sept-1-2026) | medium; SEAL weekly stats: Sept 1-8, 2026 (Security Alliance) tags=phishing,trend |
 | domain | `web02z[.]us` | DPRK (unspecified cluster) | 2026-09-09 |  | [Security Alliance (SEAL)](https://radar.securityalliance.org/seal-weekly-stats-sept-1-2026) | medium; SEAL weekly stats: Sept 1-8, 2026 (Security Alliance) tags=phishing,trend |
 | domain | `whereby[.]surf` | DPRK (unspecified cluster) | 2026-09-09 |  | [Security Alliance (SEAL)](https://radar.securityalliance.org/seal-weekly-stats-sept-1-2026) | medium; SEAL weekly stats: Sept 1-8, 2026 (Security Alliance) tags=phishing,trend |
-| domain | `macdev.slab[.]com` | DPRK (unspecified cluster) | 2026-11-11 |  | [constella.ai](https://constella.ai/blog/a-potential-binance-employees-mac-was-infected-seconds-after-a-fake-homebrew-ad) | medium; A Potential Binance Employee's Mac Was Infected Seconds After a Fake Homebrew Ad (Constella) tags=binance,macos |
-| domain | `pilautfile[.]com` | DPRK (unspecified cluster) | 2026-11-11 |  | [constella.ai](https://constella.ai/blog/a-potential-binance-employees-mac-was-infected-seconds-after-a-fake-homebrew-ad) | medium; A Potential Binance Employee's Mac Was Infected Seconds After a Fake Homebrew Ad (Constella) tags=binance,macos |
 | url | `hxxp://one68[.]top/client` | DPRK (unspecified cluster) | 2025-01-28 |  | [Hunt.io](https://hunt.io/blog/sparkrat-server-detection-macos-activity-and-malicious-connections) | medium; Unmasking SparkRAT: Detection & macOS Campaign Insights (Hunt.io) tags=macos,sparkrat |
 | url | `hxxp://updatetiker[.]site/dev/client[.]bin` | DPRK (unspecified cluster) | 2025-01-28 |  | [Hunt.io](https://hunt.io/blog/sparkrat-server-detection-macos-activity-and-malicious-connections) | medium; Unmasking SparkRAT: Detection & macOS Campaign Insights (Hunt.io) tags=macos,sparkrat |
 | url | `hxxp://12cd7127f9cfb1cddab1f354252074b7[@]o4507209696739328[.]ingest[.]de[.]sentry[.]io/4507215200256080` | DPRK (unspecified cluster) | 2025-02-26 |  | [ddanchev.blogspot.com](https://ddanchev.blogspot.com/2025/02/dissecting-bybit-cryptocurrency.html) | medium; Dissecting the Bybit Cryptocurrency Exchange Malicious UI Spoofing Javascript (Dancho Danchev) tags=bybit,safewallet |

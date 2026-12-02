@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-02 (sweep)
+
+- +42 rows: 41 domains and 1 wallet (UNC1069), from SEAL Radar weekly stats 25 Nov-1 Dec 2026 (radar.securityalliance.org). Confirmed rows 14,427 -> 14,469.
+- Rows from the Stormshield trigram report and SEAL 4-11 Nov dropped out of the lazarus.day re-index; retained via raw/extra.csv with their original sources.
+- Shodan: 0 query credits used.
+
 ## 2026-12-01 (sweep)
 
 - +498 host rows (Shodan free host lookups of already-reported IPs; no new IOCs of other types from sources). Contagious Interview 169, Kimsuky 131, UNC1069 76, Lazarus 23, TraderTraitor 23, others 76.

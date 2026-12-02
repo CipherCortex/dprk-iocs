@@ -65,15 +65,13 @@ ipv4,59.25.184.83,Kimsuky; Contagious Interview,Genians
 ipv4,142.11.248.98,Kimsuky; Konni,ENKI | Logpresso
 ipv4,23.27.140.49,Kimsuky; Lazarus Group,Hunt.io | Gen Digital | Symantec
 ipv4,162.220.11.202,Kimsuky; Konni,Logpresso
-ipv4,170.205.29.83,Kimsuky; Contagious Interview,Stormshield | Genians | Proofpoint
+ipv4,170.205.29.83,Kimsuky; Contagious Interview,Genians | Proofpoint
 ipv4,170.205.30.227,Kimsuky; Contagious Interview,Genians | Proofpoint
 ipv4,112.216.9.171,Kimsuky; Contagious Interview,Genians
 ipv4,27.102.137.126,Kimsuky; Contagious Interview,Genians
 ipv4,27.102.137.159,Kimsuky; Contagious Interview,Genians
 ipv4,27.102.138.44,Kimsuky; Contagious Interview,Genians
 ipv4,111.92.246.145,Kimsuky; Konni,Genians | SOCRadar
-ipv4,193.160.32.10,Kimsuky; Contagious Interview,Stormshield | SafeDep
-ipv4,208.84.100.64,Kimsuky; Contagious Interview,Stormshield | SafeDep
 ipv4,116.202.99.218,Konni; Kimsuky,Genians | 0x0v1 | JPCERT/CC
 ipv4,23.254.211.230,Lazarus Group; Kimsuky,ESET Research | Hunt.io
 ipv4,45.128.52.14,Lazarus Group; Contagious Interview,Logpresso | Igloo | Security Scorecard
@@ -101,8 +99,6 @@ ipv4,136.244.93.248,TraderTraitor; Lazarus Group,Palo Alto Unit 42 | Validin
 ipv4,185.236.231.224,TraderTraitor; Lazarus Group,Palo Alto Unit 42 | Validin
 ipv4,195.133.26.32,TraderTraitor; Lazarus Group,Palo Alto Unit 42 | Validin
 ipv4,5.206.227.51,TraderTraitor; Lazarus Group,Palo Alto Unit 42 | Validin
-ipv4,104.253.175.177,TraderTraitor; Kimsuky,AhnLab ASEC
-ipv4,31.59.138.144,TraderTraitor; Kimsuky,AhnLab ASEC
 ipv4,104.250.148.58,UNC1069; Lazarus Group; Contagious Interview,ANY.RUN | Recorded Future
 ipv4,107.150.38.250,UNC1069; Lazarus Group; Contagious Interview,ANY.RUN | Recorded Future
 ipv4,185.152.67.39,UNC1069; Lazarus Group; Contagious Interview,ANY.RUN | Recorded Future
@@ -140,14 +136,12 @@ host,59.25.184.83,Kimsuky; Contagious Interview,Shodan (host lookup) | Genians
 host,142.11.248.98,Kimsuky; Konni,Shodan (host lookup) | ENKI | Logpresso
 host,23.27.140.49,Kimsuky; Lazarus Group,Shodan (host lookup) | Hunt.io | Gen Digital | Symantec
 host,162.220.11.202,Kimsuky; Konni,Shodan (host lookup) | Logpresso
-host,170.205.29.83,Kimsuky; Contagious Interview,Shodan (host lookup) | Stormshield | Genians | Proofpoint
+host,170.205.29.83,Kimsuky; Contagious Interview,Shodan (host lookup) | Genians | Proofpoint
 host,170.205.30.227,Kimsuky; Contagious Interview,Shodan (host lookup) | Genians | Proofpoint
 host,27.102.137.126,Kimsuky; Contagious Interview,Shodan (host lookup) | Genians
 host,27.102.137.159,Kimsuky; Contagious Interview,Shodan (host lookup) | Genians
 host,27.102.138.44,Kimsuky; Contagious Interview,Shodan (host lookup) | Genians
 host,111.92.246.145,Kimsuky; Konni,Shodan (host lookup) | Genians | SOCRadar
-host,193.160.32.10,Kimsuky; Contagious Interview,Shodan (host lookup) | Stormshield | SafeDep
-host,208.84.100.64,Kimsuky; Contagious Interview,Shodan (host lookup) | Stormshield | SafeDep
 host,116.202.99.218,Konni; Kimsuky,Shodan (host lookup) | Genians | 0x0v1 | JPCERT/CC
 host,23.254.211.230,Lazarus Group; Kimsuky,Shodan (host lookup) | ESET Research | Hunt.io
 host,131.226.2.120,Lazarus Group; TraderTraitor,Shodan (host lookup) | Netlas | Palo Alto Unit 42 | Validin
@@ -162,8 +156,6 @@ host,23.254.164.92,Lazarus Group; BlueNoroff,Shodan (host lookup) | OpenSourceMa
 host,136.244.93.248,TraderTraitor; Lazarus Group,Shodan (host lookup) | Palo Alto Unit 42 | Validin
 host,195.133.26.32,TraderTraitor; Lazarus Group,Shodan (host lookup) | Palo Alto Unit 42 | Validin
 host,5.206.227.51,TraderTraitor; Lazarus Group,Shodan (host lookup) | Palo Alto Unit 42 | Validin
-host,104.253.175.177,TraderTraitor; Kimsuky,Shodan (host lookup) | AhnLab ASEC
-host,31.59.138.144,TraderTraitor; Kimsuky,Shodan (host lookup) | AhnLab ASEC
 host,185.152.67.39,UNC1069; Lazarus Group; Contagious Interview,Shodan (host lookup) | ANY.RUN | Recorded Future
 host,45.77.71.42,UNC1069; Lazarus Group,Shodan (host lookup) | ANY.RUN
 domain,blessdayservices.org,APT37; Kimsuky,wezard4u (Sakai)
@@ -205,17 +197,6 @@ domain,kzloly.nmailhub.com,Kimsuky; Konni,ENKI | Logpresso
 domain,link24.kr,Kimsuky; Konni,ENKI | Logpresso
 domain,quemr.mailhubsec.com,Kimsuky; Konni,ENKI | Logpresso
 domain,p1o2i3u4y5t6r7e8w9q0.medianewsonline.com,Kimsuky; Konni,Genians | SOCRadar
-domain,celestiatalents.xyz,Kimsuky; UNC1069,Stormshield | Security Alliance (SEAL)
-domain,initiatalents.xyz,Kimsuky; UNC1069,Stormshield | Security Alliance (SEAL)
-domain,lineahires.xyz,Kimsuky; UNC1069,Stormshield | Security Alliance (SEAL)
-domain,minatalents.xyz,Kimsuky; UNC1069,Stormshield | Security Alliance (SEAL)
-domain,movementhires.xyz,Kimsuky; UNC1069,Stormshield | Security Alliance (SEAL)
-domain,ritualhires.xyz,Kimsuky; UNC1069,Stormshield | Security Alliance (SEAL)
-domain,seihires.xyz,Kimsuky; UNC1069,Stormshield | Security Alliance (SEAL)
-domain,workwithbera.xyz,Kimsuky; UNC1069,Stormshield | Security Alliance (SEAL)
-domain,api.fallgganata.ink,Kimsuky; Contagious Interview,Stormshield | SafeDep
-domain,dashboard.gaganata.ink,Kimsuky; Contagious Interview,Stormshield | SafeDep
-domain,icagllmbt.space,Kimsuky; Contagious Interview,Stormshield | SafeDep
 domain,pokijhgcfsdfghnj.mywebcommunity.org,Konni; Kimsuky,Proofpoint | Genians
 domain,qweasdzxc.mygamesonline.org,Konni; Kimsuky,Proofpoint | Genians
 domain,wersdfxcv.mygamesonline.org,Konni; Kimsuky,Proofpoint | Genians
@@ -290,20 +271,15 @@ url,https://www.jsonkeeper.com/b/3P9BF,Lazarus Group; Contagious Interview,Jfrog
 url,https://aplore.kesug.com/riln.php,TraderTraitor; Kimsuky,AhnLab ASEC
 url,http://newtech.dkcreatech.com:57877/,TraderTraitor; Kimsuky,AhnLab ASEC
 url,https://aplore.kesug.com/repmay/airbe.txt,TraderTraitor; Kimsuky,AhnLab ASEC
-url,http://104.253.175.177/pee.php,TraderTraitor; Kimsuky,AhnLab ASEC
-url,http://104.253.175.177/pet.txt,TraderTraitor; Kimsuky,AhnLab ASEC
-url,http://104.253.175.177/test.bef_fri,TraderTraitor; Kimsuky,AhnLab ASEC
-url,http://31.59.138.144/gho.txt,TraderTraitor; Kimsuky,AhnLab ASEC
-url,http://31.59.138.144/gos.php,TraderTraitor; Kimsuky,AhnLab ASEC
 url,http://sfrclak.com:8000/6202033,UNC1069; BlueNoroff,Igloo | Palo Alto Unit 42 | Microsoft Threat Intelligence | Elastic Security Labs | Google GTIG/Mandiant | N3mes1s
 email,serv_warnq0x@liveml.cafe24.com,Kimsuky; Contagious Interview,Genians
-email,apollo1030109@gmail.com,Kimsuky; Contagious Interview,Stormshield | Genians
+email,apollo1030109@gmail.com,Kimsuky; Contagious Interview,Genians
 email,awed33@outlook.kr,Kimsuky; Contagious Interview,Genians
 email,belendong40@gmail.com,Kimsuky; Contagious Interview,Genians
 email,brandonleeodd.93@gmail.com,Kimsuky; Contagious Interview,Genians
 email,contrasde@outlook.kr,Kimsuky; Contagious Interview,Genians
 email,devlion413@gmail.com,Kimsuky; Contagious Interview,Genians
-email,eros1030109@gmail.com,Kimsuky; Contagious Interview,Stormshield | Genians
+email,eros1030109@gmail.com,Kimsuky; Contagious Interview,Genians
 email,hera1030109@gmail.com,Kimsuky; Contagious Interview,Genians
 email,holowin401@gmail.com,Kimsuky; Contagious Interview,Genians
 email,holowin@gmail.com,Kimsuky; Contagious Interview,Genians
@@ -456,8 +432,3 @@ md5,0896485da9a470d504fbaad570b16358,TraderTraitor; Kimsuky,AhnLab ASEC
 md5,090cfb95ce9ff312c501d7f43267f9ff,TraderTraitor; Kimsuky,AhnLab ASEC
 md5,0d2e61c8a5e6280e065b61e75b848c68,TraderTraitor; Kimsuky,AhnLab ASEC
 md5,12391f66ee33d379108fd649a999e1a0,TraderTraitor; Kimsuky,AhnLab ASEC
-md5,00fb5037e6a111c55f9d6673a103bf0a,TraderTraitor; Kimsuky,AhnLab ASEC
-md5,0121013a2620f58f26cf153da49002df,TraderTraitor; Kimsuky,AhnLab ASEC
-md5,0258676e0a3ca7eaa2002fbb546c34b8,TraderTraitor; Kimsuky,AhnLab ASEC
-md5,04e916be70a41dafc11e5719ee237b13,TraderTraitor; Kimsuky,AhnLab ASEC
-md5,0600c2f5b7ec59d2c97f15d39cb0820b,TraderTraitor; Kimsuky,AhnLab ASEC

@@ -5,7 +5,7 @@ FBI,916
 CISA (joint advisory),720
 Genians,656
 Shodan (host lookup),637
-Security Alliance (SEAL),516
+Security Alliance (SEAL),558
 ReversingLabs,478
 ENKI,346
 Recorded Future,311
@@ -14,8 +14,8 @@ Validin,255
 Kaspersky GReAT,253
 ESET Research,235
 wezard4u (Sakai),234
-Stormshield,220
 Logpresso,213
+Stormshield,201
 Proofpoint,197
 GitLab Threat Intelligence,169
 Symantec,160
@@ -143,8 +143,8 @@ Octoprobe,3
 Wazuh,3
 AMLBot,2
 Open Source Malware,2
-Constella,2
 Pulsedive,2
+Constella,2
 X/Twitter post,2
 pcaversaccio,2
 Provendata,2
