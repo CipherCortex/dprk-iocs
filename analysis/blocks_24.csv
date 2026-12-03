@@ -1,6 +1,6 @@
 block,ips,asn,org,cc,clusters
 27.102.137.0/24,12,AS45996,DAOU-AS-KR-KR - DAOU TECHNOLOGY,KR,"Kimsuky:12, Contagious Interview:2"
-192.64.119.0/24,12,AS22612,"NAMECHEAP-NET - Namecheap, Inc.",US,"UNC1069:10, Lazarus Group:1, Konni:1, BlueNoroff:1"
+192.64.119.0/24,12,AS22612,"NAMECHEAP-NET - Namecheap, Inc.",US,"UNC1069:10, Konni:1, Lazarus Group:1, BlueNoroff:1"
 162.255.119.0/24,10,AS22612,"NAMECHEAP-NET - Namecheap, Inc.",US,UNC1069:10
 68.65.123.0/24,8,AS22612,"NAMECHEAP-NET - Namecheap, Inc.",US,UNC1069:8
 91.242.241.0/24,8,AS62005,BV-EU-AS BlueVPS OU,EE,Contagious Interview:8
@@ -25,7 +25,7 @@ block,ips,asn,org,cc,clusters
 152.32.243.0/24,4,AS135377,UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,HK,Kimsuky:4
 183.111.174.0/24,4,AS4766,KIXS-AS-KR-KR - Korea Telecom,KR,"Kimsuky:3, Contagious Interview:2, APT37:1"
 198.54.115.0/24,4,AS22612,"NAMECHEAP-NET - Namecheap, Inc.",US,"UNC1069:3, AppleJeus:1"
-198.54.116.0/24,4,AS22612,"NAMECHEAP-NET - Namecheap, Inc.",US,"UNC1069:3, Lazarus Group:1, Konni:1"
+198.54.116.0/24,4,AS22612,"NAMECHEAP-NET - Namecheap, Inc.",US,"UNC1069:3, Konni:1, Lazarus Group:1"
 13.140.40.0/24,3,AS40021,CONTABO-40021 - Contabo Inc.,US,Contagious Interview:3
 23.27.13.0/24,3,AS149440,EVOXTSDNBHD-AS-AP - Evoxt Sdn. Bhd.,MY,Contagious Interview:3
 23.27.140.0/24,3,AS149440,EVOXTSDNBHD-AS-AP - Evoxt Sdn. Bhd.,MY,"Lazarus Group:3, Kimsuky:1"
@@ -75,7 +75,7 @@ block,ips,asn,org,cc,clusters
 45.61.144.0/24,2,AS14956,ROUTERHOSTING - RouterHosting LLC,US,UNC1069:2
 45.61.161.0/24,2,AS14956,ROUTERHOSTING - RouterHosting LLC,US,"Kimsuky:1, Contagious Interview:1"
 45.133.194.0/24,2,AS206804,EstNOC-GLOBAL Realcloud OU,EE,Kimsuky:2
-45.159.248.0/24,2,,,,"Contagious Interview:2, Lazarus Group:1, Konni:1"
+45.159.248.0/24,2,,,,"Contagious Interview:2, Konni:1, Lazarus Group:1"
 45.250.255.0/24,2,AS396356,LATITUDE-SH - Latitude.sh,US,Contagious Interview:2
 51.210.235.0/24,2,AS16276,OVH OVH SAS,FR,BlueNoroff:2
 59.125.159.0/24,2,AS3462,HINET - Data Communication Business Group,TW,Kimsuky:2

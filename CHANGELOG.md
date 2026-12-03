@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-03 (sweep)
+
+- +11 rows: 7 sha1 and 4 sha256 (DPRK, cluster unspecified) from Very Serious Systems, Overlord campaign report (2026-12-02). Other changes are source merges and refreshed host data. Confirmed rows 14,469 -> 14,478.
+- Shodan: 0 query credits used.
+
 ## 2026-12-02 (sweep)
 
 - +42 rows: 41 domains and 1 wallet (UNC1069), from SEAL Radar weekly stats 25 Nov-1 Dec 2026 (radar.securityalliance.org). Confirmed rows 14,427 -> 14,469.
