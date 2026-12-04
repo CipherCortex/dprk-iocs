@@ -1,36 +1,36 @@
 {
- "generated": "2026-12-03",
- "rows": 14478,
- "leads": 968,
+ "generated": "2026-12-04",
+ "rows": 14485,
+ "leads": 967,
  "types": {
   "wallet": 1244,
   "package": 1907,
-  "ipv4": 1328,
+  "ipv4": 1327,
   "host": 637,
   "domain": 1956,
   "url": 1106,
   "email": 1741,
-  "sha256": 2982,
+  "sha256": 2990,
   "sha1": 776,
   "md5": 793,
   "filename": 8
  },
  "clusters": {
-  "Contagious Interview": 7341,
+  "Contagious Interview": 7348,
   "DPRK (unspecified cluster)": 371,
   "DPRK laundering network": 146,
   "Lazarus Group": 1431,
-  "TraderTraitor": 933,
+  "TraderTraitor": 937,
   "UNC1069": 585,
   "Andariel": 563,
   "AppleJeus": 192,
   "APT37": 256,
   "BlueNoroff": 447,
-  "Kimsuky": 1828,
+  "Kimsuky": 1824,
   "Konni": 321,
   "Moonstone Sleet": 64
  },
- "unique_ipv4": 1332,
+ "unique_ipv4": 1331,
  "asns": 310,
  "top_asns": [
   [
@@ -92,9 +92,9 @@
   [
    "AS135377",
    "UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
-   30,
-   "2.3%",
-   "Kimsuky:28, DPRK (unspecified cluster):2"
+   29,
+   "2.2%",
+   "Kimsuky:27, DPRK (unspecified cluster):2"
   ],
   [
    "AS16276",
@@ -111,7 +111,7 @@
   ],
   [
    "KR",
-   92
+   91
   ],
   [
    "DE",
@@ -127,7 +127,7 @@
   ],
   [
    "HK",
-   42
+   41
   ],
   [
    "RU",
@@ -143,18 +143,18 @@
   ],
   [
    "MY",
-   26
+   25
   ]
  ],
  "b24_ge3": 58,
  "runs": 25,
  "free_infra": [
   [
-   "kro.kr (KR free DNS)",
+   "o-r.kr (KR free DNS)",
    23
   ],
   [
-   "o-r.kr (KR free DNS)",
+   "kro.kr (KR free DNS)",
    23
   ],
   [
@@ -174,15 +174,15 @@
    9
   ],
   [
+   "servehttp.com (No-IP)",
+   8
+  ],
+  [
    "p-e.kr (KR free DNS)",
    8
   ],
   [
    "dothome.co.kr",
-   8
-  ],
-  [
-   "servehttp.com (No-IP)",
    8
   ],
   [
@@ -247,7 +247,6 @@
  },
  "wallet_incidents": {
   "other / unspecified": 95,
-  "Binance (2026)": 651,
   "Tian/Li launderers": 20,
   "Blender.io mixer": 46,
   "Wu Huihui OTC": 17,
@@ -257,10 +256,11 @@
   "Ronin (2022)": 8,
   "Harmony Horizon (2022)": 255,
   "Stake.com (2023)": 33,
-  "Bybit (2025)": 56
+  "Bybit (2025)": 56,
+  "Binance (2026)": 651
  },
  "multi_source": 133,
- "cross_cluster": 436,
+ "cross_cluster": 440,
  "peak_months": [
   [
    "2026-10",
@@ -283,8 +283,8 @@
    477
   ]
  ],
- "dated": 9833,
- "nonhost": 13841,
+ "dated": 9840,
+ "nonhost": 13848,
  "lag_median_days": 46,
  "tlds": [
   [

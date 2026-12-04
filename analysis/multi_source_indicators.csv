@@ -7,7 +7,7 @@ sha256,fcb81618bb15edfdedfb638b4c08a2af9cac9ecfa551af135a8402bf980375cf,UNC1069;
 ipv4,142.11.206.73,BlueNoroff; UNC1069,7,Igloo | NVISO | Palo Alto Unit 42 | Hunt.io | CrowdStrike | Microsoft Threat Intelligence | Elastic Security Labs
 sha256,f7d335205b8d7b20208fb3ef93ee6dc817905dc3ae0c10a0b164f4e7d07121cd,BlueNoroff; UNC1069; Lazarus Group,7,Igloo | NVISO | Palo Alto Unit 42 | Hunt.io | Microsoft Threat Intelligence | Google GTIG/Mandiant | Threat Book
 sha256,92ff08773995ebc8d55ec4b8e1a225d0d1e51efa4ef88b8849d0071230c9645a,UNC1069; Lazarus Group,7,Igloo | Poly Swarm | NVISO | Palo Alto Unit 42 | Microsoft Threat Intelligence | Elastic Security Labs | Threat Book
-wallet,0xa322E5f3D311D3080e6f0121063e9aDC2490Ef1a,Contagious Interview,6,Step Security | Jfrog | Blue Cyber | OpenSourceMalware | Socket Threat Research | Isotope13
+wallet,0xa322E5f3D311D3080e6f0121063e9aDC2490Ef1a,TraderTraitor; Contagious Interview,6,Step Security | Jfrog | Blue Cyber | OpenSourceMalware | Socket Threat Research | Isotope13
 ipv4,23.254.167.216,BlueNoroff; UNC1069,6,Hunt.io | Wiz | Igloo | NVISO | CrowdStrike | Invictus IR
 domain,check02id.com,UNC1069; BlueNoroff,6,Security Alliance (SEAL) | Darktrace | Levelblue | Decryption Digest | Arctic Wolf | Microsoft Threat Intelligence
 url,http://sfrclak.com:8000/6202033,UNC1069; BlueNoroff,6,Igloo | Palo Alto Unit 42 | Microsoft Threat Intelligence | Elastic Security Labs | Google GTIG/Mandiant | N3mes1s

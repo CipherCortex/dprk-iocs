@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-04 (sweep)
+
+- +9 rows: 8 sha256 and 1 ipv4 (Contagious Interview / PolinRider) from Full Check Security, PolinRider bot server editor injection (fullchecksecurity.com, 2026-12-04). Plus refreshed host data and source merges. Confirmed rows 14,478 -> 14,485.
+- Shodan: 0 query credits used.
+
 ## 2026-12-03 (sweep)
 
 - +11 rows: 7 sha1 and 4 sha256 (DPRK, cluster unspecified) from Very Serious Systems, Overlord campaign report (2026-12-02). Other changes are source merges and refreshed host data. Confirmed rows 14,469 -> 14,478.
