@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-05 (sweep)
+
+- +15 rows (Contagious Interview): 13 wallets, 8 ipv4, 11 sha256, 2 sha1, 2 email, 2 url, 1 domain, plus 7 host lookups. Sources: Redasgard (Hunting Lazarus pt 10), Full Check Security (PolinRider), JFrog (AccuraSoft fake interview), SafeDep, plus others via lazarus.day-indexed reports. Confirmed rows 14,485 -> 14,500.
+- Shodan: 0 query credits used.
+
 ## 2026-12-04 (sweep)
 
 - +9 rows: 8 sha256 and 1 ipv4 (Contagious Interview / PolinRider) from Full Check Security, PolinRider bot server editor injection (fullchecksecurity.com, 2026-12-04). Plus refreshed host data and source merges. Confirmed rows 14,478 -> 14,485.

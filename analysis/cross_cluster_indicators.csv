@@ -1,5 +1,4 @@
 type,indicator,clusters,sources
-wallet,0xa322E5f3D311D3080e6f0121063e9aDC2490Ef1a,TraderTraitor; Contagious Interview,Step Security | Jfrog | Blue Cyber | OpenSourceMalware | Socket Threat Research | Isotope13
 wallet,0x8953B9661339a48f4E6408aA1B359CD49F3A6CAd,UNC1069; Lazarus Group,ANY.RUN
 wallet,0xA3D6938f152C47A411263573Bb3AF324C25A8eba,UNC1069; Lazarus Group,ANY.RUN
 wallet,0xB26A7C7EA6D75956EbD8c5D294524903b1cf13D0,UNC1069; Lazarus Group,ANY.RUN
@@ -217,7 +216,6 @@ domain,webmail.driverservices.store,Lazarus Group; Konni,Logpresso
 domain,en.stocksindex.org,TraderTraitor; Lazarus Group,Palo Alto Unit 42 | Validin
 domain,en.wfinance.org,TraderTraitor; Lazarus Group,Palo Alto Unit 42 | Validin
 domain,update.nstlog.store,TraderTraitor; Kimsuky,AhnLab ASEC
-domain,accurasofthire.com,TraderTraitor; Contagious Interview,Step Security | Jfrog
 domain,supportzm.com,UNC1069; Lazarus Group,Moonlock | Google GTIG/Mandiant | Daylight
 domain,sfrclak.com,UNC1069; BlueNoroff,OpenSourceMalware | Igloo | Decryption Digest | NVISO | Axios Http | Palo Alto Unit 42 | Hunt.io | CrowdStrike | Microsoft Threat Intelligence | Elastic Security Labs | Google GTIG/Mandiant | Symantec | Invictus IR | N3mes1s
 domain,check02id.com,UNC1069; BlueNoroff,Security Alliance (SEAL) | Darktrace | Levelblue | Decryption Digest | Arctic Wolf | Microsoft Threat Intelligence
@@ -298,8 +296,6 @@ email,tttsssuuu@outlook.kr,Kimsuky; Contagious Interview,Genians
 email,whitewolf20000312@gmail.com,Kimsuky; Contagious Interview,Genians
 email,omski00@outlook.com,Kimsuky; Konni,Genians | SOCRadar
 email,trevorgreer9312@gmail.com,Lazarus Group; Contagious Interview,skybreaker | Flashpoint | Silent Push
-email,antongoss11995@gmail.com,TraderTraitor; Contagious Interview,Step Security | Jfrog
-email,handy.apple117@gmail.com,TraderTraitor; Contagious Interview,Step Security | Jfrog
 sha256,196fb1b6eff4e7a049cea323459cfd6c0e3900d8d69e1d80bffbaabd24c06eba,Andariel; Lazarus Group,CISA (joint advisory) | Cisco Talos
 sha256,1c926fb3bd99f4a586ed476e4683163892f3958581bf8c24235cd2a415513b7f,Andariel; Lazarus Group,CISA (joint advisory) | Cisco Talos
 sha256,1f8dcfaebbcd7e71c2872e0ba2fc6db81d651cf654a21d33c78eae6662e62392,Andariel; Lazarus Group,CISA (joint advisory) | Cisco Talos

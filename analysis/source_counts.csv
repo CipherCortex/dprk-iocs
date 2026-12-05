@@ -4,7 +4,7 @@ Socket Threat Research,1196
 FBI,916
 CISA (joint advisory),720
 Genians,656
-Shodan (host lookup),637
+Shodan (host lookup),642
 Security Alliance (SEAL),558
 ReversingLabs,478
 ENKI,346
@@ -17,7 +17,7 @@ wezard4u (Sakai),234
 Logpresso,213
 Stormshield,201
 Proofpoint,197
-Symantec,172
+Symantec,187
 GitLab Threat Intelligence,169
 U.S. Treasury OFAC,154
 AhnLab ASEC,148
@@ -129,7 +129,6 @@ S2W,5
 N3mes1s,5
 Fortinet,5
 Bitget,4
-Step Security,4
 Amazon,4
 Dshield,4
 Denv,4
