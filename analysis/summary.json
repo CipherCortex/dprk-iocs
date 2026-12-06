@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-05",
- "rows": 14500,
- "leads": 967,
+ "generated": "2026-12-06",
+ "rows": 14517,
+ "leads": 969,
  "types": {
   "wallet": 1244,
   "package": 1907,
   "ipv4": 1332,
   "host": 642,
-  "domain": 1956,
-  "url": 1106,
+  "domain": 1960,
+  "url": 1111,
   "email": 1741,
   "sha256": 2995,
-  "sha1": 776,
-  "md5": 793,
+  "sha1": 777,
+  "md5": 800,
   "filename": 8
  },
  "clusters": {
   "Contagious Interview": 7367,
-  "DPRK (unspecified cluster)": 371,
+  "DPRK (unspecified cluster)": 388,
   "DPRK laundering network": 146,
   "Lazarus Group": 1431,
-  "TraderTraitor": 933,
-  "UNC1069": 585,
+  "TraderTraitor": 954,
+  "UNC1069": 564,
   "Andariel": 563,
   "AppleJeus": 192,
   "APT37": 256,
@@ -150,11 +150,11 @@
  "runs": 25,
  "free_infra": [
   [
-   "o-r.kr (KR free DNS)",
+   "kro.kr (KR free DNS)",
    23
   ],
   [
-   "kro.kr (KR free DNS)",
+   "o-r.kr (KR free DNS)",
    23
   ],
   [
@@ -174,7 +174,7 @@
    9
   ],
   [
-   "p-e.kr (KR free DNS)",
+   "servehttp.com (No-IP)",
    8
   ],
   [
@@ -182,7 +182,7 @@
    8
   ],
   [
-   "servehttp.com (No-IP)",
+   "p-e.kr (KR free DNS)",
    8
   ],
   [
@@ -283,13 +283,13 @@
    477
   ]
  ],
- "dated": 9850,
- "nonhost": 13858,
+ "dated": 9867,
+ "nonhost": 13875,
  "lag_median_days": 46,
  "tlds": [
   [
    "com",
-   891
+   894
   ],
   [
    "xyz",
@@ -301,7 +301,7 @@
   ],
   [
    "org",
-   116
+   117
   ],
   [
    "us",

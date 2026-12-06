@@ -43,7 +43,7 @@ AS262287,AS262287 - Latitude.sh LTDA,6,0.4%,"Contagious Interview:5, Lazarus Gro
 AS174,"COGENT-174 - Cogent Communications, LLC",6,0.4%,"Contagious Interview:5, BlueNoroff:3, APT37:1"
 AS63023,AS-GLOBALTELEHOST - GTHost,6,0.4%,"Contagious Interview:6, Lazarus Group:1"
 AS10036,CNM-AS-KR-KR - DLIVE,6,0.4%,Kimsuky:6
-AS60068,CDN77 Datacamp Limited,6,0.4%,"Contagious Interview:6, UNC1069:2, Lazarus Group:2"
+AS60068,CDN77 Datacamp Limited,6,0.4%,"Contagious Interview:6, Lazarus Group:2, UNC1069:2"
 AS14061,"DIGITALOCEAN-ASN - DigitalOcean, LLC",6,0.4%,"Lazarus Group:3, Contagious Interview:3"
 AS34119,WILDCARD-AS Wildcard UK Limited,6,0.4%,"Kimsuky:6, Contagious Interview:1"
 AS135905,VNPT-AS-VN - VIETNAM POSTS AND TELECOMMUNICATIONS GROUP,5,0.4%,"Kimsuky:3, Contagious Interview:2, Konni:1"
@@ -79,7 +79,7 @@ AS55293,"A2HOSTING - A2 Hosting, Inc.",3,0.2%,Lazarus Group:3
 AS51167,CONTABO Contabo GmbH,3,0.2%,Kimsuky:3
 AS61272,IST-AS UAB Bacloud,3,0.2%,"Lazarus Group:2, UNC1069:1"
 AS199959,CrownCloud GWY IT PTY LTD,3,0.2%,"Kimsuky:1, AppleJeus:1, Lazarus Group:1"
-AS53850,"GORILLASERVERS - GorillaServers, Inc.",3,0.2%,"Contagious Interview:2, UNC1069:2, Lazarus Group:2"
+AS53850,"GORILLASERVERS - GorillaServers, Inc.",3,0.2%,"Contagious Interview:2, Lazarus Group:2, UNC1069:2"
 AS45899,VNPT-AS-VN - VNPT Corp,3,0.2%,Contagious Interview:3
 AS7552,VIETEL-AS-AP - Viettel Group,3,0.2%,Contagious Interview:3
 AS132825,MYTEK-AS-AP - MYTEK TRADING PTY LTD,3,0.2%,Contagious Interview:3
@@ -91,7 +91,7 @@ AS215381,RockHoster ROCKHOSTER PRIVATE LIMITED,3,0.2%,"Contagious Interview:2, T
 AS23969,TOT-NET - TOT Public Company Limited,2,0.1%,Contagious Interview:2
 AS47674,"NETSOLUTIONS Net Solutions - Consultoria Em Tecnologias De Informacao, Sociedade Unipessoal LDA",2,0.1%,"TraderTraitor:2, Lazarus Group:2"
 AS8075,MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation,2,0.1%,"Contagious Interview:1, Lazarus Group:1"
-AS7203,"LEASEWEB-USA-SFO - Leaseweb USA, Inc.",2,0.1%,"Contagious Interview:2, Lazarus Group:2"
+AS7203,"LEASEWEB-USA-SFO - Leaseweb USA, Inc.",2,0.1%,"Lazarus Group:2, Contagious Interview:2"
 AS396982,GOOGLE-CLOUD-PLATFORM - Google LLC,2,0.1%,"Contagious Interview:1, Lazarus Group:1"
 AS14618,"AMAZON-AES - Amazon.com, Inc.",2,0.1%,"Contagious Interview:1, Lazarus Group:1"
 AS15895,"KSNET-AS ""Kyivstar"" PJSC",2,0.1%,Contagious Interview:2
@@ -120,7 +120,7 @@ AS206996,zap-hosting ZAP-Hosting GmbH,2,0.1%,Contagious Interview:2
 AS399486,VIRTUO - 12651980 CANADA INC.,2,0.1%,Contagious Interview:2
 AS6939,HURRICANE - Hurricane Electric LLC,2,0.1%,Contagious Interview:2
 AS135918,DVS-AS-VN - VIET DIGITAL TECHNOLOGY LIABILITY COMPANY,2,0.1%,Kimsuky:2
-AS51722,AS-PIXOOF PIXOOF TEKNOLOJI ANONIM SIRKETI,2,0.1%,"Contagious Interview:2, Lazarus Group:2, Konni:1"
+AS51722,AS-PIXOOF PIXOOF TEKNOLOJI ANONIM SIRKETI,2,0.1%,"Lazarus Group:2, Contagious Interview:2, Konni:1"
 AS398256,"AS-ULTAHOST - Ultahost, Inc.",2,0.1%,"BlueNoroff:1, Contagious Interview:1"
 AS53667,PONYNET - FranTech Solutions,2,0.1%,"Contagious Interview:1, AppleJeus:1"
 AS40676,AS40676 - Psychz Networks,2,0.1%,"Contagious Interview:1, Lazarus Group:1"
@@ -160,7 +160,7 @@ AS206264,AMARUTU-TECHNOLOGY Amarutu Technology Ltd,1,0.1%,BlueNoroff:1
 AS199524,GCORE G-Core Labs S.A.,1,0.1%,Lazarus Group:1
 AS29182,RU-JSCIOT JSC IOT,1,0.1%,Contagious Interview:1
 AS28447,AS28447 - ONFIBER SA DE CV,1,0.1%,Contagious Interview:1
-AS37577,Orange Burkina Faso - Orange Burkina Faso,1,0.1%,"Contagious Interview:1, Lazarus Group:1"
+AS37577,Orange Burkina Faso - Orange Burkina Faso,1,0.1%,"Lazarus Group:1, Contagious Interview:1"
 AS140457,IMEDIANET-AS-ID - PT Ikhlas Cipta Teknologi,1,0.1%,Contagious Interview:1
 AS9808,"CHINAMOBILE-CN - China Mobile Communications Group Co., Ltd.",1,0.1%,Contagious Interview:1
 AS62068,SpectraIP SpectraIP B.V.,1,0.1%,TraderTraitor:1
@@ -185,7 +185,7 @@ AS214351,FEMOIT FEMO IT SOLUTIONS LIMITED,1,0.1%,Contagious Interview:1
 AS48635,CLDIN-NL Your Hosting B.V.,1,0.1%,TraderTraitor:1
 AS400343,"NAMESILONNET - NAMESILO, L.L.C.",1,0.1%,UNC1069:1
 AS46562,PERFORMIVE - Performive LLC,1,0.1%,Contagious Interview:1
-AS400061,IGNERO - Hyonix,1,0.1%,"Contagious Interview:1, Lazarus Group:1"
+AS400061,IGNERO - Hyonix,1,0.1%,"Lazarus Group:1, Contagious Interview:1"
 AS64249,ENDOFFICE - Charles River Operation,1,0.1%,Contagious Interview:1
 AS40156,THEOPT-HOU - The Optimal Link Corporation,1,0.1%,Contagious Interview:1
 AS32244,"LIQUIDWEB - Liquid Web, L.L.C",1,0.1%,Lazarus Group:1
@@ -239,14 +239,14 @@ AS136557,HOST-AS-AP - Host Universal Pty Ltd,1,0.1%,Lazarus Group:1
 AS151852,WEB2M-VN - FUTE JOINT STOCK COMPANY,1,0.1%,Kimsuky:1
 AS42846,guzelhosting GNET Internet Telekomunikasyon A.S.,1,0.1%,Lazarus Group:1
 AS211273,csoft Cloud Software - FZCO,1,0.1%,Kimsuky:1
-AS33387,"NOCIX - Nocix, LLC",1,0.1%,"UNC1069:1, Contagious Interview:1, Lazarus Group:1"
+AS33387,"NOCIX - Nocix, LLC",1,0.1%,"Lazarus Group:1, UNC1069:1, Contagious Interview:1"
 AS19551,INCAPSULA - Incapsula Inc,1,0.1%,TraderTraitor:1
 AS26077,NEXTLINK-TEXAS - Nextlink Broadband,1,0.1%,Contagious Interview:1
 AS20454,SSASN2 - SECURED SERVERS LLC,1,0.1%,TraderTraitor:1
 AS44034,hi3g Hi3G Access AB,1,0.1%,Lazarus Group:1
 AS58087,FlorianKolb Florian Kolb,1,0.1%,Lazarus Group:1
 AS211381,PODAON Podaon SIA,1,0.1%,Kimsuky:1
-AS38638,IP-CORE - Ip Core Corporation,1,0.1%,"Konni:1, Kimsuky:1"
+AS38638,IP-CORE - Ip Core Corporation,1,0.1%,"Kimsuky:1, Konni:1"
 AS38700,SMILESERV-AS-KR-KR - SMILESERV,1,0.1%,Andariel:1
 AS18051,JARDIKNAS-AS-AP - Pustekkom,1,0.1%,Lazarus Group:1
 AS22363,"PHMGMT-AS1 - Powerhouse Management, Inc.",1,0.1%,Lazarus Group:1

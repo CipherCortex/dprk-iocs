@@ -4,21 +4,21 @@ Open, sourced indicators of compromise for **North Korean (DPRK) state-linked cy
 
 Every row links to the public source that names it. Nothing here comes from private, TLP:AMBER/RED or employer data.
 
-**Last updated:** 2026-12-05 · **Confirmed rows:** 14,500 · **Unconfirmed leads:** 967 · **Rows reported in the last 24 months:** 8,713
+**Last updated:** 2026-12-06 · **Confirmed rows:** 14,517 · **Unconfirmed leads:** 969 · **Rows reported in the last 24 months:** 8,726
 
 ## Counts
 
 | Type | Rows |
 |---|---|
 | sha256 | 2,995 |
-| domain | 1,956 |
+| domain | 1,960 |
 | package | 1,907 |
 | email | 1,741 |
 | ipv4 | 1,332 |
 | wallet | 1,244 |
-| url | 1,106 |
-| md5 | 793 |
-| sha1 | 776 |
+| url | 1,111 |
+| md5 | 800 |
+| sha1 | 777 |
 | host | 642 |
 | filename | 8 |
 
@@ -27,18 +27,18 @@ Every row links to the public source that names it. Nothing here comes from priv
 | [Contagious Interview](tables/contagious.md) | Famous Chollima, DeceptiveDevelopment, Void Dokkaebi, Tenacious Pungsan, DEV#POPPER, PurpleBravo, UNC5342, CL-STA-0240 (MITRE G1052) | 7,367 |
 | [Kimsuky](tables/kimsuky.md) | APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094) | 1,824 |
 | [Lazarus Group](tables/lazarus.md) | Diamond Sleet, ZINC, Labyrinth Chollima, HIDDEN COBRA, NICKEL ACADEMY, Guardians of Peace (MITRE G0032) | 1,431 |
-| [TraderTraitor](tables/tradertraitor.md) | Jade Sleet, Slow Pisces, UNC4899, Pukchong, TEMP.Hermit-adjacent | 933 |
-| [UNC1069](tables/unc1069.md) | GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent | 585 |
+| [TraderTraitor](tables/tradertraitor.md) | Jade Sleet, Slow Pisces, UNC4899, Pukchong, TEMP.Hermit-adjacent | 954 |
+| [UNC1069](tables/unc1069.md) | GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent | 564 |
 | [Andariel](tables/andariel.md) | APT45, Onyx Sleet, Silent Chollima, PLUTONIUM, Stonefly, Jumpy Pisces (MITRE G0138) | 563 |
 | [BlueNoroff](tables/bluenoroff.md) | APT38, Sapphire Sleet, Stardust Chollima, BeagleBoyz, COPERNICIUM, NICKEL GLADSTONE, CageyChameleon (MITRE G0082) | 447 |
-| [DPRK (unspecified cluster)](tables/dprk.md) | Source attributes to North Korea without naming a cluster | 371 |
+| [DPRK (unspecified cluster)](tables/dprk.md) | Source attributes to North Korea without naming a cluster | 388 |
 | [Konni](tables/konni.md) | Opal Sleet, TA406, Vedalia (overlaps Kimsuky/APT37) | 321 |
 | [APT37](tables/apt37.md) | ScarCruft, Ricochet Chollima, InkySquid, Reaper, Group123, Moldy Pisces (MITRE G0067) | 256 |
 | [AppleJeus](tables/applejeus.md) | Citrine Sleet, Gleaming Pisces, UNC4736, UNC1720, Golden Chollima (MITRE G1049) | 192 |
 | [DPRK laundering network](WALLETS.md) | OFAC-designated facilitators of DPRK cyber-theft proceeds | 146 |
 | [Moonstone Sleet](tables/moonstone.md) | Storm-1789 (MITRE G1036) | 64 |
 
-Confidence: high 1,883, confirmed 6,928, medium 5,689. `high` = government source (OFAC, FBI, DOJ, CISA joint advisories, KrCERT/JPCERT); `confirmed` = security vendor research; `medium` = independent researcher, aggregator-listed or tracker data, or a vendor report that names DPRK without a specific cluster.
+Confidence: high 1,883, confirmed 6,928, medium 5,706. `high` = government source (OFAC, FBI, DOJ, CISA joint advisories, KrCERT/JPCERT); `confirmed` = security vendor research; `medium` = independent researcher, aggregator-listed or tracker data, or a vendor report that names DPRK without a specific cluster.
 
 ## Scope
 
@@ -70,9 +70,9 @@ See the "Coverage gaps" section of [ANALYSIS.md](ANALYSIS.md).
 
 Highlights (computed; full detail in [ANALYSIS.md](ANALYSIS.md)):
 
-- **Volume by cluster:** Contagious Interview 7,367, Kimsuky 1,824, Lazarus Group 1,431, TraderTraitor 933, UNC1069 585, Andariel 563.
+- **Volume by cluster:** Contagious Interview 7,367, Kimsuky 1,824, Lazarus Group 1,431, TraderTraitor 954, UNC1069 564, Andariel 563.
 - **Hosting:** 1,336 unique IPv4s in 310 ASNs; top ASNs ROUTERHOSTING - RouterHosting LLC 90, NAMECHEAP-NET - Namecheap, Inc. 78, CLOUDFLARENET - Cloudflare, Inc. 67, HOSTWINDS - Hostwinds LLC. 48, HETZNER-AS Hetzner Online GmbH 36. 59 /24s hold 3+ listed IPs.
-- **Free infrastructure:** 134 hostnames on free DNS/hosting/PaaS; top o-r.kr (KR free DNS) 23, kro.kr (KR free DNS) 23, n-e.kr (KR free DNS) 15, linkpc.net 13.
+- **Free infrastructure:** 134 hostnames on free DNS/hosting/PaaS; top kro.kr (KR free DNS) 23, o-r.kr (KR free DNS) 23, n-e.kr (KR free DNS) 15, linkpc.net 13.
 - **URL ports:** 1224 (42), 8080 (7), 3000 (7), 27017 (7), 8443 (6), 8000 (6).
 - **Packages:** 1,907 malicious packages; 1,330 already removed or replaced by npm security holders.
 - **Wallets:** 1,244 addresses (ETH/EVM (868), BTC (295), TRX (74), SOL? (7)); by incident Binance (2026) (659), Harmony Horizon (2022) (255), other / unspecified (87), Bybit (2025) (56).

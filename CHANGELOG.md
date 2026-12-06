@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-06 (sweep)
+
+- +19 rows (DPRK, cluster unspecified): 7 md5, 6 url, 4 domain, 1 sha1, 1 sha256. Sources: Objective-See blog 0x84 (17), Medium analysis of a JavaScript file attributed to DPRK actors (2). Plus refreshed host data. Confirmed rows 14,500 -> 14,517 (the 8 Red Asgard wallets that dropped out of the lazarus.day re-index are retained via raw/extra.csv).
+- Shodan: 0 query credits used.
+
 ## 2026-12-05 (sweep)
 
 - +15 rows (Contagious Interview): 13 wallets, 8 ipv4, 11 sha256, 2 sha1, 2 email, 2 url, 1 domain, plus 7 host lookups. Sources: Redasgard (Hunting Lazarus pt 10), Full Check Security (PolinRider), JFrog (AccuraSoft fake interview), SafeDep, plus others via lazarus.day-indexed reports. Confirmed rows 14,485 -> 14,500.
