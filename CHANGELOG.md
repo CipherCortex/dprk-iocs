@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-07 (sweep)
+
+- +22 rows (Lazarus Group): 8 domain, 7 ipv4, 6 sha256, 1 url, from Michal Koczwara, Tracking Lazarus Group CryptoCore (substack, 2026-12-06), plus 7 host lookups. Rows 15,486 -> 15,499 after source merges and refreshed host data.
+- Shodan: 0 query credits used.
+
 ## 2026-12-06 (sweep)
 
 - +19 rows (DPRK, cluster unspecified): 7 md5, 6 url, 4 domain, 1 sha1, 1 sha256. Sources: Objective-See blog 0x84 (17), Medium analysis of a JavaScript file attributed to DPRK actors (2). Plus refreshed host data. Confirmed rows 14,500 -> 14,517 (the 8 Red Asgard wallets that dropped out of the lazarus.day re-index are retained via raw/extra.csv).

@@ -4,7 +4,7 @@ Socket Threat Research,1196
 FBI,916
 CISA (joint advisory),720
 Genians,656
-Shodan (host lookup),642
+Shodan (host lookup),645
 Security Alliance (SEAL),558
 ReversingLabs,478
 ENKI,346
@@ -30,6 +30,7 @@ Break Glass Intelligence,103
 Microsoft Threat Intelligence,102
 OpenSourceMalware,91
 Hunt.io,88
+Michael Koczwara,84
 Poly Swarm,82
 SafeDep,71
 Igloo,71
@@ -56,8 +57,6 @@ Kucoin,40
 CrowdStrike,38
 NTT Security,38
 Quill Audits,36
-Michael Koczwara,36
-Red Asgard,33
 Piolink,33
 Jumpsec,33
 CrowdStrike (r/crowdstrike),33
@@ -87,6 +86,7 @@ Seqrite,18
 Jfrog,17
 Abstract Security,17
 Priya Patel,17
+Red Asgard,16
 Trend Micro,16
 Gitlab,16
 Jamf Threat Labs,16

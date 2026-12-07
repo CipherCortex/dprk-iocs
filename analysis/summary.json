@@ -1,37 +1,37 @@
 {
- "generated": "2026-12-06",
- "rows": 14517,
+ "generated": "2026-12-07",
+ "rows": 14530,
  "leads": 969,
  "types": {
-  "wallet": 1244,
+  "wallet": 1243,
   "package": 1907,
-  "ipv4": 1332,
-  "host": 642,
-  "domain": 1960,
-  "url": 1111,
+  "ipv4": 1335,
+  "host": 645,
+  "domain": 1965,
+  "url": 1112,
   "email": 1741,
-  "sha256": 2995,
+  "sha256": 2997,
   "sha1": 777,
   "md5": 800,
   "filename": 8
  },
  "clusters": {
-  "Contagious Interview": 7367,
+  "Contagious Interview": 7351,
   "DPRK (unspecified cluster)": 388,
   "DPRK laundering network": 146,
-  "Lazarus Group": 1431,
-  "TraderTraitor": 954,
-  "UNC1069": 564,
+  "Lazarus Group": 1473,
+  "TraderTraitor": 948,
+  "UNC1069": 584,
   "Andariel": 563,
   "AppleJeus": 192,
   "APT37": 256,
-  "BlueNoroff": 447,
-  "Kimsuky": 1824,
+  "BlueNoroff": 435,
+  "Kimsuky": 1809,
   "Konni": 321,
   "Moonstone Sleet": 64
  },
- "unique_ipv4": 1336,
- "asns": 310,
+ "unique_ipv4": 1339,
+ "asns": 308,
  "top_asns": [
   [
    "AS14956",
@@ -80,7 +80,7 @@
    "KIXS-AS-KR-KR - Korea Telecom",
    33,
    "2.5%",
-   "Kimsuky:24, Contagious Interview:10, APT37:3"
+   "Kimsuky:23, Contagious Interview:10, APT37:3"
   ],
   [
    "AS9009",
@@ -107,7 +107,7 @@
  "countries": [
   [
    "US",
-   615
+   622
   ],
   [
    "KR",
@@ -115,7 +115,7 @@
   ],
   [
    "DE",
-   66
+   64
   ],
   [
    "GB",
@@ -146,15 +146,15 @@
    25
   ]
  ],
- "b24_ge3": 59,
+ "b24_ge3": 61,
  "runs": 25,
  "free_infra": [
   [
-   "kro.kr (KR free DNS)",
+   "o-r.kr (KR free DNS)",
    23
   ],
   [
-   "o-r.kr (KR free DNS)",
+   "kro.kr (KR free DNS)",
    23
   ],
   [
@@ -174,7 +174,7 @@
    9
   ],
   [
-   "servehttp.com (No-IP)",
+   "p-e.kr (KR free DNS)",
    8
   ],
   [
@@ -182,7 +182,7 @@
    8
   ],
   [
-   "p-e.kr (KR free DNS)",
+   "servehttp.com (No-IP)",
    8
   ],
   [
@@ -240,14 +240,14 @@
   "n": 5
  },
  "wallet_chains": {
-  "ETH/EVM": 868,
+  "ETH/EVM": 867,
   "TRX": 74,
   "SOL?": 7,
   "BTC": 295
  },
  "wallet_incidents": {
   "other / unspecified": 87,
-  "Binance (2026)": 659,
+  "Binance (2026)": 658,
   "Tian/Li launderers": 20,
   "Blender.io mixer": 46,
   "Wu Huihui OTC": 17,
@@ -259,8 +259,8 @@
   "Stake.com (2023)": 33,
   "Bybit (2025)": 56
  },
- "multi_source": 133,
- "cross_cluster": 436,
+ "multi_source": 135,
+ "cross_cluster": 459,
  "peak_months": [
   [
    "2026-10",
@@ -283,17 +283,17 @@
    477
   ]
  ],
- "dated": 9867,
- "nonhost": 13875,
+ "dated": 9877,
+ "nonhost": 13885,
  "lag_median_days": 46,
  "tlds": [
   [
    "com",
-   894
+   895
   ],
   [
    "xyz",
-   195
+   199
   ],
   [
    "kr",
@@ -331,15 +331,15 @@
  "kw": [
   [
    "api",
-   94
+   97
   ],
   [
    "meet",
-   89
+   90
   ],
   [
    "cloud",
-   78
+   76
   ],
   [
    "zoom",
