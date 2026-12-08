@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-07",
- "rows": 14530,
- "leads": 969,
+ "generated": "2026-12-08",
+ "rows": 14551,
+ "leads": 975,
  "types": {
   "wallet": 1243,
   "package": 1907,
-  "ipv4": 1335,
-  "host": 645,
+  "ipv4": 1339,
+  "host": 648,
   "domain": 1965,
-  "url": 1112,
+  "url": 1113,
   "email": 1741,
-  "sha256": 2997,
+  "sha256": 3010,
   "sha1": 777,
   "md5": 800,
   "filename": 8
@@ -20,18 +20,18 @@
   "DPRK (unspecified cluster)": 388,
   "DPRK laundering network": 146,
   "Lazarus Group": 1473,
-  "TraderTraitor": 948,
+  "TraderTraitor": 946,
   "UNC1069": 584,
   "Andariel": 563,
   "AppleJeus": 192,
   "APT37": 256,
   "BlueNoroff": 435,
-  "Kimsuky": 1809,
+  "Kimsuky": 1832,
   "Konni": 321,
   "Moonstone Sleet": 64
  },
- "unique_ipv4": 1339,
- "asns": 308,
+ "unique_ipv4": 1343,
+ "asns": 309,
  "top_asns": [
   [
    "AS14956",
@@ -107,15 +107,15 @@
  "countries": [
   [
    "US",
-   622
+   623
   ],
   [
    "KR",
-   91
+   92
   ],
   [
    "DE",
-   64
+   65
   ],
   [
    "GB",
@@ -283,8 +283,8 @@
    477
   ]
  ],
- "dated": 9877,
- "nonhost": 13885,
+ "dated": 9895,
+ "nonhost": 13903,
  "lag_median_days": 46,
  "tlds": [
   [

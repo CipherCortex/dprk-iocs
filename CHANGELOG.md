@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-08 (sweep)
+
+- +21 confirmed rows (Kimsuky): 13 sha256, 4 ipv4, 1 url, plus 3 host lookups of new JPCERT IPs. Source: JPCERT/CC, "Kimsuky Attacks Targeting Japanese Organizations in 2026" (blogs.jpcert.or.jp, 2026-12-08). Two more JPCERT IPs (103.77.242.187, 160.187.147.119) were already listed and gained JPCERT as a source (confidence confirmed -> high).
+- +6 unconfirmed leads (Contagious Interview): 2 sha256 and 4 Packagist packages, from Nextron Research on X (2026-12-08), a new PolinRider loader variant in Laravel packages. The post does not itself state a DPRK attribution, so these are in LEADS.
+- 13 rows from Genians, "Analysis of NodeLinkRAT" (2026-11-15), dropped out when the lazarus.day listing stopped indexing that report (10 rows gone entirely, 3 host rows). They are retained via raw/extra.csv with the original Genians source, so no published row was lost. Two shared rows (103.81.116.10 ipv4 and host) now list Kimsuky before TraderTraitor.
+- Confirmed rows 14,530 -> 14,551; unconfirmed leads 969 -> 975.
+- Shodan: free host lookups only, 0 query credits used.
+
 ## 2026-12-07 (sweep)
 
 - +22 rows (Lazarus Group): 8 domain, 7 ipv4, 6 sha256, 1 url, from Michal Koczwara, Tracking Lazarus Group CryptoCore (substack, 2026-12-06), plus 7 host lookups. Rows 15,486 -> 15,499 after source merges and refreshed host data.

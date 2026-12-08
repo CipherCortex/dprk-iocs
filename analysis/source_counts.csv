@@ -4,7 +4,7 @@ Socket Threat Research,1196
 FBI,916
 CISA (joint advisory),720
 Genians,656
-Shodan (host lookup),645
+Shodan (host lookup),648
 Security Alliance (SEAL),558
 ReversingLabs,478
 ENKI,346
@@ -36,6 +36,7 @@ SafeDep,71
 Igloo,71
 Field Effect,70
 Bitso Quetzal,69
+JPCERT/CC,67
 Newton Paul,66
 Wiz,62
 Dancho Danchev,62
@@ -52,7 +53,6 @@ Rewterz,48
 Chollima Group,47
 Checkpoint,46
 Bitquery,44
-JPCERT/CC,42
 Kucoin,40
 CrowdStrike,38
 NTT Security,38
