@@ -3,9 +3,9 @@ kmsec DPRK npm tracker,4989
 Socket Threat Research,1196
 FBI,916
 CISA (joint advisory),720
+Shodan (host lookup),664
 Genians,656
-Shodan (host lookup),648
-Security Alliance (SEAL),558
+Security Alliance (SEAL),574
 ReversingLabs,478
 ENKI,346
 Recorded Future,311
@@ -26,6 +26,7 @@ Elastic Security Labs,129
 Silent Push,129
 Palo Alto Unit 42,123
 Volexity,122
+Very Serious Systems,117
 Break Glass Intelligence,103
 Microsoft Threat Intelligence,102
 OpenSourceMalware,91
@@ -95,7 +96,6 @@ Blackpoint Cyber,15
 HISolutions,15
 dmpdump,14
 0x0v1,14
-Very Serious Systems,14
 Daylight,12
 Darktrace,12
 Ossprey,12

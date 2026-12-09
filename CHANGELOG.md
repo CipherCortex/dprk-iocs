@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-09 (sweep)
+
+- +119 confirmed rows: 74 domain, 29 ipv4 (27 new, plus 2 PolinRider IPs 103.179.143.219 and 45.137.198.133 promoted from LEADS), plus 16 host lookups of new IPs.
+  - 101 rows (58 domain, 27 ipv4, plus 16 hosts) from Very Serious Systems, "Putting DPRK infrastructure on the map" (research.veryserious.systems, 2026-12-06), which lazarus.day indexed but the verifier could not accept because the report's IOC tables are headed "Indicator", not "Indicators of Compromise". Added manually via raw/extra.csv with the cluster of each table: Contagious Interview 72 (PolinRider, UNC5342 and WaterPlum tables; incl. 27 ipv4), Moonstone Sleet 11 domains, DPRK unspecified 2 domains (OverLord table). Confidence medium (independent researcher). Skipped 12 provider reverse-DNS hostnames (*.ip.evoxt.io, *.static.cloudzy.com, *.static.hvvc.us, 431163.monovm.com), 1 malformed hostname (hip.fr-1.ibcs) and 1 shared-platform subdomain (260120.vercel.app).
+  - 16 domains (UNC1069) from Security Alliance (SEAL), "SEAL weekly stats: 1 - 8 Dec, 2026" (radar.securityalliance.org, 2026-12-09): 8 listed as "New UNC1069 domains" and 8 as "New SINT-69 domains" (SINT-69 marked "(DPRK)").
+- +1 unconfirmed lead: meeting01.live, which SEAL lists under "Suspected DPRK, not confirmed".
+- The lazarus.day verifier tagged all 46 domains of the SEAL weekly report as UNC1069. 24 of them are not tied to DPRK by SEAL: 14 are in its general Phishing section and 10 under "Fake meeting pages, unattributed". Those 24, plus meeting01.live, were removed from the confirmed set through a new reviewed exclusion list, raw/manual-exclude.csv, which build.py now applies to the automated raw files (manual extra files are not filtered).
+- lazarus.day tag lists on some older reports changed. Three Silent Push "Great House" rows (thegreathouse.us and two emails) moved from Contagious Interview to TraderTraitor because the report gained a tradertraitor tag. No rows dropped out this sweep.
+- Confirmed rows 14,551 -> 14,670; unconfirmed leads 975 -> 974.
+- Shodan: free host lookups only (27 new), 0 query credits used.
+
 ## 2026-12-08 (sweep)
 
 - +21 confirmed rows (Kimsuky): 13 sha256, 4 ipv4, 1 url, plus 3 host lookups of new JPCERT IPs. Source: JPCERT/CC, "Kimsuky Attacks Targeting Japanese Organizations in 2026" (blogs.jpcert.or.jp, 2026-12-08). Two more JPCERT IPs (103.77.242.187, 160.187.147.119) were already listed and gained JPCERT as a source (confidence confirmed -> high).
