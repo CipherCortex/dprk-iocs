@@ -1,43 +1,43 @@
 {
- "generated": "2026-12-09",
- "rows": 14670,
+ "generated": "2026-12-10",
+ "rows": 14700,
  "leads": 974,
  "types": {
   "wallet": 1243,
   "package": 1907,
-  "ipv4": 1368,
-  "host": 664,
-  "domain": 2039,
-  "url": 1113,
+  "ipv4": 1373,
+  "host": 669,
+  "domain": 2048,
+  "url": 1114,
   "email": 1741,
-  "sha256": 3010,
+  "sha256": 3020,
   "sha1": 777,
   "md5": 800,
   "filename": 8
  },
  "clusters": {
-  "Contagious Interview": 7438,
+  "Contagious Interview": 7471,
   "DPRK (unspecified cluster)": 390,
   "DPRK laundering network": 146,
   "Lazarus Group": 1473,
-  "TraderTraitor": 949,
+  "TraderTraitor": 960,
   "UNC1069": 600,
   "Andariel": 563,
   "AppleJeus": 192,
   "APT37": 256,
   "BlueNoroff": 435,
-  "Kimsuky": 1832,
+  "Kimsuky": 1818,
   "Konni": 321,
   "Moonstone Sleet": 75
  },
- "unique_ipv4": 1372,
+ "unique_ipv4": 1377,
  "asns": 315,
  "top_asns": [
   [
    "AS14956",
    "ROUTERHOSTING - RouterHosting LLC",
    94,
-   "6.9%",
+   "6.8%",
    "Contagious Interview:69, Lazarus Group:11, UNC1069:7"
   ],
   [
@@ -107,7 +107,7 @@
  "countries": [
   [
    "US",
-   638
+   642
   ],
   [
    "KR",
@@ -174,11 +174,11 @@
    9
   ],
   [
-   "p-e.kr (KR free DNS)",
+   "servehttp.com (No-IP)",
    8
   ],
   [
-   "servehttp.com (No-IP)",
+   "p-e.kr (KR free DNS)",
    8
   ],
   [
@@ -260,7 +260,7 @@
   "Bybit (2025)": 56
  },
  "multi_source": 135,
- "cross_cluster": 459,
+ "cross_cluster": 473,
  "peak_months": [
   [
    "2026-10",
@@ -283,13 +283,13 @@
    477
   ]
  ],
- "dated": 9998,
- "nonhost": 14006,
+ "dated": 10023,
+ "nonhost": 14031,
  "lag_median_days": 46,
  "tlds": [
   [
    "com",
-   922
+   925
   ],
   [
    "xyz",
@@ -301,7 +301,7 @@
   ],
   [
    "org",
-   119
+   122
   ],
   [
    "us",
@@ -339,7 +339,7 @@
   ],
   [
    "cloud",
-   77
+   78
   ],
   [
    "zoom",

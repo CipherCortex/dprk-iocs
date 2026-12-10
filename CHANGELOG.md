@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-10 (sweep)
+
+- Confirmed rows 14,670 -> 14,700 (+30 net after merges): Contagious Interview (about 33 new sha256, domain, ipv4, url and host rows) mainly from Security Alliance (SEAL) radar, "Tracing Contagious Interviews Git and ClickFix attacks" (radar.securityalliance.org); 2 emails and 1 domain from Silent Push; 1 Lazarus Group sha256 (Fox-IT / Symantec merge).
+- TraderTraitor and Kimsuky shared rows: 12 new md5, url and ipv4 rows, plus 2 host lookups, from AhnLab ASEC (asec.ahnlab.com, 2026-11-19). Some Kimsuky-only rows moved to the shared cluster label.
+- Unconfirmed leads unchanged at 974.
+- Shodan: free host lookups only, 0 query credits used.
+
 ## 2026-12-09 (sweep)
 
 - +119 confirmed rows: 74 domain, 29 ipv4 (27 new, plus 2 PolinRider IPs 103.179.143.219 and 45.137.198.133 promoted from LEADS), plus 16 host lookups of new IPs.

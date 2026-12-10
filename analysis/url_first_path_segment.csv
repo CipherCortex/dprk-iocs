@@ -35,6 +35,7 @@ first_segment,urls
 /tmp,4
 /bin,4
 /d,4
+/u,4
 /inc,4
 /pprb,4
 /bbs,4
@@ -49,7 +50,6 @@ first_segment,urls
 /updrv8,3
 /v2,3
 /v223,3
-/u,3
 /guard-install-log,3
 /camera-driver,3
 /us.emb-japan.go.jp,3

@@ -65,6 +65,8 @@ block,ips,asn,org,cc,clusters
 216.74.123.0/24,3,AS396356,LATITUDE-SH - Latitude.sh,US,"Kimsuky:1, BlueNoroff:1, Contagious Interview:1"
 222.231.2.0/24,3,AS3786,LGDACOM-KR - LG DACOM Corporation,KR,APT37:3
 5.180.208.0/24,2,AS62240,Clouvider Clouvider Limited,GB,APT37:2
+13.140.43.0/24,2,AS40021,CONTABO-40021 - Contabo Inc.,US,Contagious Interview:2
+13.140.233.0/24,2,AS40021,CONTABO-40021 - Contabo Inc.,US,Contagious Interview:2
 23.27.20.0/24,2,AS149440,EVOXTSDNBHD-AS-AP - Evoxt Sdn. Bhd.,MY,"Contagious Interview:1, DPRK (unspecified cluster):1"
 23.27.202.0/24,2,AS149440,EVOXTSDNBHD-AS-AP - Evoxt Sdn. Bhd.,MY,Contagious Interview:2
 23.106.253.0/24,2,AS59253,LEASEWEB-APAC-SIN-11 - LEASEWEB SINGAPORE PTE. LTD.,SG,Contagious Interview:2
@@ -119,7 +121,7 @@ block,ips,asn,org,cc,clusters
 104.200.67.0/24,2,AS199959,CrownCloud GWY IT PTY LTD,AU,"Kimsuky:1, AppleJeus:1"
 104.234.94.0/24,2,AS16276,OVH OVH SAS,FR,Contagious Interview:2
 108.174.194.0/24,2,AS54290,HOSTWINDS - Hostwinds LLC.,US,BlueNoroff:2
-111.92.189.0/24,2,AS4766,KIXS-AS-KR-KR - Korea Telecom,KR,"Contagious Interview:1, Kimsuky:1, Konni:1"
+111.92.189.0/24,2,AS4766,KIXS-AS-KR-KR - Korea Telecom,KR,"Kimsuky:1, Contagious Interview:1, Konni:1"
 112.175.185.0/24,2,AS4766,KIXS-AS-KR-KR - Korea Telecom,KR,Kimsuky:2
 118.163.30.0/24,2,AS3462,HINET - Data Communication Business Group,TW,Kimsuky:2
 121.179.161.0/24,2,AS4766,KIXS-AS-KR-KR - Korea Telecom,KR,Kimsuky:2
