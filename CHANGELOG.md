@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-15 (sweep)
+
+- Confirmed rows 14,700 -> 14,714 (+16 net, 1 dropped): 16 new Kimsuky rows (11 md5, 3 url, 2 email) from wh0arn1, "Kimsuky sends a p..." (wh0arn1.github.io, 2026-12-12), indexed by lazarus.day and verified against the original report text.
+- 38 Contagious Interview domains from SEAL weekly stats 11-17 (radar.securityalliance.org) fell out of the lazarus.day index; retained via raw/extra.csv with the original SEAL source, so no published row was lost.
+- 1 Shodan host row (41.216.188.11, DPRK unspecified) no longer produced by the pipeline.
+- Unconfirmed leads 974 -> 975.
+- Shodan: free host lookups only, 0 query credits used.
+
 ## 2026-12-10 (sweep)
 
 - Confirmed rows 14,670 -> 14,700 (+30 net after merges): Contagious Interview (about 33 new sha256, domain, ipv4, url and host rows) mainly from Security Alliance (SEAL) radar, "Tracing Contagious Interviews Git and ClickFix attacks" (radar.securityalliance.org); 2 emails and 1 domain from Silent Push; 1 Lazarus Group sha256 (Fox-IT / Symantec merge).

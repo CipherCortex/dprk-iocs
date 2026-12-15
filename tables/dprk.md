@@ -2,7 +2,7 @@
 
 Aliases: Source attributes to North Korea without naming a cluster
 
-344 confirmed rows (wallets, packages and Shodan hosts are in [WALLETS.md](../WALLETS.md), [PACKAGES.md](../PACKAGES.md), [HOSTS.md](../HOSTS.md)). Indicators are defanged here; [iocs.csv](../iocs.csv) and [iocs.json](../iocs.json) hold raw values.
+343 confirmed rows (wallets, packages and Shodan hosts are in [WALLETS.md](../WALLETS.md), [PACKAGES.md](../PACKAGES.md), [HOSTS.md](../HOSTS.md)). Indicators are defanged here; [iocs.csv](../iocs.csv) and [iocs.json](../iocs.json) hold raw values.
 
 | Type | Indicator | Cluster | Date Reported | Date Observed | Source | Notes |
 |---|---|---|---|---|---|---|
@@ -29,7 +29,6 @@ Aliases: Source attributes to North Korea without naming a cluster
 | ipv4 | `181[.]214[.]149[.]147` | DPRK (unspecified cluster) | 2026-09-25 |  | [Ransom-ISAC](https://ransom-isac.org/blog/xctdh-adopts-hash-hiding) | medium; XCTDH Adopts Hash Hiding (Ransom ISAC) tags=hashhiding,nullreceiver,omnistealer |
 | ipv4 | `181[.]214[.]149[.]148` | DPRK (unspecified cluster) | 2026-09-25 |  | [Ransom-ISAC](https://ransom-isac.org/blog/xctdh-adopts-hash-hiding) | medium; XCTDH Adopts Hash Hiding (Ransom ISAC) tags=hashhiding,nullreceiver,omnistealer |
 | ipv4 | `23[.]27[.]20[.]187` | DPRK (unspecified cluster) | 2026-09-25 |  | [Ransom-ISAC](https://ransom-isac.org/blog/xctdh-adopts-hash-hiding) | medium; XCTDH Adopts Hash Hiding (Ransom ISAC) tags=hashhiding,nullreceiver,omnistealer |
-| ipv4 | `41[.]216[.]188[.]11` | DPRK (unspecified cluster) | 2026-11-18 |  | [Cisco Talos](https://blog.talosintelligence.com/uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing/) | medium; UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing; UAT-12643, Talos says SUSPECTED North Korea-aligned \|\| UAT-12643: Suspected North Korea-aligned actor blends blockch |
 | domain | `one68[.]top` | DPRK (unspecified cluster) | 2025-01-28 |  | [Hunt.io](https://hunt.io/blog/sparkrat-server-detection-macos-activity-and-malicious-connections) | medium; Unmasking SparkRAT: Detection & macOS Campaign Insights (Hunt.io) tags=macos,sparkrat |
 | domain | `updatetiker[.]site` | DPRK (unspecified cluster) | 2025-01-28 |  | [Hunt.io](https://hunt.io/blog/sparkrat-server-detection-macos-activity-and-malicious-connections) | medium; Unmasking SparkRAT: Detection & macOS Campaign Insights (Hunt.io) tags=macos,sparkrat |
 | domain | `api-amoy.polygonscan[.]com` | DPRK (unspecified cluster) | 2025-02-26 |  | [ddanchev.blogspot.com](https://ddanchev.blogspot.com/2025/02/dissecting-bybit-cryptocurrency.html) | medium; Dissecting the Bybit Cryptocurrency Exchange Malicious UI Spoofing Javascript (Dancho Danchev) tags=bybit,safewallet |

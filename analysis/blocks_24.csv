@@ -1,5 +1,5 @@
 block,ips,asn,org,cc,clusters
-192.64.119.0/24,12,AS22612,"NAMECHEAP-NET - Namecheap, Inc.",US,"UNC1069:10, Konni:1, Lazarus Group:1, BlueNoroff:1"
+192.64.119.0/24,12,AS22612,"NAMECHEAP-NET - Namecheap, Inc.",US,"UNC1069:10, Lazarus Group:1, Konni:1, BlueNoroff:1"
 27.102.137.0/24,11,AS45996,DAOU-AS-KR-KR - DAOU TECHNOLOGY,KR,"Kimsuky:11, Contagious Interview:2"
 162.255.119.0/24,10,AS22612,"NAMECHEAP-NET - Namecheap, Inc.",US,UNC1069:10
 38.92.47.0/24,8,AS397423,TIER-NET - Tier.Net Technologies LLC,US,Contagious Interview:8
@@ -14,13 +14,13 @@ block,ips,asn,org,cc,clusters
 45.59.163.0/24,5,AS397423,TIER-NET - Tier.Net Technologies LLC,US,"Contagious Interview:4, Lazarus Group:1"
 78.25.123.0/24,5,AS31213,MF-NWGSM-AS PJSC MegaFon,RU,Contagious Interview:5
 152.26.231.0/24,5,AS81,NCREN - MCNC,US,Contagious Interview:5
-198.54.117.0/24,5,AS22612,"NAMECHEAP-NET - Namecheap, Inc.",US,"AppleJeus:4, BlueNoroff:1, UNC1069:1"
+198.54.117.0/24,5,AS22612,"NAMECHEAP-NET - Namecheap, Inc.",US,"AppleJeus:4, UNC1069:1, BlueNoroff:1"
 23.227.202.0/24,4,AS29802,"HVC-AS - HIVELOCITY, Inc.",US,Contagious Interview:4
 23.227.203.0/24,4,AS29802,"HVC-AS - HIVELOCITY, Inc.",US,Contagious Interview:4
 27.102.138.0/24,4,AS45996,DAOU-AS-KR-KR - DAOU TECHNOLOGY,KR,"Kimsuky:4, Contagious Interview:1"
 67.203.7.0/24,4,AS21769,AS-COLOAM - Colocation America Corporation,US,Contagious Interview:4
 68.65.121.0/24,4,AS22612,"NAMECHEAP-NET - Namecheap, Inc.",US,UNC1069:4
-83.136.208.0/24,4,AS400897,PETROSKY - PETROSKY CLOUD LLC,US,"BlueNoroff:2, Lazarus Group:2, UNC1069:1"
+83.136.208.0/24,4,AS400897,PETROSKY - PETROSKY CLOUD LLC,US,"Lazarus Group:2, BlueNoroff:2, UNC1069:1"
 101.36.114.0/24,4,AS135377,UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,HK,Kimsuky:4
 103.125.234.0/24,4,AS3258,XTOM-JAPAN xTom Japan Corporation,JP,Contagious Interview:4
 118.194.248.0/24,4,AS135377,UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,HK,Kimsuky:4
@@ -30,7 +30,7 @@ block,ips,asn,org,cc,clusters
 152.32.243.0/24,4,AS135377,UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,HK,Kimsuky:4
 183.111.174.0/24,4,AS4766,KIXS-AS-KR-KR - Korea Telecom,KR,"Kimsuky:3, Contagious Interview:2, APT37:1"
 198.54.115.0/24,4,AS22612,"NAMECHEAP-NET - Namecheap, Inc.",US,"UNC1069:3, AppleJeus:1"
-198.54.116.0/24,4,AS22612,"NAMECHEAP-NET - Namecheap, Inc.",US,"UNC1069:3, Konni:1, Lazarus Group:1"
+198.54.116.0/24,4,AS22612,"NAMECHEAP-NET - Namecheap, Inc.",US,"UNC1069:3, Lazarus Group:1, Konni:1"
 13.140.40.0/24,3,AS40021,CONTABO-40021 - Contabo Inc.,US,Contagious Interview:3
 23.27.13.0/24,3,AS149440,EVOXTSDNBHD-AS-AP - Evoxt Sdn. Bhd.,MY,Contagious Interview:3
 23.27.140.0/24,3,AS149440,EVOXTSDNBHD-AS-AP - Evoxt Sdn. Bhd.,MY,"Lazarus Group:3, Kimsuky:1"
@@ -40,7 +40,7 @@ block,ips,asn,org,cc,clusters
 45.61.150.0/24,3,AS14956,ROUTERHOSTING - RouterHosting LLC,US,"Contagious Interview:3, Lazarus Group:1"
 61.221.116.0/24,3,AS3462,HINET - Data Communication Business Group,TW,Contagious Interview:3
 83.136.209.0/24,3,AS400897,PETROSKY - PETROSKY CLOUD LLC,US,"Lazarus Group:3, BlueNoroff:1"
-83.136.210.0/24,3,AS400897,PETROSKY - PETROSKY CLOUD LLC,US,"UNC1069:2, BlueNoroff:1, Lazarus Group:1"
+83.136.210.0/24,3,AS400897,PETROSKY - PETROSKY CLOUD LLC,US,"UNC1069:2, Lazarus Group:1, BlueNoroff:1"
 89.147.101.0/24,3,,,,APT37:3
 95.135.181.0/24,3,AS399486,VIRTUO - 12651980 CANADA INC.,CA,Contagious Interview:3
 95.163.59.0/24,3,AS47764,VK-AS LLC VK,RU,Kimsuky:3
@@ -84,7 +84,7 @@ block,ips,asn,org,cc,clusters
 45.61.144.0/24,2,AS14956,ROUTERHOSTING - RouterHosting LLC,US,UNC1069:2
 45.61.161.0/24,2,AS14956,ROUTERHOSTING - RouterHosting LLC,US,"Kimsuky:1, Contagious Interview:1"
 45.133.194.0/24,2,AS206804,EstNOC-GLOBAL Realcloud OU,EE,Kimsuky:2
-45.159.248.0/24,2,,,,"Contagious Interview:2, Konni:1, Lazarus Group:1"
+45.159.248.0/24,2,,,,"Contagious Interview:2, Lazarus Group:1, Konni:1"
 45.250.255.0/24,2,AS396356,LATITUDE-SH - Latitude.sh,US,Contagious Interview:2
 51.210.235.0/24,2,AS16276,OVH OVH SAS,FR,BlueNoroff:2
 59.125.159.0/24,2,AS3462,HINET - Data Communication Business Group,TW,Kimsuky:2
