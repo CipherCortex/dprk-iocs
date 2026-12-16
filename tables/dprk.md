@@ -2,7 +2,7 @@
 
 Aliases: Source attributes to North Korea without naming a cluster
 
-343 confirmed rows (wallets, packages and Shodan hosts are in [WALLETS.md](../WALLETS.md), [PACKAGES.md](../PACKAGES.md), [HOSTS.md](../HOSTS.md)). Indicators are defanged here; [iocs.csv](../iocs.csv) and [iocs.json](../iocs.json) hold raw values.
+342 confirmed rows (wallets, packages and Shodan hosts are in [WALLETS.md](../WALLETS.md), [PACKAGES.md](../PACKAGES.md), [HOSTS.md](../HOSTS.md)). Indicators are defanged here; [iocs.csv](../iocs.csv) and [iocs.json](../iocs.json) hold raw values.
 
 | Type | Indicator | Cluster | Date Reported | Date Observed | Source | Notes |
 |---|---|---|---|---|---|---|
@@ -64,7 +64,6 @@ Aliases: Source attributes to North Korea without naming a cluster
 | domain | `websecuritynotices[.]com` | DPRK (unspecified cluster) | 2025-10-02 |  | [AhnLab ASEC](https://asec.ahnlab.com/ko/90408/) | medium; Larva-25010 - APT Down 공격자 PC 분석 (Ahnlab) tags=aptdown,larva-25010 |
 | domain | `dynamiclake[.]org` | DPRK (unspecified cluster) | 2026-01-01 |  | [Objective-See](https://objective-see.org/blog/blog_0x84.html) | medium; The Mac Malware of 2025 (Objective-see) tags=koi,macos,rnstealer,rustdoor |
 | domain | `function.undefined21[.]com` | DPRK (unspecified cluster) | 2026-01-01 |  | [Objective-See](https://objective-see.org/blog/blog_0x84.html) | medium; The Mac Malware of 2025 (Objective-see) tags=koi,macos,rnstealer,rustdoor |
-| domain | `goldenticketsshop[.]com` | DPRK (unspecified cluster) | 2026-01-01 |  | [Objective-See](https://objective-see.org/blog/blog_0x84.html) | medium; The Mac Malware of 2025 (Objective-see) tags=koi,macos,rnstealer,rustdoor |
 | domain | `meshsorterio[.]com` | DPRK (unspecified cluster) | 2026-01-01 |  | [Objective-See](https://objective-see.org/blog/blog_0x84.html) | medium; The Mac Malware of 2025 (Objective-see) tags=koi,macos,rnstealer,rustdoor |
 | domain | `callnrwise[.]com` | DPRK (unspecified cluster) | 2026-03-31 |  | [Igloo](https://www.igloopedia.com/345f216a-760c-8003-9c12-ecd7dfe4f1b6), [blog.nviso.eu](https://blog.nviso.eu/2026/04/03/the-axios-npm-supply-chain-incident-fake-dependency-real-backdoor/), [Palo Alto Unit 42](https://unit42.paloaltonetworks.com/axios-supply-chain-attack/), [invictus-ir.com](https://www.invictus-ir.com/news/the-poisoned-pipeline-axios-supply-chain-attack) | medium; Supply Chain Attack on Axios NPM Package via North Korean Threat Actors (Igloo) tags=axios,npm \|\| Axios npm attack: rapid hunting with KQL and response guide (NVISO) tags=axios,npm \|\| Widespread Impact of the Axios Suppl |
 | domain | `calltan[.]com` | DPRK (unspecified cluster) | 2026-04-03 |  | [Igloo](https://www.igloopedia.com/345f216a-760c-8003-9c12-ecd7dfe4f1b6), [blog.nviso.eu](https://blog.nviso.eu/2026/04/03/the-axios-npm-supply-chain-incident-fake-dependency-real-backdoor/) | medium; Supply Chain Attack on Axios NPM Package via North Korean Threat Actors (Igloo) tags=axios,npm \|\| Axios npm attack: rapid hunting with KQL and response guide (NVISO) tags=axios,npm |

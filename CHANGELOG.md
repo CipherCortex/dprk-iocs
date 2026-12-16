@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-16 (sweep)
+
+- Confirmed rows 14,714 -> 14,773 (+59 net): about 114 rows touched (55 domain, 38 sha256, 11 ipv4, 3 host, 3 url, 2 wallet, 2 sha1). UNC1069 (42, SEAL weekly stats 8-15 Dec 2026), Kimsuky (JPCERT/CC, 2026-12), Contagious Interview and TraderTraitor (SafeDep, FullCheck, StepSecurity PolinRider; Qianxin Operation GoldPan; Moonlock 2026 threat report), Lazarus Group (10).
+- Unconfirmed leads 975 -> 985.
+- Shodan: free host lookups only, 0 query credits used.
+
 ## 2026-12-15 (sweep)
 
 - Confirmed rows 14,700 -> 14,714 (+16 net, 1 dropped): 16 new Kimsuky rows (11 md5, 3 url, 2 email) from wh0arn1, "Kimsuky sends a p..." (wh0arn1.github.io, 2026-12-12), indexed by lazarus.day and verified against the original report text.

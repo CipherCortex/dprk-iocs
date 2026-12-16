@@ -3,9 +3,9 @@ kmsec DPRK npm tracker,4989
 Socket Threat Research,1196
 FBI,916
 CISA (joint advisory),720
-Shodan (host lookup),668
+Shodan (host lookup),671
 Genians,656
-Security Alliance (SEAL),611
+Security Alliance (SEAL),653
 ReversingLabs,478
 ENKI,346
 Recorded Future,311
@@ -36,6 +36,7 @@ Poly Swarm,82
 SafeDep,71
 Igloo,71
 Field Effect,70
+Moonlock,69
 Bitso Quetzal,69
 JPCERT/CC,67
 Newton Paul,66
@@ -47,7 +48,6 @@ Cyfirma,58
 Domaintools,56
 ANY.RUN,54
 FBI IC3,51
-Moonlock,51
 Fox-IT,51
 Panther,48
 Rewterz,48

@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-15",
- "rows": 14714,
- "leads": 975,
+ "generated": "2026-12-16",
+ "rows": 14773,
+ "leads": 985,
  "types": {
   "wallet": 1243,
   "package": 1907,
-  "ipv4": 1372,
-  "host": 668,
-  "domain": 2048,
+  "ipv4": 1375,
+  "host": 671,
+  "domain": 2101,
   "url": 1117,
   "email": 1743,
   "sha256": 3020,
@@ -17,11 +17,11 @@
  },
  "clusters": {
   "Contagious Interview": 7471,
-  "DPRK (unspecified cluster)": 388,
+  "DPRK (unspecified cluster)": 387,
   "DPRK laundering network": 146,
   "Lazarus Group": 1473,
-  "TraderTraitor": 946,
-  "UNC1069": 600,
+  "TraderTraitor": 965,
+  "UNC1069": 641,
   "Andariel": 563,
   "AppleJeus": 192,
   "APT37": 256,
@@ -30,8 +30,8 @@
   "Konni": 321,
   "Moonstone Sleet": 75
  },
- "unique_ipv4": 1376,
- "asns": 315,
+ "unique_ipv4": 1379,
+ "asns": 316,
  "top_asns": [
   [
    "AS14956",
@@ -86,7 +86,7 @@
    "AS9009",
    "M247 M247 Europe SRL",
    31,
-   "2.3%",
+   "2.2%",
    "Contagious Interview:15, TraderTraitor:7, Lazarus Group:3"
   ],
   [
@@ -107,7 +107,7 @@
  "countries": [
   [
    "US",
-   642
+   643
   ],
   [
    "KR",
@@ -115,7 +115,7 @@
   ],
   [
    "DE",
-   68
+   70
   ],
   [
    "GB",
@@ -150,11 +150,11 @@
  "runs": 26,
  "free_infra": [
   [
-   "o-r.kr (KR free DNS)",
+   "kro.kr (KR free DNS)",
    23
   ],
   [
-   "kro.kr (KR free DNS)",
+   "o-r.kr (KR free DNS)",
    23
   ],
   [
@@ -174,15 +174,15 @@
    9
   ],
   [
+   "servehttp.com (No-IP)",
+   8
+  ],
+  [
    "p-e.kr (KR free DNS)",
    8
   ],
   [
    "dothome.co.kr",
-   8
-  ],
-  [
-   "servehttp.com (No-IP)",
    8
   ],
   [
@@ -260,7 +260,7 @@
   "Bybit (2025)": 56
  },
  "multi_source": 135,
- "cross_cluster": 459,
+ "cross_cluster": 460,
  "peak_months": [
   [
    "2026-10",
@@ -283,33 +283,33 @@
    477
   ]
  ],
- "dated": 10038,
- "nonhost": 14046,
+ "dated": 10094,
+ "nonhost": 14102,
  "lag_median_days": 46,
  "tlds": [
   [
    "com",
-   925
+   941
   ],
   [
    "xyz",
    200
   ],
   [
+   "org",
+   130
+  ],
+  [
    "kr",
    123
   ],
   [
-   "org",
-   122
-  ],
-  [
    "us",
-   86
+   100
   ],
   [
    "online",
-   49
+   56
   ],
   [
    "ink",
@@ -317,7 +317,7 @@
   ],
   [
    "work",
-   29
+   30
   ],
   [
    "store",
@@ -325,29 +325,33 @@
   ],
   [
    "live",
-   23
+   27
   ]
  ],
  "kw": [
   [
    "api",
-   97
+   99
   ],
   [
    "meet",
-   91
-  ],
-  [
-   "cloud",
-   78
+   97
   ],
   [
    "zoom",
-   71
+   81
+  ],
+  [
+   "cloud",
+   81
   ],
   [
    "naver",
    54
+  ],
+  [
+   "teams",
+   52
   ],
   [
    "talent",
@@ -356,10 +360,6 @@
   [
    "mail",
    49
-  ],
-  [
-   "teams",
-   44
   ],
   [
    "drive",
