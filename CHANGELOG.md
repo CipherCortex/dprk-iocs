@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-18 (sweep)
+
+- +3 new confirmed rows, all domains, all TraderTraitor, from the FBI IC3 PSA I-121726-PSA "North Korean TraderTraitor Operated Fictitious Company "CITA Lab" to Target Blockchain and Cryptocurrency Company DevOps Employees" (ic3.gov, 2026-12-17): git.citalab[.]com (picked up via the lazarus.day index and verified against the PSA), plus citalab[.]net and git.citalab[.]net, added manually via raw/extra.csv because the verifier's strict domain filter treats .net as a file extension. citalab[.]com was already listed (SEAL) and gains the FBI PSA as a source.
+- 12 Kimsuky rows from AhnLab ASEC "October 2026 Threat Trend Report on APT Attacks (South Korea)" (asec.ahnlab.com/ko/96683, /en/96684, 2026-11-19), plus their 2 Shodan host rows, fell out of the lazarus.day index; retained via raw/extra.csv with the original AhnLab sources, so no published row was lost.
+- -3 confirmed rows: Silent Push "Silent Push Exposes North Korean Fake Construction Company" (silentpush.com, 2026-11-19; thegreathouse.us and two emails) also left the lazarus.day index. Not retained: the report describes a North Korean remote/IT-worker front company and states "no malware is delivered", which is outside the DPRK IT-worker scope.
+- Net: confirmed rows 14,773 -> 14,773 (+3 domain, -1 domain, -2 email). Unconfirmed leads 985 -> 985. Hosts 671 -> 671 (+0).
+- Shodan: free host lookups only, 0 query credits used.
+
 ## 2026-12-16 (sweep)
 
 - Confirmed rows 14,714 -> 14,773 (+59 net): about 114 rows touched (55 domain, 38 sha256, 11 ipv4, 3 host, 3 url, 2 wallet, 2 sha1). UNC1069 (42, SEAL weekly stats 8-15 Dec 2026), Kimsuky (JPCERT/CC, 2026-12), Contagious Interview and TraderTraitor (SafeDep, FullCheck, StepSecurity PolinRider; Qianxin Operation GoldPan; Moonlock 2026 threat report), Lazarus Group (10).

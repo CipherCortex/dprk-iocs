@@ -62410,7 +62410,7 @@
 "source_url": "https://blogs.jpcert.or.jp/ja/2026/12/kimsuky.html | https://blogs.jpcert.or.jp/en/2026/12/kimsuky.html | https://www.enki.co.kr/media-center/blog/inside-kimsuky-s-abuse-of-legitimate-remote-control-tools-across-northeast-asia | https://www.enki.co.kr/en/media-center/blog/inside-kimsuky-s-abuse-of-legitimate-remote-control-tools-across-northeast-asia",
 "source_name": "JPCERT/CC | ENKI",
 "confidence": "high",
-"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,beavertail,binance,bitget,bybit,clickfix,contagiousinterview,deceptivedevelopment,deepfake,etherhiding,flatroof,gaslight,github,invisibleferret,kelpdao, || 동북아시아를 노리는 Kimsuky의 원격 제어 도구 악용 공격 분석 (ENKI) tags=kimsuky,lnk,phishing || Inside Kimsuky’s Abuse of Legitimate Remote Control Tools Across Northeast Asia (ENKI) tags=kimsuky,lnk,phishing",
+"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,github,kimsuky,lnk || 동북아시아를 노리는 Kimsuky의 원격 제어 도구 악용 공격 분석 (ENKI) tags=kimsuky,lnk,phishing || Inside Kimsuky’s Abuse of Legitimate Remote Control Tools Across Northeast Asia (ENKI) tags=kimsuky,lnk,phishing",
 "added": "2026-12-01",
 "section": "confirmed"
 },
@@ -62425,7 +62425,7 @@
 "source_url": "https://blogs.jpcert.or.jp/ja/2026/12/kimsuky.html | https://blogs.jpcert.or.jp/en/2026/12/kimsuky.html | https://www.enki.co.kr/media-center/blog/inside-kimsuky-s-abuse-of-legitimate-remote-control-tools-across-northeast-asia | https://www.enki.co.kr/en/media-center/blog/inside-kimsuky-s-abuse-of-legitimate-remote-control-tools-across-northeast-asia",
 "source_name": "JPCERT/CC | ENKI",
 "confidence": "high",
-"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,beavertail,binance,bitget,bybit,clickfix,contagiousinterview,deceptivedevelopment,deepfake,etherhiding,flatroof,gaslight,github,invisibleferret,kelpdao, || 동북아시아를 노리는 Kimsuky의 원격 제어 도구 악용 공격 분석 (ENKI) tags=kimsuky,lnk,phishing || Inside Kimsuky’s Abuse of Legitimate Remote Control Tools Across Northeast Asia (ENKI) tags=kimsuky,lnk,phishing",
+"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,github,kimsuky,lnk || 동북아시아를 노리는 Kimsuky의 원격 제어 도구 악용 공격 분석 (ENKI) tags=kimsuky,lnk,phishing || Inside Kimsuky’s Abuse of Legitimate Remote Control Tools Across Northeast Asia (ENKI) tags=kimsuky,lnk,phishing",
 "added": "2026-12-01",
 "section": "confirmed"
 },
@@ -62755,7 +62755,7 @@
 "source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
 "source_name": "AhnLab ASEC",
 "confidence": "confirmed",
-"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
+"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat (retained: dropped from lazarus.day index) || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat (retained: dropped from lazarus.day index)",
 "added": "2026-12-01",
 "section": "confirmed"
 },
@@ -62770,7 +62770,7 @@
 "source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
 "source_name": "AhnLab ASEC",
 "confidence": "confirmed",
-"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
+"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat (retained: dropped from lazarus.day index) || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat (retained: dropped from lazarus.day index)",
 "added": "2026-12-01",
 "section": "confirmed"
 },
@@ -62785,7 +62785,7 @@
 "source_url": "https://blogs.jpcert.or.jp/ja/2026/12/kimsuky.html | https://blogs.jpcert.or.jp/en/2026/12/kimsuky.html",
 "source_name": "JPCERT/CC",
 "confidence": "high",
-"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,beavertail,binance,bitget,bybit,clickfix,contagiousinterview,deceptivedevelopment,deepfake,etherhiding,flatroof,gaslight,github,invisibleferret,kelpdao,",
+"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,github,kimsuky,lnk",
 "added": "2026-12-08",
 "section": "confirmed"
 },
@@ -62800,7 +62800,7 @@
 "source_url": "https://blogs.jpcert.or.jp/ja/2026/12/kimsuky.html | https://blogs.jpcert.or.jp/en/2026/12/kimsuky.html",
 "source_name": "JPCERT/CC",
 "confidence": "high",
-"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,beavertail,binance,bitget,bybit,clickfix,contagiousinterview,deceptivedevelopment,deepfake,etherhiding,flatroof,gaslight,github,invisibleferret,kelpdao,",
+"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,github,kimsuky,lnk",
 "added": "2026-12-08",
 "section": "confirmed"
 },
@@ -62815,7 +62815,7 @@
 "source_url": "https://blogs.jpcert.or.jp/ja/2026/12/kimsuky.html | https://blogs.jpcert.or.jp/en/2026/12/kimsuky.html",
 "source_name": "JPCERT/CC",
 "confidence": "high",
-"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,beavertail,binance,bitget,bybit,clickfix,contagiousinterview,deceptivedevelopment,deepfake,etherhiding,flatroof,gaslight,github,invisibleferret,kelpdao,",
+"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,github,kimsuky,lnk",
 "added": "2026-12-08",
 "section": "confirmed"
 },
@@ -62830,7 +62830,7 @@
 "source_url": "https://blogs.jpcert.or.jp/ja/2026/12/kimsuky.html | https://blogs.jpcert.or.jp/en/2026/12/kimsuky.html",
 "source_name": "JPCERT/CC",
 "confidence": "high",
-"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,beavertail,binance,bitget,bybit,clickfix,contagiousinterview,deceptivedevelopment,deepfake,etherhiding,flatroof,gaslight,github,invisibleferret,kelpdao,",
+"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,github,kimsuky,lnk",
 "added": "2026-12-08",
 "section": "confirmed"
 },
@@ -87436,21 +87436,6 @@
 },
 {
 "type": "domain",
-"indicator": "thegreathouse.us",
-"cluster": "Contagious Interview",
-"aliases": "Famous Chollima, DeceptiveDevelopment, Void Dokkaebi, Tenacious Pungsan, DEV#POPPER, PurpleBravo, UNC5342, CL-STA-0240 (MITRE G1052)",
-"date_reported": "2026-11-19",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://www.silentpush.com/blog/nk-construction",
-"source_name": "Silent Push",
-"confidence": "confirmed",
-"notes": "Silent Push Exposes North Korean Fake Construction Company (Silentpush) tags=contagiousinterview,deepfake,itworker,thegreathouse",
-"added": "2026-12-01",
-"section": "confirmed"
-},
-{
-"type": "domain",
 "indicator": "658vowser.app",
 "cluster": "Contagious Interview",
 "aliases": "Famous Chollima, DeceptiveDevelopment, Void Dokkaebi, Tenacious Pungsan, DEV#POPPER, PurpleBravo, UNC5342, CL-STA-0240 (MITRE G1052)",
@@ -103042,10 +103027,10 @@
 "date_reported": "2026-11-05",
 "date_observed_first": "",
 "date_observed_last": "",
-"source_url": "https://radar.securityalliance.org/tradertraitor-vs-contagious-interview-a-look-at-binances-initial-incident-report",
-"source_name": "Security Alliance (SEAL)",
-"confidence": "confirmed",
-"notes": "TraderTraitor vs Contagious Interview - A Look at Binance's Initial Incident Report (Security Alliance) tags=afx,binance,bitget,contagiousinterview,cve-2025-48384,flatroof,kelpdao,roofdeck,tradertraitor",
+"source_url": "https://www.ic3.gov/PSA/2026/PSA261217 | https://radar.securityalliance.org/tradertraitor-vs-contagious-interview-a-look-at-binances-initial-incident-report",
+"source_name": "FBI IC3 | Security Alliance (SEAL)",
+"confidence": "high",
+"notes": "North Korean TraderTraitor Operated Fictitious Company \"CITA Lab\" to Target Blockchain and Cryptocurrency Company DevOps Employees (USFBI) tags=tradertraitor || TraderTraitor vs Contagious Interview - A Look at Binance's Initial Incident Report (Security Alliance) tags=afx,binance,bitget,contagiousinterview,cve-2025-48384,flatroof,kelpdao,roofdeck,tradertraitor",
 "added": "2026-12-01",
 "section": "confirmed"
 },
@@ -103797,6 +103782,51 @@
 "confidence": "medium",
 "notes": "The state of macOS security: Moonlock’s 2026 threat report (Moonlock) tags=beavertail,clickfix,contagiousinterview,flatroof,gaslight,invisibleferret,macos,ottercookie,roofdeck,tradertraitor,trend",
 "added": "2026-12-16",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "citalab.net",
+"cluster": "TraderTraitor",
+"aliases": "Jade Sleet, Slow Pisces, UNC4899, Pukchong, TEMP.Hermit-adjacent",
+"date_reported": "2026-12-17",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://www.ic3.gov/PSA/2026/PSA261217",
+"source_name": "FBI IC3",
+"confidence": "high",
+"notes": "North Korean TraderTraitor Operated Fictitious Company \"CITA Lab\" to Target Blockchain and Cryptocurrency Company DevOps Employees (FBI IC3 PSA I-121726-PSA) tags=tradertraitor; listed by the FBI among domains associated with the CITA Lab campaign; dropped by the lazarus.day verifier because .net is treated as a file extension by the strict domain filter",
+"added": "2026-12-18",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "git.citalab.com",
+"cluster": "TraderTraitor",
+"aliases": "Jade Sleet, Slow Pisces, UNC4899, Pukchong, TEMP.Hermit-adjacent",
+"date_reported": "2026-12-17",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://www.ic3.gov/PSA/2026/PSA261217",
+"source_name": "FBI IC3",
+"confidence": "high",
+"notes": "North Korean TraderTraitor Operated Fictitious Company \"CITA Lab\" to Target Blockchain and Cryptocurrency Company DevOps Employees (USFBI) tags=tradertraitor",
+"added": "2026-12-18",
+"section": "confirmed"
+},
+{
+"type": "domain",
+"indicator": "git.citalab.net",
+"cluster": "TraderTraitor",
+"aliases": "Jade Sleet, Slow Pisces, UNC4899, Pukchong, TEMP.Hermit-adjacent",
+"date_reported": "2026-12-17",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://www.ic3.gov/PSA/2026/PSA261217",
+"source_name": "FBI IC3",
+"confidence": "high",
+"notes": "North Korean TraderTraitor Operated Fictitious Company \"CITA Lab\" to Target Blockchain and Cryptocurrency Company DevOps Employees (FBI IC3 PSA I-121726-PSA) tags=tradertraitor; listed by the FBI among domains associated with the CITA Lab campaign; dropped by the lazarus.day verifier because .net is treated as a file extension by the strict domain filter",
+"added": "2026-12-18",
 "section": "confirmed"
 },
 {
@@ -121510,7 +121540,7 @@
 "source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
 "source_name": "AhnLab ASEC",
 "confidence": "confirmed",
-"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
+"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat (retained: dropped from lazarus.day index) || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat (retained: dropped from lazarus.day index)",
 "added": "2026-12-01",
 "section": "confirmed"
 },
@@ -121525,7 +121555,7 @@
 "source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
 "source_name": "AhnLab ASEC",
 "confidence": "confirmed",
-"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
+"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat (retained: dropped from lazarus.day index) || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat (retained: dropped from lazarus.day index)",
 "added": "2026-12-01",
 "section": "confirmed"
 },
@@ -121540,7 +121570,7 @@
 "source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
 "source_name": "AhnLab ASEC",
 "confidence": "confirmed",
-"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
+"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat (retained: dropped from lazarus.day index) || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat (retained: dropped from lazarus.day index)",
 "added": "2026-12-01",
 "section": "confirmed"
 },
@@ -121555,7 +121585,7 @@
 "source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
 "source_name": "AhnLab ASEC",
 "confidence": "confirmed",
-"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
+"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat (retained: dropped from lazarus.day index) || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat (retained: dropped from lazarus.day index)",
 "added": "2026-12-01",
 "section": "confirmed"
 },
@@ -121570,7 +121600,7 @@
 "source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
 "source_name": "AhnLab ASEC",
 "confidence": "confirmed",
-"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
+"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat (retained: dropped from lazarus.day index) || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat (retained: dropped from lazarus.day index)",
 "added": "2026-12-01",
 "section": "confirmed"
 },
@@ -121585,7 +121615,7 @@
 "source_url": "https://blogs.jpcert.or.jp/ja/2026/12/kimsuky.html | https://blogs.jpcert.or.jp/en/2026/12/kimsuky.html",
 "source_name": "JPCERT/CC",
 "confidence": "high",
-"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,beavertail,binance,bitget,bybit,clickfix,contagiousinterview,deceptivedevelopment,deepfake,etherhiding,flatroof,gaslight,github,invisibleferret,kelpdao,",
+"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,github,kimsuky,lnk",
 "added": "2026-12-08",
 "section": "confirmed"
 },
@@ -149951,36 +149981,6 @@
 "source_name": "Jfrog",
 "confidence": "confirmed",
 "notes": "Contagious Interview - One Interview Away From Infection (Jfrog) tags=accurasofthire,contagiousinterview,npm",
-"added": "2026-12-01",
-"section": "confirmed"
-},
-{
-"type": "email",
-"indicator": "devtop0109@gmail.com",
-"cluster": "Contagious Interview",
-"aliases": "Famous Chollima, DeceptiveDevelopment, Void Dokkaebi, Tenacious Pungsan, DEV#POPPER, PurpleBravo, UNC5342, CL-STA-0240 (MITRE G1052)",
-"date_reported": "2026-11-19",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://www.silentpush.com/blog/nk-construction",
-"source_name": "Silent Push",
-"confidence": "confirmed",
-"notes": "Silent Push Exposes North Korean Fake Construction Company (Silentpush) tags=contagiousinterview,deepfake,itworker,thegreathouse",
-"added": "2026-12-01",
-"section": "confirmed"
-},
-{
-"type": "email",
-"indicator": "james@thegreathouse.us",
-"cluster": "Contagious Interview",
-"aliases": "Famous Chollima, DeceptiveDevelopment, Void Dokkaebi, Tenacious Pungsan, DEV#POPPER, PurpleBravo, UNC5342, CL-STA-0240 (MITRE G1052)",
-"date_reported": "2026-11-19",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://www.silentpush.com/blog/nk-construction",
-"source_name": "Silent Push",
-"confidence": "confirmed",
-"notes": "Silent Push Exposes North Korean Fake Construction Company (Silentpush) tags=contagiousinterview,deepfake,itworker,thegreathouse",
 "added": "2026-12-01",
 "section": "confirmed"
 },
@@ -190870,7 +190870,7 @@
 "source_url": "https://blogs.jpcert.or.jp/ja/2026/12/kimsuky.html | https://blogs.jpcert.or.jp/en/2026/12/kimsuky.html",
 "source_name": "JPCERT/CC",
 "confidence": "high",
-"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,beavertail,binance,bitget,bybit,clickfix,contagiousinterview,deceptivedevelopment,deepfake,etherhiding,flatroof,gaslight,github,invisibleferret,kelpdao,",
+"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,github,kimsuky,lnk",
 "added": "2026-12-08",
 "section": "confirmed"
 },
@@ -190885,7 +190885,7 @@
 "source_url": "https://blogs.jpcert.or.jp/ja/2026/12/kimsuky.html | https://blogs.jpcert.or.jp/en/2026/12/kimsuky.html",
 "source_name": "JPCERT/CC",
 "confidence": "high",
-"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,beavertail,binance,bitget,bybit,clickfix,contagiousinterview,deceptivedevelopment,deepfake,etherhiding,flatroof,gaslight,github,invisibleferret,kelpdao,",
+"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,github,kimsuky,lnk",
 "added": "2026-12-08",
 "section": "confirmed"
 },
@@ -190900,7 +190900,7 @@
 "source_url": "https://blogs.jpcert.or.jp/ja/2026/12/kimsuky.html | https://blogs.jpcert.or.jp/en/2026/12/kimsuky.html",
 "source_name": "JPCERT/CC",
 "confidence": "high",
-"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,beavertail,binance,bitget,bybit,clickfix,contagiousinterview,deceptivedevelopment,deepfake,etherhiding,flatroof,gaslight,github,invisibleferret,kelpdao,",
+"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,github,kimsuky,lnk",
 "added": "2026-12-08",
 "section": "confirmed"
 },
@@ -190915,7 +190915,7 @@
 "source_url": "https://blogs.jpcert.or.jp/ja/2026/12/kimsuky.html | https://blogs.jpcert.or.jp/en/2026/12/kimsuky.html",
 "source_name": "JPCERT/CC",
 "confidence": "high",
-"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,beavertail,binance,bitget,bybit,clickfix,contagiousinterview,deceptivedevelopment,deepfake,etherhiding,flatroof,gaslight,github,invisibleferret,kelpdao,",
+"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,github,kimsuky,lnk",
 "added": "2026-12-08",
 "section": "confirmed"
 },
@@ -190930,7 +190930,7 @@
 "source_url": "https://blogs.jpcert.or.jp/ja/2026/12/kimsuky.html | https://blogs.jpcert.or.jp/en/2026/12/kimsuky.html",
 "source_name": "JPCERT/CC",
 "confidence": "high",
-"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,beavertail,binance,bitget,bybit,clickfix,contagiousinterview,deceptivedevelopment,deepfake,etherhiding,flatroof,gaslight,github,invisibleferret,kelpdao,",
+"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,github,kimsuky,lnk",
 "added": "2026-12-08",
 "section": "confirmed"
 },
@@ -190945,7 +190945,7 @@
 "source_url": "https://blogs.jpcert.or.jp/ja/2026/12/kimsuky.html | https://blogs.jpcert.or.jp/en/2026/12/kimsuky.html",
 "source_name": "JPCERT/CC",
 "confidence": "high",
-"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,beavertail,binance,bitget,bybit,clickfix,contagiousinterview,deceptivedevelopment,deepfake,etherhiding,flatroof,gaslight,github,invisibleferret,kelpdao,",
+"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,github,kimsuky,lnk",
 "added": "2026-12-08",
 "section": "confirmed"
 },
@@ -190960,7 +190960,7 @@
 "source_url": "https://blogs.jpcert.or.jp/ja/2026/12/kimsuky.html | https://blogs.jpcert.or.jp/en/2026/12/kimsuky.html",
 "source_name": "JPCERT/CC",
 "confidence": "high",
-"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,beavertail,binance,bitget,bybit,clickfix,contagiousinterview,deceptivedevelopment,deepfake,etherhiding,flatroof,gaslight,github,invisibleferret,kelpdao,",
+"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,github,kimsuky,lnk",
 "added": "2026-12-08",
 "section": "confirmed"
 },
@@ -190975,7 +190975,7 @@
 "source_url": "https://blogs.jpcert.or.jp/ja/2026/12/kimsuky.html | https://blogs.jpcert.or.jp/en/2026/12/kimsuky.html",
 "source_name": "JPCERT/CC",
 "confidence": "high",
-"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,beavertail,binance,bitget,bybit,clickfix,contagiousinterview,deceptivedevelopment,deepfake,etherhiding,flatroof,gaslight,github,invisibleferret,kelpdao,",
+"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,github,kimsuky,lnk",
 "added": "2026-12-08",
 "section": "confirmed"
 },
@@ -190990,7 +190990,7 @@
 "source_url": "https://blogs.jpcert.or.jp/ja/2026/12/kimsuky.html | https://blogs.jpcert.or.jp/en/2026/12/kimsuky.html",
 "source_name": "JPCERT/CC",
 "confidence": "high",
-"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,beavertail,binance,bitget,bybit,clickfix,contagiousinterview,deceptivedevelopment,deepfake,etherhiding,flatroof,gaslight,github,invisibleferret,kelpdao,",
+"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,github,kimsuky,lnk",
 "added": "2026-12-08",
 "section": "confirmed"
 },
@@ -191005,7 +191005,7 @@
 "source_url": "https://blogs.jpcert.or.jp/ja/2026/12/kimsuky.html | https://blogs.jpcert.or.jp/en/2026/12/kimsuky.html",
 "source_name": "JPCERT/CC",
 "confidence": "high",
-"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,beavertail,binance,bitget,bybit,clickfix,contagiousinterview,deceptivedevelopment,deepfake,etherhiding,flatroof,gaslight,github,invisibleferret,kelpdao,",
+"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,github,kimsuky,lnk",
 "added": "2026-12-08",
 "section": "confirmed"
 },
@@ -191020,7 +191020,7 @@
 "source_url": "https://blogs.jpcert.or.jp/ja/2026/12/kimsuky.html | https://blogs.jpcert.or.jp/en/2026/12/kimsuky.html",
 "source_name": "JPCERT/CC",
 "confidence": "high",
-"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,beavertail,binance,bitget,bybit,clickfix,contagiousinterview,deceptivedevelopment,deepfake,etherhiding,flatroof,gaslight,github,invisibleferret,kelpdao,",
+"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,github,kimsuky,lnk",
 "added": "2026-12-08",
 "section": "confirmed"
 },
@@ -191035,7 +191035,7 @@
 "source_url": "https://blogs.jpcert.or.jp/ja/2026/12/kimsuky.html | https://blogs.jpcert.or.jp/en/2026/12/kimsuky.html",
 "source_name": "JPCERT/CC",
 "confidence": "high",
-"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,beavertail,binance,bitget,bybit,clickfix,contagiousinterview,deceptivedevelopment,deepfake,etherhiding,flatroof,gaslight,github,invisibleferret,kelpdao,",
+"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,github,kimsuky,lnk",
 "added": "2026-12-08",
 "section": "confirmed"
 },
@@ -191050,7 +191050,7 @@
 "source_url": "https://blogs.jpcert.or.jp/ja/2026/12/kimsuky.html | https://blogs.jpcert.or.jp/en/2026/12/kimsuky.html",
 "source_name": "JPCERT/CC",
 "confidence": "high",
-"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,beavertail,binance,bitget,bybit,clickfix,contagiousinterview,deceptivedevelopment,deepfake,etherhiding,flatroof,gaslight,github,invisibleferret,kelpdao,",
+"notes": "2026年に観測した攻撃グループKimsukyによる攻撃活動 (JPCERT) tags=github,kimsuky,lnk,phishing || Kimsuky Attacks Targeting Japanese Organizations in 2026 (JPCERT) tags=anydesk,github,kimsuky,lnk",
 "added": "2026-12-08",
 "section": "confirmed"
 },
@@ -218635,7 +218635,7 @@
 "source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
 "source_name": "AhnLab ASEC",
 "confidence": "confirmed",
-"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
+"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat (retained: dropped from lazarus.day index) || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat (retained: dropped from lazarus.day index)",
 "added": "2026-12-01",
 "section": "confirmed"
 },
@@ -218650,7 +218650,7 @@
 "source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
 "source_name": "AhnLab ASEC",
 "confidence": "confirmed",
-"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
+"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat (retained: dropped from lazarus.day index) || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat (retained: dropped from lazarus.day index)",
 "added": "2026-12-01",
 "section": "confirmed"
 },
@@ -218665,7 +218665,7 @@
 "source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
 "source_name": "AhnLab ASEC",
 "confidence": "confirmed",
-"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
+"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat (retained: dropped from lazarus.day index) || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat (retained: dropped from lazarus.day index)",
 "added": "2026-12-01",
 "section": "confirmed"
 },
@@ -218680,7 +218680,7 @@
 "source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
 "source_name": "AhnLab ASEC",
 "confidence": "confirmed",
-"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
+"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat (retained: dropped from lazarus.day index) || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat (retained: dropped from lazarus.day index)",
 "added": "2026-12-01",
 "section": "confirmed"
 },
@@ -218695,7 +218695,7 @@
 "source_url": "https://asec.ahnlab.com/ko/96683 | https://asec.ahnlab.com/en/96684",
 "source_name": "AhnLab ASEC",
 "confidence": "confirmed",
-"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat",
+"notes": "2026년 10월 APT 공격 동향 보고서(국내) (Ahnlab) tags=autoit,kimsuky,lnk,meshagent,powershellempire,pubnub,xctdoor,xenorat (retained: dropped from lazarus.day index) || October 2026 Threat Trend Report on APT Attacks (South Korea) (Ahnlab) tags=autoit,github,kimsuky,lnk,meshagent,phishing,powershellempire,pubnub,xctdoor,xenorat (retained: dropped from lazarus.day index)",
 "added": "2026-12-01",
 "section": "confirmed"
 },
@@ -229576,21 +229576,6 @@
 },
 {
 "type": "url",
-"indicator": "https://gitlab.com/up-indexings/tasks/-/raw/main/config.json",
-"cluster": "DPRK (unspecified cluster)",
-"aliases": "Source attributes to North Korea without naming a cluster",
-"date_reported": "2026-11-30",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://medium.com/@shubhandrew/analysis-of-a-javascript-file-attributed-to-dprk-actors-7b774e4154d9",
-"source_name": "Shubho57",
-"confidence": "unverified",
-"notes": "Analysis of a Javascript File (Attributed to DPRK Actors) (Shubho57); original not machine-readable, IOC from lazarus.day aggregator (auto-extracted) tags=yara",
-"added": "2026-12-06",
-"section": "unconfirmed"
-},
-{
-"type": "url",
 "indicator": "http://srvdown.ddns.net",
 "cluster": "Kimsuky",
 "aliases": "APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094)",
@@ -230097,6 +230082,21 @@
 "confidence": "unverified",
 "notes": "Moonstone Sleet deploying Qilin ransomware at a limited number of orgs (Microsoft); original not machine-readable, IOC from lazarus.day aggregator (auto-extracted) tags=moonstonesleet,qilin,ransomware",
 "added": "2026-12-01",
+"section": "unconfirmed"
+},
+{
+"type": "url",
+"indicator": "https://gitlab.com/up-indexings/tasks/-/raw/main/config.json",
+"cluster": "Moonstone Sleet",
+"aliases": "Storm-1789 (MITRE G1036)",
+"date_reported": "2026-11-30",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://medium.com/@shubhandrew/analysis-of-a-javascript-file-attributed-to-dprk-actors-7b774e4154d9",
+"source_name": "Shubho57",
+"confidence": "unverified",
+"notes": "Analysis of a Javascript File (Attributed to DPRK Actors) (Shubho57); original not machine-readable, IOC from lazarus.day aggregator (auto-extracted) tags=accurasofthire,anydesk,binance,contagiousinterview,cryptocore,deepfake,github,graphalgo,kimsuky,konni,lazarus,lnk,macos,moonstonesleet,npm,nullreceiver,ottercoo",
+"added": "2026-12-06",
 "section": "unconfirmed"
 },
 {
@@ -232570,7 +232570,7 @@
 "source_url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
 "source_name": "Step Security",
 "confidence": "suspected",
-"notes": "PolinRider Malware Force-Pushed Into AsyncAPI, CircuitVerse and Open Food Facts Pull Requests (Step Security); the original report does not itself attribute this to DPRK (lazarus.day indexed it as DPRK-related) tags=accurasofthire,beavertail,binance,contagiousinterview,cryptocore,etherhiding,graphalgo,kimsuky,konni,lazarus,macos,moonstonesleet,npm,nullreceiver,ottercookie,o",
+"notes": "PolinRider Malware Force-Pushed Into AsyncAPI, CircuitVerse and Open Food Facts Pull Requests (Step Security); the original report does not itself attribute this to DPRK (lazarus.day indexed it as DPRK-related) tags=accurasofthire,polinrider,vscode",
 "added": "2026-12-01",
 "section": "unconfirmed"
 },
@@ -232585,7 +232585,7 @@
 "source_url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
 "source_name": "Step Security",
 "confidence": "suspected",
-"notes": "PolinRider Malware Force-Pushed Into AsyncAPI, CircuitVerse and Open Food Facts Pull Requests (Step Security); the original report does not itself attribute this to DPRK (lazarus.day indexed it as DPRK-related) tags=accurasofthire,beavertail,binance,contagiousinterview,cryptocore,etherhiding,graphalgo,kimsuky,konni,lazarus,macos,moonstonesleet,npm,nullreceiver,ottercookie,o",
+"notes": "PolinRider Malware Force-Pushed Into AsyncAPI, CircuitVerse and Open Food Facts Pull Requests (Step Security); the original report does not itself attribute this to DPRK (lazarus.day indexed it as DPRK-related) tags=accurasofthire,polinrider,vscode",
 "added": "2026-12-01",
 "section": "unconfirmed"
 },
@@ -232600,7 +232600,7 @@
 "source_url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
 "source_name": "Step Security",
 "confidence": "suspected",
-"notes": "PolinRider Malware Force-Pushed Into AsyncAPI, CircuitVerse and Open Food Facts Pull Requests (Step Security); the original report does not itself attribute this to DPRK (lazarus.day indexed it as DPRK-related) tags=accurasofthire,beavertail,binance,contagiousinterview,cryptocore,etherhiding,graphalgo,kimsuky,konni,lazarus,macos,moonstonesleet,npm,nullreceiver,ottercookie,o",
+"notes": "PolinRider Malware Force-Pushed Into AsyncAPI, CircuitVerse and Open Food Facts Pull Requests (Step Security); the original report does not itself attribute this to DPRK (lazarus.day indexed it as DPRK-related) tags=accurasofthire,polinrider,vscode",
 "added": "2026-12-01",
 "section": "unconfirmed"
 },
@@ -234391,21 +234391,6 @@
 },
 {
 "type": "sha256",
-"indicator": "45c094b760d91635e58bd5e73baa9ca21ba081f97492dca1e066627fadde2590",
-"cluster": "DPRK (unspecified cluster)",
-"aliases": "Source attributes to North Korea without naming a cluster",
-"date_reported": "2026-11-30",
-"date_observed_first": "",
-"date_observed_last": "",
-"source_url": "https://medium.com/@shubhandrew/analysis-of-a-javascript-file-attributed-to-dprk-actors-7b774e4154d9",
-"source_name": "Shubho57",
-"confidence": "unverified",
-"notes": "Analysis of a Javascript File (Attributed to DPRK Actors) (Shubho57); original not machine-readable, IOC from lazarus.day aggregator (auto-extracted) tags=yara",
-"added": "2026-12-06",
-"section": "unconfirmed"
-},
-{
-"type": "sha256",
 "indicator": "b68c90763a11b10027a10f5c17bd731eb4d2c50770dbcf5456ea0102efbaad3a",
 "cluster": "Kimsuky",
 "aliases": "APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094)",
@@ -235180,7 +235165,7 @@
 "source_url": "https://ti.qianxin.com/blog/articles/lazarus--peration-goldpan-en",
 "source_name": "Qianxin",
 "confidence": "unverified",
-"notes": "Operation GOLDPAN: Lazarus Mounts a Large-Scale Financial Harvesting Campaign Against 94 Countries and Regions Worldwide (Qianxin); original not machine-readable, IOC from lazarus.day aggregator (auto-extracted) tags=beavertail,contagiousinterview,deceptivedevelopment,etherhiding,invisibleferret,lazarus,npm",
+"notes": "Operation GOLDPAN: Lazarus Mounts a Large-Scale Financial Harvesting Campaign Against 94 Countries and Regions Worldwide (Qianxin); original not machine-readable, IOC from lazarus.day aggregator (auto-extracted) tags=beavertail,contagiousinterview,deceptivedevelopment,etherhiding,goldpan,invisibleferret,lazarus,npm",
 "added": "2026-12-16",
 "section": "unconfirmed"
 },
@@ -235195,7 +235180,7 @@
 "source_url": "https://ti.qianxin.com/blog/articles/lazarus--peration-goldpan-en",
 "source_name": "Qianxin",
 "confidence": "unverified",
-"notes": "Operation GOLDPAN: Lazarus Mounts a Large-Scale Financial Harvesting Campaign Against 94 Countries and Regions Worldwide (Qianxin); original not machine-readable, IOC from lazarus.day aggregator (auto-extracted) tags=beavertail,contagiousinterview,deceptivedevelopment,etherhiding,invisibleferret,lazarus,npm",
+"notes": "Operation GOLDPAN: Lazarus Mounts a Large-Scale Financial Harvesting Campaign Against 94 Countries and Regions Worldwide (Qianxin); original not machine-readable, IOC from lazarus.day aggregator (auto-extracted) tags=beavertail,contagiousinterview,deceptivedevelopment,etherhiding,goldpan,invisibleferret,lazarus,npm",
 "added": "2026-12-16",
 "section": "unconfirmed"
 },
@@ -235210,7 +235195,7 @@
 "source_url": "https://ti.qianxin.com/blog/articles/lazarus--peration-goldpan-en",
 "source_name": "Qianxin",
 "confidence": "unverified",
-"notes": "Operation GOLDPAN: Lazarus Mounts a Large-Scale Financial Harvesting Campaign Against 94 Countries and Regions Worldwide (Qianxin); original not machine-readable, IOC from lazarus.day aggregator (auto-extracted) tags=beavertail,contagiousinterview,deceptivedevelopment,etherhiding,invisibleferret,lazarus,npm",
+"notes": "Operation GOLDPAN: Lazarus Mounts a Large-Scale Financial Harvesting Campaign Against 94 Countries and Regions Worldwide (Qianxin); original not machine-readable, IOC from lazarus.day aggregator (auto-extracted) tags=beavertail,contagiousinterview,deceptivedevelopment,etherhiding,goldpan,invisibleferret,lazarus,npm",
 "added": "2026-12-16",
 "section": "unconfirmed"
 },
@@ -235225,7 +235210,7 @@
 "source_url": "https://ti.qianxin.com/blog/articles/lazarus--peration-goldpan-en",
 "source_name": "Qianxin",
 "confidence": "unverified",
-"notes": "Operation GOLDPAN: Lazarus Mounts a Large-Scale Financial Harvesting Campaign Against 94 Countries and Regions Worldwide (Qianxin); original not machine-readable, IOC from lazarus.day aggregator (auto-extracted) tags=beavertail,contagiousinterview,deceptivedevelopment,etherhiding,invisibleferret,lazarus,npm",
+"notes": "Operation GOLDPAN: Lazarus Mounts a Large-Scale Financial Harvesting Campaign Against 94 Countries and Regions Worldwide (Qianxin); original not machine-readable, IOC from lazarus.day aggregator (auto-extracted) tags=beavertail,contagiousinterview,deceptivedevelopment,etherhiding,goldpan,invisibleferret,lazarus,npm",
 "added": "2026-12-16",
 "section": "unconfirmed"
 },
@@ -235240,7 +235225,7 @@
 "source_url": "https://ti.qianxin.com/blog/articles/lazarus--peration-goldpan-en",
 "source_name": "Qianxin",
 "confidence": "unverified",
-"notes": "Operation GOLDPAN: Lazarus Mounts a Large-Scale Financial Harvesting Campaign Against 94 Countries and Regions Worldwide (Qianxin); original not machine-readable, IOC from lazarus.day aggregator (auto-extracted) tags=beavertail,contagiousinterview,deceptivedevelopment,etherhiding,invisibleferret,lazarus,npm",
+"notes": "Operation GOLDPAN: Lazarus Mounts a Large-Scale Financial Harvesting Campaign Against 94 Countries and Regions Worldwide (Qianxin); original not machine-readable, IOC from lazarus.day aggregator (auto-extracted) tags=beavertail,contagiousinterview,deceptivedevelopment,etherhiding,goldpan,invisibleferret,lazarus,npm",
 "added": "2026-12-16",
 "section": "unconfirmed"
 },
@@ -235255,7 +235240,7 @@
 "source_url": "https://ti.qianxin.com/blog/articles/lazarus--peration-goldpan-en",
 "source_name": "Qianxin",
 "confidence": "unverified",
-"notes": "Operation GOLDPAN: Lazarus Mounts a Large-Scale Financial Harvesting Campaign Against 94 Countries and Regions Worldwide (Qianxin); original not machine-readable, IOC from lazarus.day aggregator (auto-extracted) tags=beavertail,contagiousinterview,deceptivedevelopment,etherhiding,invisibleferret,lazarus,npm",
+"notes": "Operation GOLDPAN: Lazarus Mounts a Large-Scale Financial Harvesting Campaign Against 94 Countries and Regions Worldwide (Qianxin); original not machine-readable, IOC from lazarus.day aggregator (auto-extracted) tags=beavertail,contagiousinterview,deceptivedevelopment,etherhiding,goldpan,invisibleferret,lazarus,npm",
 "added": "2026-12-16",
 "section": "unconfirmed"
 },
@@ -235270,7 +235255,7 @@
 "source_url": "https://ti.qianxin.com/blog/articles/lazarus--peration-goldpan-en",
 "source_name": "Qianxin",
 "confidence": "unverified",
-"notes": "Operation GOLDPAN: Lazarus Mounts a Large-Scale Financial Harvesting Campaign Against 94 Countries and Regions Worldwide (Qianxin); original not machine-readable, IOC from lazarus.day aggregator (auto-extracted) tags=beavertail,contagiousinterview,deceptivedevelopment,etherhiding,invisibleferret,lazarus,npm",
+"notes": "Operation GOLDPAN: Lazarus Mounts a Large-Scale Financial Harvesting Campaign Against 94 Countries and Regions Worldwide (Qianxin); original not machine-readable, IOC from lazarus.day aggregator (auto-extracted) tags=beavertail,contagiousinterview,deceptivedevelopment,etherhiding,goldpan,invisibleferret,lazarus,npm",
 "added": "2026-12-16",
 "section": "unconfirmed"
 },
@@ -235285,7 +235270,7 @@
 "source_url": "https://ti.qianxin.com/blog/articles/lazarus--peration-goldpan-en",
 "source_name": "Qianxin",
 "confidence": "unverified",
-"notes": "Operation GOLDPAN: Lazarus Mounts a Large-Scale Financial Harvesting Campaign Against 94 Countries and Regions Worldwide (Qianxin); original not machine-readable, IOC from lazarus.day aggregator (auto-extracted) tags=beavertail,contagiousinterview,deceptivedevelopment,etherhiding,invisibleferret,lazarus,npm",
+"notes": "Operation GOLDPAN: Lazarus Mounts a Large-Scale Financial Harvesting Campaign Against 94 Countries and Regions Worldwide (Qianxin); original not machine-readable, IOC from lazarus.day aggregator (auto-extracted) tags=beavertail,contagiousinterview,deceptivedevelopment,etherhiding,goldpan,invisibleferret,lazarus,npm",
 "added": "2026-12-16",
 "section": "unconfirmed"
 },
@@ -235300,7 +235285,7 @@
 "source_url": "https://ti.qianxin.com/blog/articles/lazarus--peration-goldpan-en",
 "source_name": "Qianxin",
 "confidence": "unverified",
-"notes": "Operation GOLDPAN: Lazarus Mounts a Large-Scale Financial Harvesting Campaign Against 94 Countries and Regions Worldwide (Qianxin); original not machine-readable, IOC from lazarus.day aggregator (auto-extracted) tags=beavertail,contagiousinterview,deceptivedevelopment,etherhiding,invisibleferret,lazarus,npm",
+"notes": "Operation GOLDPAN: Lazarus Mounts a Large-Scale Financial Harvesting Campaign Against 94 Countries and Regions Worldwide (Qianxin); original not machine-readable, IOC from lazarus.day aggregator (auto-extracted) tags=beavertail,contagiousinterview,deceptivedevelopment,etherhiding,goldpan,invisibleferret,lazarus,npm",
 "added": "2026-12-16",
 "section": "unconfirmed"
 },
@@ -235315,8 +235300,23 @@
 "source_url": "https://ti.qianxin.com/blog/articles/lazarus--peration-goldpan-en",
 "source_name": "Qianxin",
 "confidence": "unverified",
-"notes": "Operation GOLDPAN: Lazarus Mounts a Large-Scale Financial Harvesting Campaign Against 94 Countries and Regions Worldwide (Qianxin); original not machine-readable, IOC from lazarus.day aggregator (auto-extracted) tags=beavertail,contagiousinterview,deceptivedevelopment,etherhiding,invisibleferret,lazarus,npm",
+"notes": "Operation GOLDPAN: Lazarus Mounts a Large-Scale Financial Harvesting Campaign Against 94 Countries and Regions Worldwide (Qianxin); original not machine-readable, IOC from lazarus.day aggregator (auto-extracted) tags=beavertail,contagiousinterview,deceptivedevelopment,etherhiding,goldpan,invisibleferret,lazarus,npm",
 "added": "2026-12-16",
+"section": "unconfirmed"
+},
+{
+"type": "sha256",
+"indicator": "45c094b760d91635e58bd5e73baa9ca21ba081f97492dca1e066627fadde2590",
+"cluster": "Moonstone Sleet",
+"aliases": "Storm-1789 (MITRE G1036)",
+"date_reported": "2026-11-30",
+"date_observed_first": "",
+"date_observed_last": "",
+"source_url": "https://medium.com/@shubhandrew/analysis-of-a-javascript-file-attributed-to-dprk-actors-7b774e4154d9",
+"source_name": "Shubho57",
+"confidence": "unverified",
+"notes": "Analysis of a Javascript File (Attributed to DPRK Actors) (Shubho57); original not machine-readable, IOC from lazarus.day aggregator (auto-extracted) tags=accurasofthire,anydesk,binance,contagiousinterview,cryptocore,deepfake,github,graphalgo,kimsuky,konni,lazarus,lnk,macos,moonstonesleet,npm,nullreceiver,ottercoo",
+"added": "2026-12-06",
 "section": "unconfirmed"
 },
 {

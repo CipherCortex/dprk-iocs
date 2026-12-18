@@ -4,7 +4,6 @@
 
 | Type | Indicator | Cluster | Date Reported | Date Observed | Source | Notes |
 |---|---|---|---|---|---|---|
-| email | `ujmn103244[@]outlook[.]com` | Contagious Interview |  | 2026-06-01 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; npm publisher email (ujmn103244) of malicious package logger-active |
 | email | `undertowellisudwom71854[@]hotmail[.]com` | Contagious Interview |  | 2025-09-25 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; npm publisher email (under_towellisudwom71854) of malicious package auto-es6-ext |
 | email | `upwork.charles68[@]gmail[.]com` | Contagious Interview |  | 2026-08-11 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; npm publisher email (charleswilson) of malicious package power-assert-plus |
 | email | `ursulaopaliocsd35071[@]outlook[.]com` | Contagious Interview |  | 2025-10-22 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; npm publisher email (alex9902) of malicious package bcryptjs-nodejs |
@@ -610,8 +609,6 @@
 | email | `handy.apple117[@]gmail[.]com` | Contagious Interview | 2026-11-09 |  | [research.jfrog.com](https://research.jfrog.com/post/accurasofthire-fake-interview/) | confirmed; Contagious Interview - One Interview Away From Infection (Jfrog) tags=accurasofthire,contagiousinterview,npm |
 | email | `oleksandr.hryniuk[@]accurasofthire[.]com` | Contagious Interview | 2026-11-09 |  | [research.jfrog.com](https://research.jfrog.com/post/accurasofthire-fake-interview/) | confirmed; Contagious Interview - One Interview Away From Infection (Jfrog) tags=accurasofthire,contagiousinterview,npm |
 | email | `support[@]accurasofthire[.]com` | Contagious Interview | 2026-11-09 |  | [research.jfrog.com](https://research.jfrog.com/post/accurasofthire-fake-interview/) | confirmed; Contagious Interview - One Interview Away From Infection (Jfrog) tags=accurasofthire,contagiousinterview,npm |
-| email | `devtop0109[@]gmail[.]com` | Contagious Interview | 2026-11-19 |  | [Silent Push](https://www.silentpush.com/blog/nk-construction) | confirmed; Silent Push Exposes North Korean Fake Construction Company (Silentpush) tags=contagiousinterview,deepfake,itworker,thegreathouse |
-| email | `james[@]thegreathouse[.]us` | Contagious Interview | 2026-11-19 |  | [Silent Push](https://www.silentpush.com/blog/nk-construction) | confirmed; Silent Push Exposes North Korean Fake Construction Company (Silentpush) tags=contagiousinterview,deepfake,itworker,thegreathouse |
 | sha256 | `002b0ace495286d7cae574d9423b6fabdc22cbe5317135290087bbf6759eac2a` | Contagious Interview |  | 2025-12-16 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; file in malicious npm release react-svg-anchor@1.0.0 |
 | sha256 | `002ba94ab1ebfc5aae7956529b1a26c6543baa01bf0e024d3d8fa8dea1fc8693` | Contagious Interview |  | 2026-07-08 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; file in malicious npm release vite-pwa-config@1.1.1 |
 | sha256 | `0069e47baccc2baeb9b58ed0bf558a1a99c98a944450268e7598c381e957e3c6` | Contagious Interview |  | 2026-07-06 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; file in malicious npm release notifier-utils@1.3.9 |
@@ -1204,3 +1201,6 @@
 | sha256 | `5f1d2c25bf08fc23dee823658db403074fa6d0394f0be984df7411f090f4346a` | Contagious Interview |  | 2025-09-30 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; file in malicious npm release vite-plugin-es6-babel@1.0.2 |
 | sha256 | `5f284e7677a844a2264e0b2e34ebc53e4c4e28d613ccf0e5e8465bf7db0be4b7` | Contagious Interview |  | 2026-03-26 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; file in malicious npm release ts-bigtn@1.3.2 |
 | sha256 | `5f56892ba3e5445aeef5969d124d114477512fefd77a309082e3d77381c03d00` | Contagious Interview |  | 2026-04-23 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; file in malicious npm release clsx-js@1.0.1 |
+| sha256 | `5f64c4f49b4822a32705d860233091ddf62c1871d82c1ae3587f4b69d043d16f` | Contagious Interview |  | 2026-02-22 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; file in malicious npm release pretty-fancy@1.0.0 |
+| sha256 | `5f795503973e5e3545e86cf792c4c582917df1919c48f94f54e9c0e0690d81bd` | Contagious Interview |  | 2025-09-04 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; file in malicious npm release some-promise@1.3.9 |
+| sha256 | `60278e010b98706d18280149a19b292311742484bac622b1ea6e01d87578132c` | Contagious Interview |  | 2026-07-07 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; file in malicious npm release express-mongo-limit@2.0.3 |

@@ -4,7 +4,6 @@
 
 | Type | Indicator | Cluster | Date Reported | Date Observed | Source | Notes |
 |---|---|---|---|---|---|---|
-| url | `hxxps://www[.]jsonkeeper[.]com/b/LVKHJ` | Contagious Interview |  | 2026-06-11 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; network IOC in malicious npm release chai-net-test@1.1.2 |
 | url | `hxxps://www[.]jsonkeeper[.]com/b/MYUKZ` | Contagious Interview |  | 2026-06-04 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; network IOC in malicious npm release moustick@1.2.2 |
 | url | `hxxps://www[.]jsonkeeper[.]com/b/NB36A` | Contagious Interview |  | 2026-06-23 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; network IOC in malicious npm release hardhat-test-log@1.1.0 |
 | url | `hxxps://www[.]jsonkeeper[.]com/b/NFTTN` | Contagious Interview |  | 2026-06-09 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; network IOC in malicious npm release tailwind-form@0.5.12 |
@@ -1204,3 +1203,4 @@
 | email | `ubuntudev112[@]proton[.]me` | Contagious Interview |  | 2025-09-11 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; npm publisher email (ubuntudev112) of malicious package babel-ganache |
 | email | `uchida.rokuro0112[@]gmail[.]com` | Contagious Interview |  | 2026-08-10 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; npm publisher email (leonardo0707) of malicious package vexium-kit |
 | email | `ugxy3374[@]outlook[.]com` | Contagious Interview |  | 2026-07-23 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; npm publisher email (jasmin3375) of malicious package rollup-runtime-core-polyfills |
+| email | `ujmn103244[@]outlook[.]com` | Contagious Interview |  | 2026-06-01 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; npm publisher email (ujmn103244) of malicious package logger-active |

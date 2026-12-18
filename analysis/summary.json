@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-18",
  "rows": 14773,
  "leads": 985,
  "types": {
@@ -7,20 +7,20 @@
   "package": 1907,
   "ipv4": 1375,
   "host": 671,
-  "domain": 2101,
+  "domain": 2103,
   "url": 1117,
-  "email": 1743,
+  "email": 1741,
   "sha256": 3020,
   "sha1": 777,
   "md5": 811,
   "filename": 8
  },
  "clusters": {
-  "Contagious Interview": 7471,
+  "Contagious Interview": 7468,
   "DPRK (unspecified cluster)": 387,
   "DPRK laundering network": 146,
   "Lazarus Group": 1473,
-  "TraderTraitor": 965,
+  "TraderTraitor": 968,
   "UNC1069": 641,
   "Andariel": 563,
   "AppleJeus": 192,
@@ -174,15 +174,15 @@
    9
   ],
   [
-   "servehttp.com (No-IP)",
-   8
-  ],
-  [
    "p-e.kr (KR free DNS)",
    8
   ],
   [
    "dothome.co.kr",
+   8
+  ],
+  [
+   "servehttp.com (No-IP)",
    8
   ],
   [
@@ -289,7 +289,7 @@
  "tlds": [
   [
    "com",
-   941
+   942
   ],
   [
    "xyz",
@@ -305,7 +305,7 @@
   ],
   [
    "us",
-   100
+   99
   ],
   [
    "online",
@@ -373,7 +373,7 @@
  "email_domains": [
   [
    "gmail.com",
-   789
+   788
   ],
   [
    "outlook.com",
