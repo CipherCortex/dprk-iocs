@@ -7,6 +7,9 @@
 - lazarus.day index unchanged from 2026-12-18 (2,197 entries; nothing dropped or added).
 - Net: confirmed rows 14,773 -> 14,785. Unconfirmed leads 985 -> 986. Hosts 671 -> 672 (+1).
 - Shodan: free host lookups only, 0 query credits used.
+- Correction (same day): 8 rows first added as confirmed Lazarus Group were moved to LEADS as suspected, cluster DPRK (unspecified): blkchainsolustions[.]com, blkchainsolutions[.]com and http://www.blkchainsolutions[.]com (x.com/im23pds/status/2134108988140933227); maroon-anett-16.tiiny[.]site, https://maroon-anett-16.tiiny[.]site/key32.json, 74[.]50[.]66[.]197, http://74[.]50[.]66[.]197:8087/api/log and MD5 d49d352ba6ef8028056204e766a0c56e (x.com/im23pds/status/2134139759736070356). Neither SlowMist post attributes these to Lazarus or DPRK; the first quotes an FBI North Korea/CITA Lab alert, and the sample-analysis thread names no actor. The Shodan host row for 74[.]50[.]66[.]197 was dropped with them.
+- Confirmed additions for the day: +3, all Lazarus Group, from SlowMist CISO 23pds: broslabs[.]org (x.com/im23pds/status/2133773065352069617, 2026-12-18, which names Lazarus); lydossoft[.]com and limin.liang@lydossoft[.]com (x.com/im23pds/status/2134107036887683144, 2026-12-19, a follow-up in the thread that quotes the Lazarus Bros Labs alert).
+- Net after correction: confirmed rows 14,773 -> 14,776. Unconfirmed leads 985 -> 994 (+1 PolinRider lead, +8 moved). Hosts 671 -> 671.
 
 ## 2026-12-18 (sweep)
 
