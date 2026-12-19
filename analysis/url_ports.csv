@@ -9,6 +9,7 @@ port,urls,clusters
 443,4,Contagious Interview 1; DPRK (unspecified cluster) 1; Kimsuky 1
 8082,3,Andariel 3
 8086,2,Contagious Interview 2
+8087,2,Contagious Interview 1; Lazarus Group 1
 4809,2,Lazarus Group 2
 7443,1,Andariel 1
 7365,1,BlueNoroff 1
@@ -17,7 +18,6 @@ port,urls,clusters
 5961,1,Contagious Interview 1
 1418,1,Contagious Interview 1
 1476,1,Contagious Interview 1
-8087,1,Contagious Interview 1
 3001,1,Kimsuky 1
 2096,1,Lazarus Group 1
 4806,1,Lazarus Group 1

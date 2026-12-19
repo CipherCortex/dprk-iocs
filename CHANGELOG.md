@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-19 (sweep)
+
+- +12 new confirmed rows, all Lazarus Group, from SlowMist CISO 23pds (X posts): 5 domain, 3 url, 1 ipv4, 1 email, 1 md5, plus 1 Shodan host row. SlowMist threat alert (x.com/im23pds/status/2133773065352069617, 2026-12-18): broslabs[.]org, the fake AI/blockchain company "Bros Labs" used for fake recruitment of crypto developers. Follow-up updates and the 12-18 sample analysis (2026-12-19): lydossoft[.]com and limin.liang@lydossoft[.]com (status/2134107036887683144); blkchainsolustions[.]com, plus blkchainsolutions[.]com and http://www.blkchainsolutions[.]com as spelled in the lure signature link (status/2134108988140933227); payload site maroon-anett-16.tiiny[.]site and https://maroon-anett-16.tiiny[.]site/key32.json, RAT server 74[.]50[.]66[.]197 and http://74[.]50[.]66[.]197:8087/api/log, payload MD5 d49d352ba6ef8028056204e766a0c56e (status/2134139759736070356).
+- +1 suspected lead: PolinRider command node 95[.]135[.]181[.]103 (Contagious Interview) from Amirul Cyber, "The 404 that still calls home" (amirulcyber.com, 2026-12-16), which says several firms link PolinRider to North Korea but makes no actor attribution itself.
+- lazarus.day index unchanged from 2026-12-18 (2,197 entries; nothing dropped or added).
+- Net: confirmed rows 14,773 -> 14,785. Unconfirmed leads 985 -> 986. Hosts 671 -> 672 (+1).
+- Shodan: free host lookups only, 0 query credits used.
+
 ## 2026-12-18 (sweep)
 
 - +3 new confirmed rows, all domains, all TraderTraitor, from the FBI IC3 PSA I-121726-PSA "North Korean TraderTraitor Operated Fictitious Company "CITA Lab" to Target Blockchain and Cryptocurrency Company DevOps Employees" (ic3.gov, 2026-12-17): git.citalab[.]com (picked up via the lazarus.day index and verified against the PSA), plus citalab[.]net and git.citalab[.]net, added manually via raw/extra.csv because the verifier's strict domain filter treats .net as a file extension. citalab[.]com was already listed (SEAL) and gains the FBI PSA as a source.
