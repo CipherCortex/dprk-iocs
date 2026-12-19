@@ -1,6 +1,6 @@
 # dprk-iocs analysis
 
-Generated 2026-12-19 by `analyze.py` from the 14,785 confirmed rows in [iocs.csv](iocs.csv) (986 unconfirmed leads are excluded from every figure). ASN/country data: iptoasn.com. All numbers are computed; do not hand-edit. CSVs are in [analysis/](analysis/).
+Generated 2026-12-19 by `analyze.py` from the 14,776 confirmed rows in [iocs.csv](iocs.csv) (994 unconfirmed leads are excluded from every figure). ASN/country data: iptoasn.com. All numbers are computed; do not hand-edit. CSVs are in [analysis/](analysis/).
 
 ## 1. Clusters
 
@@ -8,7 +8,7 @@ Generated 2026-12-19 by `analyze.py` from the 14,785 confirmed rows in [iocs.csv
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Contagious Interview | 7468 | 36 | 1896 | 593 | 246 | 427 | 412 | 1573 | 1886 | 355 | 36 | 8 |
 | Kimsuky | 1848 | 0 | 0 | 302 | 187 | 590 | 214 | 77 | 261 | 9 | 208 | 0 |
-| Lazarus Group | 1485 | 315 | 11 | 153 | 62 | 168 | 195 | 5 | 286 | 189 | 101 | 0 |
+| Lazarus Group | 1476 | 315 | 11 | 152 | 61 | 165 | 192 | 5 | 286 | 189 | 100 | 0 |
 | TraderTraitor | 968 | 705 | 0 | 60 | 32 | 88 | 21 | 1 | 25 | 11 | 25 | 0 |
 | UNC1069 | 641 | 4 | 0 | 92 | 78 | 377 | 8 | 57 | 24 | 0 | 1 | 0 |
 | Andariel | 563 | 0 | 0 | 14 | 5 | 4 | 15 | 0 | 192 | 140 | 193 | 0 |
@@ -24,7 +24,7 @@ Contagious Interview / Famous Chollima dominates by volume (50.5% of rows), driv
 
 ## 2. Infrastructure: IPs, ASNs, blocks
 
-1,380 unique IPv4s (1,376 listed as IPs plus 4 that appear only as URL hosts), in 316 ASNs and 70 countries. Top 10 ASNs hold 35.3%.
+1,379 unique IPv4s (1,375 listed as IPs plus 4 that appear only as URL hosts), in 316 ASNs and 70 countries. Top 10 ASNs hold 35.3%.
 
 **Top ASNs**
 
@@ -46,7 +46,7 @@ Contagious Interview / Famous Chollima dominates by volume (50.5% of rows), driv
 | AS3462 | HINET - Data Communication Business Group | 24 | 1.7% | Contagious Interview:20, Kimsuky:4 |
 | AS45996 | DAOU-AS-KR-KR - DAOU TECHNOLOGY | 22 | 1.6% | Kimsuky:21, Contagious Interview:3, Andariel:1 |
 
-**Countries:** US (644), KR (92), DE (70), GB (54), ?? (43), HK (41), FR (35), RU (34), RO (32), MY (28), TW (25), VN (18).
+**Countries:** US (643), KR (92), DE (70), GB (54), ?? (43), HK (41), FR (35), RU (34), RO (32), MY (28), TW (25), VN (18).
 
 Caveat: Cloudflare (67 IPs) and other CDN/shared-hosting addresses come from reports that list resolved IPs of attacker domains; they are front-end addresses, not attacker-owned servers, and should not be blocked on their own. Korea Telecom/KR hosting addresses are frequently compromised Korean servers (Kimsuky/APT37 tradecraft).
 
@@ -56,7 +56,7 @@ Caveat: Cloudflare (67 IPs) and other CDN/shared-hosting addresses come from rep
 |---|---|---|
 | Contagious Interview | 633 | ROUTERHOSTING - RouterHosting LLC (69); TIER-NET - Tier.Net Technologies LLC (37); HETZNER-AS Hetzner Online GmbH (28) |
 | Kimsuky | 306 | CLOUDFLARENET - Cloudflare, Inc. (64); UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED (27); KIXS-AS-KR-KR - Korea Telecom (23) |
-| Lazarus Group | 191 | ROUTERHOSTING - RouterHosting LLC (11); PETROSKY - PETROSKY CLOUD LLC (11); HOSTWINDS - Hostwinds LLC. (10) |
+| Lazarus Group | 190 | ROUTERHOSTING - RouterHosting LLC (11); PETROSKY - PETROSKY CLOUD LLC (11); HOSTWINDS - Hostwinds LLC. (10) |
 | UNC1069 | 100 | NAMECHEAP-NET - Namecheap, Inc. (58); HOSTWINDS - Hostwinds LLC. (8); ROUTERHOSTING - RouterHosting LLC (7) |
 | TraderTraitor | 64 | Sollutium-NL SOLLUTIUM EU Sp z.o.o. (8); M247 M247 Europe SRL (7); AS-VULTR - The Constant Company, LLC (5) |
 | BlueNoroff | 57 | HOSTWINDS - Hostwinds LLC. (18); PETROSKY - PETROSKY CLOUD LLC (6); ASGHOSTNET GHOSTnet GmbH (5) |
@@ -87,9 +87,9 @@ Adjacent/consecutive IP runs (gap ≤1): 26 runs covering 55 IPs; longest 4 (198
 
 ## 3. Domains and hostnames
 
-2,108 domains; 2,316 distinct hostnames across domains and URLs. Top TLDs: com (945), xyz (200), org (131), kr (123), us (99), online (56), ink (48), work (30), store (28), live (27), net (24), space (22).
+2,105 domains; 2,312 distinct hostnames across domains and URLs. Top TLDs: com (943), xyz (200), org (131), kr (123), us (99), online (56), ink (48), work (30), store (28), live (27), net (24), space (22).
 
-**Free DNS / free hosting / PaaS** (134 hostnames): kro.kr (KR free DNS) (23), o-r.kr (KR free DNS) (23), n-e.kr (KR free DNS) (15), linkpc.net (13), onrender.com (10), r-e.kr (KR free DNS) (9), servehttp.com (No-IP) (8), p-e.kr (KR free DNS) (8), dothome.co.kr (8), publicvm.com (4), 000webhostapp.com (2), trycloudflare.com (2), pe.kr (2), kesug.com (InfinityFree) (2). Korean free subdomain services (n-e.kr, o-r.kr, p-e.kr, r-e.kr, kro.kr) are a Kimsuky/Konni signature.
+**Free DNS / free hosting / PaaS** (134 hostnames): kro.kr (KR free DNS) (23), o-r.kr (KR free DNS) (23), n-e.kr (KR free DNS) (15), linkpc.net (13), onrender.com (10), r-e.kr (KR free DNS) (9), p-e.kr (KR free DNS) (8), servehttp.com (No-IP) (8), dothome.co.kr (8), publicvm.com (4), 000webhostapp.com (2), trycloudflare.com (2), pe.kr (2), kesug.com (InfinityFree) (2). Korean free subdomain services (n-e.kr, o-r.kr, p-e.kr, r-e.kr, kro.kr) are a Kimsuky/Konni signature.
 
 **Lure keywords in hostnames:** api 99, meet 97, zoom 81, cloud 81, naver 54, teams 52, talent 52, mail 49, drive 42, assess 38, capital 24, driver 22, secure 19, crypto 18, update 17, wallet 15, login 15, interview 14.
 
@@ -100,7 +100,7 @@ Top TLDs per cluster:
 | Kimsuky | 596 | .com 167; .xyz 126; .kr 99; .org 27; .work 26 |
 | Contagious Interview | 442 | .com 232; .org 37; .ink 23; .us 20; .online 13 |
 | UNC1069 | 381 | .com 187; .us 54; .xyz 24; .live 19; .online 17 |
-| Lazarus Group | 186 | .com 95; .org 23; .net 12; .xyz 9; .kr 6 |
+| Lazarus Group | 183 | .com 93; .org 23; .net 12; .xyz 9; .kr 6 |
 | BlueNoroff | 178 | .com 79; .xyz 31; .us 15; .org 9; .online 7 |
 | Konni | 96 | .com 63; .kr 10; .org 5; .de 3; .store 3 |
 | DPRK (unspecified cluster) | 95 | .com 38; .us 8; .org 8; .global 6; .online 3 |
@@ -112,8 +112,8 @@ Top TLDs per cluster:
 
 ## 4. URLs
 
-1,120 URLs. Explicit ports: 1224 (42), 8080 (7), 3000 (7), 27017 (7), 8443 (6), 8000 (6), 8010 (4), 443 (4), 8082 (3), 8086 (2), 8087 (2), 4809 (2). Port-to-cluster: 1224: Contagious Interview 40, DPRK (unspecified cluster) 2; 8080: Contagious Interview 5, BlueNoroff 1; 3000: Contagious Interview 7; 27017: Contagious Interview 7; 8443: Kimsuky 5, BlueNoroff 1; 8000: Lazarus Group 2, UNC1069 2.
-First path segments: `/` (141), `/b` (96), `/api` (75), `/scl` (33), `/wp-includes` (18), `/client` (17), `/wp-content` (15), `/update` (15), `/wp-admin` (13), `/settings` (12), `/visiodrive` (12), `/board` (11), `/pdown` (10), `/uploads` (10).
+1,117 URLs. Explicit ports: 1224 (42), 8080 (7), 3000 (7), 27017 (7), 8443 (6), 8000 (6), 8010 (4), 443 (4), 8082 (3), 8086 (2), 4809 (2), 7443 (1). Port-to-cluster: 1224: Contagious Interview 40, DPRK (unspecified cluster) 2; 8080: Contagious Interview 5, BlueNoroff 1; 3000: Contagious Interview 7; 27017: Contagious Interview 7; 8443: Kimsuky 5, BlueNoroff 1; 8000: Lazarus Group 2, UNC1069 2.
+First path segments: `/` (140), `/b` (96), `/api` (74), `/scl` (33), `/wp-includes` (18), `/client` (17), `/wp-content` (15), `/update` (15), `/wp-admin` (13), `/settings` (12), `/visiodrive` (12), `/board` (11), `/pdown` (10), `/uploads` (10).
 
 ## 5. Malicious packages
 
@@ -130,13 +130,13 @@ First-release months (observed): 2025-10 117, 2025-11 112, 2025-12 38, 2026-01 5
 
 ## 8. Hashes
 
-4,609 hashes (sha256 3,020, sha1 777, md5 812). By cluster: Contagious Interview 2277, Lazarus Group 576, Andariel 525, Kimsuky 478, BlueNoroff 155, APT37 138, DPRK (unspecified cluster) 127, Konni 126, AppleJeus 94, TraderTraitor 61.
+4,608 hashes (sha256 3,020, sha1 777, md5 811). By cluster: Contagious Interview 2277, Lazarus Group 575, Andariel 525, Kimsuky 478, BlueNoroff 155, APT37 138, DPRK (unspecified cluster) 127, Konni 126, AppleJeus 94, TraderTraitor 61.
 
 ## 9. Sources and agreement
 
-Confidence: confirmed (7010), medium (5863), high (1912). Rows by number of independent sources: 1 source(s): 12,574, 2 source(s): 1,987, 3 source(s): 153, 4 source(s): 38, 5+ source(s): 33. 135 indicators are named by 3+ sources ([multi_source_indicators.csv](analysis/multi_source_indicators.csv)).
+Confidence: confirmed (7001), medium (5863), high (1912). Rows by number of independent sources: 1 source(s): 12,566, 2 source(s): 1,986, 3 source(s): 153, 4 source(s): 38, 5+ source(s): 33. 135 indicators are named by 3+ sources ([multi_source_indicators.csv](analysis/multi_source_indicators.csv)).
 
-Top sources: kmsec DPRK npm tracker (4989), Socket Threat Research (1196), FBI (916), CISA (joint advisory) (720), Shodan (host lookup) (672), Genians (656), Security Alliance (SEAL) (653), ReversingLabs (478), ENKI (346), Recorded Future (311), Cisco Talos (301), Validin (255), Kaspersky GReAT (253), ESET Research (235), wezard4u (Sakai) (234).
+Top sources: kmsec DPRK npm tracker (4989), Socket Threat Research (1196), FBI (916), CISA (joint advisory) (720), Shodan (host lookup) (671), Genians (656), Security Alliance (SEAL) (653), ReversingLabs (478), ENKI (346), Recorded Future (311), Cisco Talos (301), Validin (255), Kaspersky GReAT (253), ESET Research (235), wezard4u (Sakai) (234).
 
 | Source | kmsec DPRK npm tracker | Socket Threat Research | FBI | CISA (joint advisory) | Genians | Security Alliance (SEAL) | ReversingLabs | ENKI |
 |---|---|---|---|---|---|---|---|---|
@@ -151,9 +151,9 @@ Top sources: kmsec DPRK npm tracker (4989), Socket Threat Research (1196), FBI (
 
 ## 10. Timeline
 
-`date_reported` is filled for 10,105 of 14,113 non-host rows (71.6%); the gap is the kmsec npm tracker, which has no per-entry publish date (those rows carry observed npm release dates instead). `date_observed_first` is filled for 4,975 rows. Median lag from first observed to reported (non-package rows with both dates): 46 days.
+`date_reported` is filled for 10,097 of 14,105 non-host rows (71.6%); the gap is the kmsec npm tracker, which has no per-entry publish date (those rows carry observed npm release dates instead). `date_observed_first` is filled for 4,975 rows. Median lag from first observed to reported (non-package rows with both dates): 46 days.
 
-Rows reported per year: 2019 29, 2020 141, 2021 160, 2022 321, 2023 792, 2024 483, 2025 3,620, 2026 4,559. Peak months in the last 24 months: 2026-10 (1,060), 2025-10 (899), 2026-04 (763), 2025-11 (546), 2026-02 (477).
+Rows reported per year: 2019 29, 2020 141, 2021 160, 2022 321, 2023 792, 2024 483, 2025 3,620, 2026 4,551. Peak months in the last 24 months: 2026-10 (1,060), 2025-10 (899), 2026-04 (763), 2025-11 (546), 2026-02 (477).
 
 **Reported by month and cluster, last 24 months** (full series in [timeline_reported_by_month_cluster.csv](analysis/timeline_reported_by_month_cluster.csv); observed-date series in [timeline_observed_by_month_cluster.csv](analysis/timeline_observed_by_month_cluster.csv)):
 
@@ -183,11 +183,11 @@ Rows reported per year: 2019 29, 2020 141, 2021 160, 2022 321, 2023 792, 2024 48
 | 2026-09 | 213 | 53 | 36 |  | 2 | 55 |  |  | 34 | 14 | 19 |  |  |  |
 | 2026-10 | 1060 | 127 | 124 | 50 | 660 | 99 |  |  |  |  |  |  |  |  |
 | 2026-11 | 402 | 85 | 206 |  | 73 | 38 |  |  |  |  |  |  |  |  |
-| 2026-12 | 327 | 119 | 34 | 33 | 17 | 100 |  |  | 13 |  |  |  |  | 11 |
+| 2026-12 | 319 | 119 | 34 | 25 | 17 | 100 |  |  | 13 |  |  |  |  | 11 |
 
 ## 11. Shodan-pinned hosts
 
-672 reported IPs are currently indexed by Shodan (free host lookups; no query credits). Most common open ports: 443 (367), 80 (358), 22 (210), 3389 (115), 2087 (93), 2083 (92), 8080 (87), 2086 (85), 2082 (84), 8443 (83), 2096 (78), 2095 (73).
+671 reported IPs are currently indexed by Shodan (free host lookups; no query credits). Most common open ports: 443 (367), 80 (358), 22 (209), 3389 (115), 2087 (93), 2083 (92), 8080 (87), 2086 (85), 2082 (84), 8443 (83), 2096 (78), 2095 (73).
 
 ## Coverage gaps
 
