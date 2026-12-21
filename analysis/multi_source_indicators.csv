@@ -45,6 +45,7 @@ sha256,dced1acbbe11db2b9e7ae44a617f3c12d6613a8188f6a1ece0451e4cd4205156,TraderTr
 sha256,ed8560c1ac7ceb6983ba995124d5917dc1a00288912387a6389296637d5f815c,UNC1069; Lazarus Group,4,Igloo | NVISO | Microsoft Threat Intelligence | Threat Book
 wallet,0xbe037400670fbf1c32364f762975908dc43eeb38759263e7dfcdabc76380811e,Contagious Interview,3,OpenSourceMalware | SafeDep | Socket Threat Research
 wallet,TMfKQEd7TJJa5xNZJZ2Lep838vrzrs7mAP,Contagious Interview,3,OpenSourceMalware | SafeDep | Socket Threat Research
+wallet,0x1eEf0849EDa15d87f64e51C73C8442Cf3c8bCEF3,Contagious Interview,3,Amirul Cyber | Symantec | Git Guardian
 wallet,0xD1ea823D421E0c829ee11F772AF487fd352678EA,DPRK (unspecified cluster),3,Quill Audits | Rekt | Humanity
 wallet,0x8532FA14ACAf483729C449b8458aedDb900543D4,TraderTraitor,3,FBI | Bitquery | Threat Mon
 ipv4,95.164.17.24,Contagious Interview,3,ESET Research | Objective-See | Break Glass Intelligence
@@ -92,6 +93,7 @@ domain,getstockprice.info,Lazarus Group; TraderTraitor,3,Netlas | Palo Alto Unit
 domain,calendly.com,Lazarus Group; Contagious Interview; UNC1069,3,ANY.RUN | Silent Push | Moonlock
 domain,thriddata.com,Lazarus Group; BlueNoroff,3,Michael Koczwara | Decryption Digest | Arctic Wolf
 domain,delay.servehttp.com,TraderTraitor,3,Michael Koczwara | ReversingLabs | Zscaler ThreatLabz
+domain,citalab.com,TraderTraitor,3,Doppel | FBI IC3 | Security Alliance (SEAL)
 domain,supportzm.com,UNC1069; Lazarus Group,3,Moonlock | Google GTIG/Mandiant | Daylight
 url,https://api.pcloud.com/getfilelink?path=%s&forcedownload=1&skipfilename=1,APT37; Konni,3,Seqrite | Genians | Logpresso
 url,https://api.pcloud.com/uploadfile?path=%s&filename=%s&nopartial=1,APT37; Konni,3,Seqrite | Genians | Logpresso

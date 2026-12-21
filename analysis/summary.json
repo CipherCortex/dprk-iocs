@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-19",
- "rows": 14776,
- "leads": 994,
+ "generated": "2026-12-21",
+ "rows": 14784,
+ "leads": 1009,
  "types": {
   "wallet": 1243,
   "package": 1907,
-  "ipv4": 1375,
-  "host": 671,
-  "domain": 2105,
+  "ipv4": 1378,
+  "host": 672,
+  "domain": 2109,
   "url": 1117,
   "email": 1742,
   "sha256": 3020,
@@ -20,7 +20,7 @@
   "DPRK (unspecified cluster)": 387,
   "DPRK laundering network": 146,
   "Lazarus Group": 1476,
-  "TraderTraitor": 968,
+  "TraderTraitor": 976,
   "UNC1069": 641,
   "Andariel": 563,
   "AppleJeus": 192,
@@ -30,7 +30,7 @@
   "Konni": 321,
   "Moonstone Sleet": 75
  },
- "unique_ipv4": 1379,
+ "unique_ipv4": 1382,
  "asns": 316,
  "top_asns": [
   [
@@ -44,14 +44,14 @@
    "AS22612",
    "NAMECHEAP-NET - Namecheap, Inc.",
    78,
-   "5.7%",
+   "5.6%",
    "UNC1069:58, AppleJeus:8, Lazarus Group:7"
   ],
   [
    "AS13335",
    "CLOUDFLARENET - Cloudflare, Inc.",
    67,
-   "4.9%",
+   "4.8%",
    "Kimsuky:64, Lazarus Group:2, TraderTraitor:1"
   ],
   [
@@ -72,7 +72,7 @@
    "AS24940",
    "HETZNER-AS Hetzner Online GmbH",
    38,
-   "2.8%",
+   "2.7%",
    "Contagious Interview:28, Lazarus Group:5, Konni:4"
   ],
   [
@@ -107,7 +107,7 @@
  "countries": [
   [
    "US",
-   643
+   645
   ],
   [
    "KR",
@@ -174,15 +174,15 @@
    9
   ],
   [
+   "dothome.co.kr",
+   8
+  ],
+  [
    "p-e.kr (KR free DNS)",
    8
   ],
   [
    "servehttp.com (No-IP)",
-   8
-  ],
-  [
-   "dothome.co.kr",
    8
   ],
   [
@@ -259,7 +259,7 @@
   "Stake.com (2023)": 33,
   "Bybit (2025)": 56
  },
- "multi_source": 135,
+ "multi_source": 137,
  "cross_cluster": 460,
  "peak_months": [
   [
@@ -283,13 +283,13 @@
    477
   ]
  ],
- "dated": 10097,
- "nonhost": 14105,
- "lag_median_days": 46,
+ "dated": 10104,
+ "nonhost": 14112,
+ "lag_median_days": 47,
  "tlds": [
   [
    "com",
-   943
+   946
   ],
   [
    "xyz",
