@@ -1,32 +1,32 @@
 {
- "generated": "2026-12-21",
- "rows": 14784,
+ "generated": "2026-12-23",
+ "rows": 14805,
  "leads": 1009,
  "types": {
   "wallet": 1243,
   "package": 1907,
   "ipv4": 1378,
   "host": 672,
-  "domain": 2109,
-  "url": 1117,
+  "domain": 2120,
+  "url": 1121,
   "email": 1742,
-  "sha256": 3020,
-  "sha1": 777,
-  "md5": 811,
+  "sha256": 3022,
+  "sha1": 779,
+  "md5": 813,
   "filename": 8
  },
  "clusters": {
-  "Contagious Interview": 7468,
+  "Contagious Interview": 7473,
   "DPRK (unspecified cluster)": 387,
   "DPRK laundering network": 146,
   "Lazarus Group": 1476,
   "TraderTraitor": 976,
-  "UNC1069": 641,
+  "UNC1069": 644,
   "Andariel": 563,
   "AppleJeus": 192,
   "APT37": 256,
   "BlueNoroff": 435,
-  "Kimsuky": 1848,
+  "Kimsuky": 1861,
   "Konni": 321,
   "Moonstone Sleet": 75
  },
@@ -170,12 +170,12 @@
    10
   ],
   [
-   "r-e.kr (KR free DNS)",
+   "dothome.co.kr",
    9
   ],
   [
-   "dothome.co.kr",
-   8
+   "r-e.kr (KR free DNS)",
+   9
   ],
   [
    "p-e.kr (KR free DNS)",
@@ -283,13 +283,13 @@
    477
   ]
  ],
- "dated": 10104,
- "nonhost": 14112,
+ "dated": 10125,
+ "nonhost": 14133,
  "lag_median_days": 47,
  "tlds": [
   [
    "com",
-   946
+   953
   ],
   [
    "xyz",
@@ -301,7 +301,7 @@
   ],
   [
    "kr",
-   123
+   125
   ],
   [
    "us",
@@ -309,7 +309,7 @@
   ],
   [
    "online",
-   56
+   57
   ],
   [
    "ink",
@@ -331,7 +331,7 @@
  "kw": [
   [
    "api",
-   99
+   100
   ],
   [
    "meet",

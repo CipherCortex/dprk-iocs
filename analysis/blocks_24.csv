@@ -14,13 +14,13 @@ block,ips,asn,org,cc,clusters
 45.59.163.0/24,5,AS397423,TIER-NET - Tier.Net Technologies LLC,US,"Contagious Interview:4, Lazarus Group:1"
 78.25.123.0/24,5,AS31213,MF-NWGSM-AS PJSC MegaFon,RU,Contagious Interview:5
 152.26.231.0/24,5,AS81,NCREN - MCNC,US,Contagious Interview:5
-198.54.117.0/24,5,AS22612,"NAMECHEAP-NET - Namecheap, Inc.",US,"AppleJeus:4, UNC1069:1, BlueNoroff:1"
+198.54.117.0/24,5,AS22612,"NAMECHEAP-NET - Namecheap, Inc.",US,"AppleJeus:4, BlueNoroff:1, UNC1069:1"
 23.227.202.0/24,4,AS29802,"HVC-AS - HIVELOCITY, Inc.",US,Contagious Interview:4
 23.227.203.0/24,4,AS29802,"HVC-AS - HIVELOCITY, Inc.",US,Contagious Interview:4
 27.102.138.0/24,4,AS45996,DAOU-AS-KR-KR - DAOU TECHNOLOGY,KR,"Kimsuky:4, Contagious Interview:1"
 67.203.7.0/24,4,AS21769,AS-COLOAM - Colocation America Corporation,US,Contagious Interview:4
 68.65.121.0/24,4,AS22612,"NAMECHEAP-NET - Namecheap, Inc.",US,UNC1069:4
-83.136.208.0/24,4,AS400897,PETROSKY - PETROSKY CLOUD LLC,US,"Lazarus Group:2, BlueNoroff:2, UNC1069:1"
+83.136.208.0/24,4,AS400897,PETROSKY - PETROSKY CLOUD LLC,US,"BlueNoroff:2, Lazarus Group:2, UNC1069:1"
 101.36.114.0/24,4,AS135377,UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,HK,Kimsuky:4
 103.125.234.0/24,4,AS3258,XTOM-JAPAN xTom Japan Corporation,JP,Contagious Interview:4
 118.194.248.0/24,4,AS135377,UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,HK,Kimsuky:4
@@ -40,7 +40,7 @@ block,ips,asn,org,cc,clusters
 45.61.150.0/24,3,AS14956,ROUTERHOSTING - RouterHosting LLC,US,"Contagious Interview:3, Lazarus Group:1"
 61.221.116.0/24,3,AS3462,HINET - Data Communication Business Group,TW,Contagious Interview:3
 83.136.209.0/24,3,AS400897,PETROSKY - PETROSKY CLOUD LLC,US,"Lazarus Group:3, BlueNoroff:1"
-83.136.210.0/24,3,AS400897,PETROSKY - PETROSKY CLOUD LLC,US,"UNC1069:2, Lazarus Group:1, BlueNoroff:1"
+83.136.210.0/24,3,AS400897,PETROSKY - PETROSKY CLOUD LLC,US,"UNC1069:2, BlueNoroff:1, Lazarus Group:1"
 89.147.101.0/24,3,,,,APT37:3
 95.135.181.0/24,3,AS399486,VIRTUO - 12651980 CANADA INC.,CA,Contagious Interview:3
 95.163.59.0/24,3,AS47764,VK-AS LLC VK,RU,Kimsuky:3

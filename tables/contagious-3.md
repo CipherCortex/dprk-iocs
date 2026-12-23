@@ -4,6 +4,11 @@
 
 | Type | Indicator | Cluster | Date Reported | Date Observed | Source | Notes |
 |---|---|---|---|---|---|---|
+| email | `tyvdvuw595[@]hotmail[.]com` | Contagious Interview |  | 2026-06-01 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; npm publisher email (aline1111) of malicious package chai-as-sai |
+| email | `ubuntudev112[@]proton[.]me` | Contagious Interview |  | 2025-09-11 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; npm publisher email (ubuntudev112) of malicious package babel-ganache |
+| email | `uchida.rokuro0112[@]gmail[.]com` | Contagious Interview |  | 2026-08-10 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; npm publisher email (leonardo0707) of malicious package vexium-kit |
+| email | `ugxy3374[@]outlook[.]com` | Contagious Interview |  | 2026-07-23 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; npm publisher email (jasmin3375) of malicious package rollup-runtime-core-polyfills |
+| email | `ujmn103244[@]outlook[.]com` | Contagious Interview |  | 2026-06-01 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; npm publisher email (ujmn103244) of malicious package logger-active |
 | email | `undertowellisudwom71854[@]hotmail[.]com` | Contagious Interview |  | 2025-09-25 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; npm publisher email (under_towellisudwom71854) of malicious package auto-es6-ext |
 | email | `upwork.charles68[@]gmail[.]com` | Contagious Interview |  | 2026-08-11 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; npm publisher email (charleswilson) of malicious package power-assert-plus |
 | email | `ursulaopaliocsd35071[@]outlook[.]com` | Contagious Interview |  | 2025-10-22 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; npm publisher email (alex9902) of malicious package bcryptjs-nodejs |
@@ -1199,8 +1204,3 @@
 | sha256 | `5eebde715bb1be6180f9ae5c055b0330b88e6e9a7c5357f7c227093c6e24741c` | Contagious Interview |  | 2026-06-11 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; file in malicious npm release chai-net-test@1.1.2 |
 | sha256 | `5ef26302bb0c88627e675a983dd5fc63706c161bff535d01572b59500575dc79` | Contagious Interview |  | 2026-04-27 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; file in malicious npm release winston-js-express@1.0.5 |
 | sha256 | `5f1d2c25bf08fc23dee823658db403074fa6d0394f0be984df7411f090f4346a` | Contagious Interview |  | 2025-09-30 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; file in malicious npm release vite-plugin-es6-babel@1.0.2 |
-| sha256 | `5f284e7677a844a2264e0b2e34ebc53e4c4e28d613ccf0e5e8465bf7db0be4b7` | Contagious Interview |  | 2026-03-26 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; file in malicious npm release ts-bigtn@1.3.2 |
-| sha256 | `5f56892ba3e5445aeef5969d124d114477512fefd77a309082e3d77381c03d00` | Contagious Interview |  | 2026-04-23 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; file in malicious npm release clsx-js@1.0.1 |
-| sha256 | `5f64c4f49b4822a32705d860233091ddf62c1871d82c1ae3587f4b69d043d16f` | Contagious Interview |  | 2026-02-22 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; file in malicious npm release pretty-fancy@1.0.0 |
-| sha256 | `5f795503973e5e3545e86cf792c4c582917df1919c48f94f54e9c0e0690d81bd` | Contagious Interview |  | 2025-09-04 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; file in malicious npm release some-promise@1.3.9 |
-| sha256 | `60278e010b98706d18280149a19b292311742484bac622b1ea6e01d87578132c` | Contagious Interview |  | 2026-07-07 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; file in malicious npm release express-mongo-limit@2.0.3 |

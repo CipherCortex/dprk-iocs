@@ -4,6 +4,11 @@
 
 | Type | Indicator | Cluster | Date Reported | Date Observed | Source | Notes |
 |---|---|---|---|---|---|---|
+| url | `hxxps://www[.]jsonkeeper[.]com/b/HY6M6` | Contagious Interview |  | 2026-06-30 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; network IOC in malicious npm release auth-next-gen@1.6.29 |
+| url | `hxxps://www[.]jsonkeeper[.]com/b/J7GQS` | Contagious Interview |  | 2026-07-06 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; network IOC in malicious npm release vite-json-pwa@1.1.1 |
+| url | `hxxps://www[.]jsonkeeper[.]com/b/JTOGJ` | Contagious Interview |  | 2026-07-09 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; network IOC in malicious npm release express-router-engine@3.6.7 |
+| url | `hxxps://www[.]jsonkeeper[.]com/b/KBZVB` | Contagious Interview |  | 2026-06-25 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; network IOC in malicious npm release hardhat-test-log@1.1.2 |
+| url | `hxxps://www[.]jsonkeeper[.]com/b/LVKHJ` | Contagious Interview |  | 2026-06-11 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; network IOC in malicious npm release chai-net-test@1.1.2 |
 | url | `hxxps://www[.]jsonkeeper[.]com/b/MYUKZ` | Contagious Interview |  | 2026-06-04 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; network IOC in malicious npm release moustick@1.2.2 |
 | url | `hxxps://www[.]jsonkeeper[.]com/b/NB36A` | Contagious Interview |  | 2026-06-23 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; network IOC in malicious npm release hardhat-test-log@1.1.0 |
 | url | `hxxps://www[.]jsonkeeper[.]com/b/NFTTN` | Contagious Interview |  | 2026-06-09 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; network IOC in malicious npm release tailwind-form@0.5.12 |
@@ -1199,8 +1204,3 @@
 | email | `trustledgerlabs[@]hotmail[.]com` | Contagious Interview |  | 2026-03-12 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; npm publisher email (jullia) of malicious package svg-sizer-responsive |
 | email | `turneranna7245[@]outlook[.]com` | Contagious Interview |  | 2025-12-30 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; npm publisher email (node-streamixe) of malicious package aligntype |
 | email | `turnerclairezdp661[@]hotmail[.]com` | Contagious Interview |  | 2026-06-03 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; npm publisher email (nodemonts) of malicious package webpack-patch |
-| email | `tyvdvuw595[@]hotmail[.]com` | Contagious Interview |  | 2026-06-01 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; npm publisher email (aline1111) of malicious package chai-as-sai |
-| email | `ubuntudev112[@]proton[.]me` | Contagious Interview |  | 2025-09-11 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; npm publisher email (ubuntudev112) of malicious package babel-ganache |
-| email | `uchida.rokuro0112[@]gmail[.]com` | Contagious Interview |  | 2026-08-10 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; npm publisher email (leonardo0707) of malicious package vexium-kit |
-| email | `ugxy3374[@]outlook[.]com` | Contagious Interview |  | 2026-07-23 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; npm publisher email (jasmin3375) of malicious package rollup-runtime-core-polyfills |
-| email | `ujmn103244[@]outlook[.]com` | Contagious Interview |  | 2026-06-01 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; npm publisher email (ujmn103244) of malicious package logger-active |

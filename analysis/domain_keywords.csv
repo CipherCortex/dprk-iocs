@@ -1,5 +1,5 @@
 keyword,hostnames
-api,99
+api,100
 meet,97
 zoom,81
 cloud,81
@@ -9,7 +9,7 @@ talent,52
 mail,49
 drive,42
 assess,38
-capital,24
+capital,25
 driver,22
 secure,19
 crypto,18
@@ -34,10 +34,10 @@ job,5
 cdn,4
 dropbox,4
 swap,3
+invest,3
 mofa,3
 kakao,2
 camera,2
-invest,2
 github,2
 npm,2
 vercel,2
