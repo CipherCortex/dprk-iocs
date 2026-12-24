@@ -20,7 +20,7 @@ block,ips,asn,org,cc,clusters
 27.102.138.0/24,4,AS45996,DAOU-AS-KR-KR - DAOU TECHNOLOGY,KR,"Kimsuky:4, Contagious Interview:1"
 67.203.7.0/24,4,AS21769,AS-COLOAM - Colocation America Corporation,US,Contagious Interview:4
 68.65.121.0/24,4,AS22612,"NAMECHEAP-NET - Namecheap, Inc.",US,UNC1069:4
-83.136.208.0/24,4,AS400897,PETROSKY - PETROSKY CLOUD LLC,US,"BlueNoroff:2, Lazarus Group:2, UNC1069:1"
+83.136.208.0/24,4,AS400897,PETROSKY - PETROSKY CLOUD LLC,US,"Lazarus Group:2, BlueNoroff:2, UNC1069:1"
 101.36.114.0/24,4,AS135377,UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,HK,Kimsuky:4
 103.125.234.0/24,4,AS3258,XTOM-JAPAN xTom Japan Corporation,JP,Contagious Interview:4
 118.194.248.0/24,4,AS135377,UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,HK,Kimsuky:4
@@ -40,7 +40,7 @@ block,ips,asn,org,cc,clusters
 45.61.150.0/24,3,AS14956,ROUTERHOSTING - RouterHosting LLC,US,"Contagious Interview:3, Lazarus Group:1"
 61.221.116.0/24,3,AS3462,HINET - Data Communication Business Group,TW,Contagious Interview:3
 83.136.209.0/24,3,AS400897,PETROSKY - PETROSKY CLOUD LLC,US,"Lazarus Group:3, BlueNoroff:1"
-83.136.210.0/24,3,AS400897,PETROSKY - PETROSKY CLOUD LLC,US,"UNC1069:2, BlueNoroff:1, Lazarus Group:1"
+83.136.210.0/24,3,AS400897,PETROSKY - PETROSKY CLOUD LLC,US,"UNC1069:2, Lazarus Group:1, BlueNoroff:1"
 89.147.101.0/24,3,,,,APT37:3
 95.135.181.0/24,3,AS399486,VIRTUO - 12651980 CANADA INC.,CA,Contagious Interview:3
 95.163.59.0/24,3,AS47764,VK-AS LLC VK,RU,Kimsuky:3
@@ -121,7 +121,7 @@ block,ips,asn,org,cc,clusters
 104.200.67.0/24,2,AS199959,CrownCloud GWY IT PTY LTD,AU,"Kimsuky:1, AppleJeus:1"
 104.234.94.0/24,2,AS16276,OVH OVH SAS,FR,Contagious Interview:2
 108.174.194.0/24,2,AS54290,HOSTWINDS - Hostwinds LLC.,US,BlueNoroff:2
-111.92.189.0/24,2,AS4766,KIXS-AS-KR-KR - Korea Telecom,KR,"Kimsuky:1, Contagious Interview:1, Konni:1"
+111.92.189.0/24,2,AS4766,KIXS-AS-KR-KR - Korea Telecom,KR,"Contagious Interview:1, Kimsuky:1, Konni:1"
 112.175.185.0/24,2,AS4766,KIXS-AS-KR-KR - Korea Telecom,KR,Kimsuky:2
 118.163.30.0/24,2,AS3462,HINET - Data Communication Business Group,TW,Kimsuky:2
 121.179.161.0/24,2,AS4766,KIXS-AS-KR-KR - Korea Telecom,KR,Kimsuky:2

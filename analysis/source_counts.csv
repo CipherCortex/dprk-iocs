@@ -3,9 +3,9 @@ kmsec DPRK npm tracker,4989
 Socket Threat Research,1196
 FBI,916
 CISA (joint advisory),720
-Shodan (host lookup),672
-Security Alliance (SEAL),661
+Shodan (host lookup),676
 Genians,656
+Security Alliance (SEAL),645
 ReversingLabs,478
 ENKI,346
 Recorded Future,311
@@ -33,6 +33,7 @@ OpenSourceMalware,91
 Hunt.io,88
 Michael Koczwara,84
 Poly Swarm,82
+X post,77
 SafeDep,71
 Igloo,71
 Field Effect,70
@@ -40,7 +41,6 @@ Moonlock,69
 Bitso Quetzal,69
 JPCERT/CC,67
 Newton Paul,66
-X post,64
 Wiz,62
 Dancho Danchev,62
 Group-IB,59
@@ -53,6 +53,7 @@ Panther,48
 Rewterz,48
 Chollima Group,47
 Checkpoint,46
+Gen Digital,45
 Bitquery,44
 Kucoin,40
 CrowdStrike,38
@@ -65,7 +66,6 @@ Blue Cyber,32
 SOCRadar,31
 Decryption Digest,30
 Sophos X-Ops,30
-Gen Digital,28
 ESTSecurity,28
 Hive Pro,28
 Zscaler ThreatLabz,27
