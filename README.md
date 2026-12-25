@@ -4,19 +4,19 @@ Open, sourced indicators of compromise for **North Korean (DPRK) state-linked cy
 
 Every row links to the public source that names it. Nothing here comes from private, TLP:AMBER/RED or employer data.
 
-**Last updated:** 2026-12-24 · **Confirmed rows:** 14,819 · **Unconfirmed leads:** 1,009 · **Rows reported in the last 24 months:** 8,932
+**Last updated:** 2026-12-25 · **Confirmed rows:** 14,898 · **Unconfirmed leads:** 1,009 · **Rows reported in the last 24 months:** 9,009
 
 ## Counts
 
 | Type | Rows |
 |---|---|
-| sha256 | 3,042 |
-| domain | 2,104 |
+| sha256 | 3,075 |
+| domain | 2,132 |
 | package | 1,907 |
-| email | 1,742 |
+| email | 1,744 |
 | ipv4 | 1,382 |
 | wallet | 1,243 |
-| url | 1,123 |
+| url | 1,139 |
 | md5 | 813 |
 | sha1 | 779 |
 | host | 676 |
@@ -25,20 +25,20 @@ Every row links to the public source that names it. Nothing here comes from priv
 | Cluster | Aliases | Rows |
 |---|---|---|
 | [Contagious Interview](tables/contagious.md) | Famous Chollima, DeceptiveDevelopment, Void Dokkaebi, Tenacious Pungsan, DEV#POPPER, PurpleBravo, UNC5342, CL-STA-0240 (MITRE G1052) | 7,486 |
-| [Kimsuky](tables/kimsuky.md) | APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094) | 1,861 |
+| [Kimsuky](tables/kimsuky.md) | APT43, Emerald Sleet, Velvet Chollima, THALLIUM, Black Banshee, TA427, Springtail, Sparkling Pisces (MITRE G0094) | 1,859 |
 | [Lazarus Group](tables/lazarus.md) | Diamond Sleet, ZINC, Labyrinth Chollima, HIDDEN COBRA, NICKEL ACADEMY, Guardians of Peace (MITRE G0032) | 1,493 |
 | [TraderTraitor](tables/tradertraitor.md) | Jade Sleet, Slow Pisces, UNC4899, Pukchong, TEMP.Hermit-adjacent | 976 |
 | [UNC1069](tables/unc1069.md) | GTIG DPRK-nexus financially motivated cluster; overlaps CryptoCore/MASAN, BlueNoroff-adjacent | 628 |
 | [Andariel](tables/andariel.md) | APT45, Onyx Sleet, Silent Chollima, PLUTONIUM, Stonefly, Jumpy Pisces (MITRE G0138) | 563 |
 | [BlueNoroff](tables/bluenoroff.md) | APT38, Sapphire Sleet, Stardust Chollima, BeagleBoyz, COPERNICIUM, NICKEL GLADSTONE, CageyChameleon (MITRE G0082) | 435 |
+| [Konni](tables/konni.md) | Opal Sleet, TA406, Vedalia (overlaps Kimsuky/APT37) | 402 |
 | [DPRK (unspecified cluster)](tables/dprk.md) | Source attributes to North Korea without naming a cluster | 387 |
-| [Konni](tables/konni.md) | Opal Sleet, TA406, Vedalia (overlaps Kimsuky/APT37) | 321 |
 | [APT37](tables/apt37.md) | ScarCruft, Ricochet Chollima, InkySquid, Reaper, Group123, Moldy Pisces (MITRE G0067) | 256 |
 | [AppleJeus](tables/applejeus.md) | Citrine Sleet, Gleaming Pisces, UNC4736, UNC1720, Golden Chollima (MITRE G1049) | 192 |
 | [DPRK laundering network](WALLETS.md) | OFAC-designated facilitators of DPRK cyber-theft proceeds | 146 |
 | [Moonstone Sleet](tables/moonstone.md) | Storm-1789 (MITRE G1036) | 75 |
 
-Confidence: high 1,912, confirmed 7,023, medium 5,884. `high` = government source (OFAC, FBI, DOJ, CISA joint advisories, KrCERT/JPCERT); `confirmed` = security vendor research; `medium` = independent researcher, aggregator-listed or tracker data, or a vendor report that names DPRK without a specific cluster.
+Confidence: high 1,912, confirmed 7,023, medium 5,963. `high` = government source (OFAC, FBI, DOJ, CISA joint advisories, KrCERT/JPCERT); `confirmed` = security vendor research; `medium` = independent researcher, aggregator-listed or tracker data, or a vendor report that names DPRK without a specific cluster.
 
 ## Scope
 
@@ -70,13 +70,13 @@ See the "Coverage gaps" section of [ANALYSIS.md](ANALYSIS.md).
 
 Highlights (computed; full detail in [ANALYSIS.md](ANALYSIS.md)):
 
-- **Volume by cluster:** Contagious Interview 7,486, Kimsuky 1,861, Lazarus Group 1,493, TraderTraitor 976, UNC1069 628, Andariel 563.
-- **Hosting:** 1,386 unique IPv4s in 318 ASNs; top ASNs ROUTERHOSTING - RouterHosting LLC 94, NAMECHEAP-NET - Namecheap, Inc. 78, CLOUDFLARENET - Cloudflare, Inc. 67, HOSTWINDS - Hostwinds LLC. 48, TIER-NET - Tier.Net Technologies LLC 40. 65 /24s hold 3+ listed IPs.
-- **Free infrastructure:** 135 hostnames on free DNS/hosting/PaaS; top o-r.kr (KR free DNS) 23, kro.kr (KR free DNS) 23, n-e.kr (KR free DNS) 15, linkpc.net 13.
+- **Volume by cluster:** Contagious Interview 7,486, Kimsuky 1,859, Lazarus Group 1,493, TraderTraitor 976, UNC1069 628, Andariel 563.
+- **Hosting:** 1,386 unique IPv4s in 316 ASNs; top ASNs ROUTERHOSTING - RouterHosting LLC 94, NAMECHEAP-NET - Namecheap, Inc. 78, CLOUDFLARENET - Cloudflare, Inc. 67, HOSTWINDS - HostPapa 48, TIER-NET - Tier.Net Technologies LLC 40. 65 /24s hold 3+ listed IPs.
+- **Free infrastructure:** 141 hostnames on free DNS/hosting/PaaS; top kro.kr (KR free DNS) 23, o-r.kr (KR free DNS) 23, n-e.kr (KR free DNS) 15, linkpc.net 13.
 - **URL ports:** 1224 (42), 8080 (7), 3000 (7), 27017 (7), 8443 (6), 8000 (6).
 - **Packages:** 1,907 malicious packages; 1,330 already removed or replaced by npm security holders.
 - **Wallets:** 1,243 addresses (ETH/EVM (867), BTC (295), TRX (74), SOL? (7)); by incident Binance (2026) (658), Harmony Horizon (2022) (255), other / unspecified (87), Bybit (2025) (56).
-- **Agreement:** 137 indicators named by 3+ independent sources; 460 attributed to more than one cluster.
+- **Agreement:** 138 indicators named by 3+ independent sources; 461 attributed to more than one cluster.
 - **Timeline:** busiest recent months 2026-10 (1,060), 2025-10 (899), 2026-04 (763).
 
 ## Using this data

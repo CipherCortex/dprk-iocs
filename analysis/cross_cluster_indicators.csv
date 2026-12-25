@@ -72,9 +72,9 @@ ipv4,112.216.9.171,Kimsuky; Contagious Interview,Genians
 ipv4,27.102.137.126,Kimsuky; Contagious Interview,Genians
 ipv4,27.102.137.159,Kimsuky; Contagious Interview,Genians
 ipv4,27.102.138.44,Kimsuky; Contagious Interview,Genians
-ipv4,111.92.246.145,Kimsuky; Konni,Genians | SOCRadar
 ipv4,103.81.116.10,Kimsuky; TraderTraitor,AhnLab ASEC | Genians
 ipv4,116.202.99.218,Konni; Kimsuky,Genians | 0x0v1 | JPCERT/CC
+ipv4,111.92.246.145,Konni; Kimsuky,Malspark | Genians | SOCRadar
 ipv4,23.254.211.230,Lazarus Group; Kimsuky,ESET Research | Hunt.io
 ipv4,45.128.52.14,Lazarus Group; Contagious Interview,Logpresso | Igloo | Security Scorecard
 ipv4,185.235.241.208,Lazarus Group; Contagious Interview,Logpresso | ESET Research | Igloo
@@ -149,9 +149,9 @@ host,170.205.30.227,Kimsuky; Contagious Interview,Shodan (host lookup) | Genians
 host,27.102.137.126,Kimsuky; Contagious Interview,Shodan (host lookup) | Genians
 host,27.102.137.159,Kimsuky; Contagious Interview,Shodan (host lookup) | Genians
 host,27.102.138.44,Kimsuky; Contagious Interview,Shodan (host lookup) | Genians
-host,111.92.246.145,Kimsuky; Konni,Shodan (host lookup) | Genians | SOCRadar
 host,103.81.116.10,Kimsuky; TraderTraitor,Shodan (host lookup) | AhnLab ASEC | Genians
 host,116.202.99.218,Konni; Kimsuky,Shodan (host lookup) | Genians | 0x0v1 | JPCERT/CC
+host,111.92.246.145,Konni; Kimsuky,Shodan (host lookup) | Malspark | Genians | SOCRadar
 host,23.254.211.230,Lazarus Group; Kimsuky,Shodan (host lookup) | ESET Research | Hunt.io
 host,131.226.2.120,Lazarus Group; TraderTraitor,Shodan (host lookup) | Netlas | Palo Alto Unit 42 | Validin
 host,70.34.245.118,Lazarus Group; TraderTraitor,Shodan (host lookup) | Netlas | Palo Alto Unit 42 | Validin
@@ -222,6 +222,7 @@ domain,pythonapischool.com,Kimsuky; Lazarus Group,X post | Kaspersky GReAT
 domain,pokijhgcfsdfghnj.mywebcommunity.org,Konni; Kimsuky,Proofpoint | Genians
 domain,qweasdzxc.mygamesonline.org,Konni; Kimsuky,Proofpoint | Genians
 domain,wersdfxcv.mygamesonline.org,Konni; Kimsuky,Proofpoint | Genians
+domain,dofamini.com.ua,Konni; Kimsuky,Malspark | Genians
 domain,journalide.org,Lazarus Group; AppleJeus,ESET Research | Volexity | CrowdStrike (r/crowdstrike) | Mandiant
 domain,hiringinterview.org,Lazarus Group; Contagious Interview,Silent Push | Moonlock | Validin
 domain,talentcompetency.com,Lazarus Group; Contagious Interview,Silent Push | Moonlock | Validin

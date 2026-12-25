@@ -4,7 +4,6 @@
 
 | Type | Indicator | Cluster | Date Reported | Date Observed | Source | Notes |
 |---|---|---|---|---|---|---|
-| sha256 | `41d4f7734fbf14ebcdf63f51093718fd5a22ec38a297c0dc3d7704a3fb48b3f9` | Kimsuky | 2024-08-21 |  | [Cisco Talos](https://blog.talosintelligence.com/moonpeak-malware-infrastructure-north-korea) | confirmed; MoonPeak malware from North Korean actors unveils new details on attacker infrastructure; Talos UAT-5394; overlaps Kimsuky (MoonPeak/XenoRAT) |
 | sha256 | `44e492d5b9c48c1df7ef5e0fe9a732f271234219d8377cf909a431a386759555` | Kimsuky | 2024-08-21 |  | [Cisco Talos](https://blog.talosintelligence.com/moonpeak-malware-infrastructure-north-korea) | confirmed; MoonPeak malware from North Korean actors unveils new details on attacker infrastructure; Talos UAT-5394; overlaps Kimsuky (MoonPeak/XenoRAT) |
 | sha256 | `458641936e2b41c425161a9b892d2aa08d1de2bc0db446f214b5f87a6a506432` | Kimsuky | 2024-08-21 |  | [Cisco Talos](https://blog.talosintelligence.com/moonpeak-malware-infrastructure-north-korea) | confirmed; MoonPeak malware from North Korean actors unveils new details on attacker infrastructure; Talos UAT-5394; overlaps Kimsuky (MoonPeak/XenoRAT) |
 | sha256 | `4599a9421e83fb0e2c005e5d9ac171305192beabe965f3385accaf2647be3e8e` | Kimsuky | 2024-08-21 |  | [Cisco Talos](https://blog.talosintelligence.com/moonpeak-malware-infrastructure-north-korea) | confirmed; MoonPeak malware from North Korean actors unveils new details on attacker infrastructure; Talos UAT-5394; overlaps Kimsuky (MoonPeak/XenoRAT) |

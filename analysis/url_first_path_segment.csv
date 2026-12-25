@@ -1,19 +1,19 @@
 first_segment,urls
-/,140
+/,142
 /b,96
 /api,74
 /scl,33
 /wp-includes,18
 /client,17
-/wp-content,15
+/wp-content,16
 /update,15
 /wp-admin,13
 /settings,12
 /visiodrive,12
 /board,11
+/uploads,11
+/index.php,11
 /pdown,10
-/uploads,10
-/index.php,10
 /upload,8
 /modules,8
 /download,7
@@ -41,6 +41,7 @@ first_segment,urls
 /bbs,4
 /include,4
 /rabbit779,4
+/setting.php,4
 /bg,4
 /home,4
 /profiles,4
@@ -84,6 +85,7 @@ first_segment,urls
 /workspace401,2
 /$,2
 /install_guard.js,2
+/images,2
 /en,2
 /allocations,2
 /overview,2
@@ -97,5 +99,3 @@ first_segment,urls
 /shop,2
 /raw,2
 /guard-launcher-result,2
-/build,2
-/src,2
