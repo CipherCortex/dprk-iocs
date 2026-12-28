@@ -5,17 +5,17 @@ domain,getstockprice.com,Contagious Interview; Lazarus Group; TraderTraitor,8,Fl
 domain,jsonkeeper.com,Contagious Interview; Lazarus Group,8,Ossprey | Jfrog | Domaintools | Panther | SafeDep | kmsec DPRK npm tracker | GitLab Threat Intelligence | Abstract Security
 sha256,fcb81618bb15edfdedfb638b4c08a2af9cac9ecfa551af135a8402bf980375cf,UNC1069; BlueNoroff; Lazarus Group,8,Igloo | Poly Swarm | NVISO | Palo Alto Unit 42 | Hunt.io | Microsoft Threat Intelligence | Elastic Security Labs | Threat Book
 ipv4,142.11.206.73,BlueNoroff; UNC1069,7,Igloo | NVISO | Palo Alto Unit 42 | Hunt.io | CrowdStrike | Microsoft Threat Intelligence | Elastic Security Labs
+ipv4,104.145.210.107,Lazarus Group; BlueNoroff,7,Michael Koczwara | Darktrace | Levelblue | Decryption Digest | Arctic Wolf | Microsoft Threat Intelligence | Symantec
 domain,check02id.com,Lazarus Group; UNC1069; BlueNoroff,7,Michael Koczwara | Security Alliance (SEAL) | Darktrace | Levelblue | Decryption Digest | Arctic Wolf | Microsoft Threat Intelligence
 sha256,f7d335205b8d7b20208fb3ef93ee6dc817905dc3ae0c10a0b164f4e7d07121cd,BlueNoroff; UNC1069; Lazarus Group,7,Igloo | NVISO | Palo Alto Unit 42 | Hunt.io | Microsoft Threat Intelligence | Google GTIG/Mandiant | Threat Book
 sha256,92ff08773995ebc8d55ec4b8e1a225d0d1e51efa4ef88b8849d0071230c9645a,UNC1069; Lazarus Group,7,Igloo | Poly Swarm | NVISO | Palo Alto Unit 42 | Microsoft Threat Intelligence | Elastic Security Labs | Threat Book
 ipv4,23.254.167.216,BlueNoroff; UNC1069,6,Hunt.io | Wiz | Igloo | NVISO | CrowdStrike | Invictus IR
-ipv4,104.145.210.107,Lazarus Group; BlueNoroff,6,Michael Koczwara | Darktrace | Levelblue | Decryption Digest | Arctic Wolf | Microsoft Threat Intelligence
+ipv4,83.136.209.22,Lazarus Group; BlueNoroff,6,Michael Koczwara | Levelblue | Decryption Digest | Arctic Wolf | Microsoft Threat Intelligence | Symantec
 url,http://sfrclak.com:8000/6202033,UNC1069; BlueNoroff,6,Igloo | Palo Alto Unit 42 | Microsoft Threat Intelligence | Elastic Security Labs | Google GTIG/Mandiant | N3mes1s
 wallet,0xa322E5f3D311D3080e6f0121063e9aDC2490Ef1a,Contagious Interview,5,Jfrog | Blue Cyber | OpenSourceMalware | Socket Threat Research | Isotope13
 ipv4,83.136.208.246,BlueNoroff,5,Darktrace | Levelblue | Decryption Digest | Arctic Wolf | Microsoft Threat Intelligence
 ipv4,135.181.123.177,Contagious Interview,5,Cisco Talos | Socket Threat Research | Veracode | NTT Security | Bitso Quetzal
 ipv4,23.27.202.27,Contagious Interview,5,Ransom-ISAC | X post | SafeDep | Panther | Cyber Centre
-ipv4,83.136.209.22,Lazarus Group; BlueNoroff,5,Michael Koczwara | Levelblue | Decryption Digest | Arctic Wolf | Microsoft Threat Intelligence
 domain,o-r.kr,Kimsuky,5,Hunt.io | Genians | wezard4u (Sakai) | ENKI | ESTSecurity
 sha256,e10b1fa84f1d6481625f741b69892780140d4e0e7769e7491e5f4d894c2e0e09,BlueNoroff; UNC1069,5,Igloo | NVISO | Palo Alto Unit 42 | Hunt.io | Google GTIG/Mandiant
 sha256,ff32bc1c756d560d8a9815db458f438d63b1dcb7e9930ef5b8639a55fa7762c9,Kimsuky; Lazarus Group; Andariel,5,Hunt.io | Fox-IT | Domaintools | Poly Swarm | CrowdStrike
@@ -29,10 +29,12 @@ ipv4,83.136.208.48,Lazarus Group; BlueNoroff,4,Michael Koczwara | Darktrace | Le
 ipv4,83.136.210.180,Lazarus Group; BlueNoroff,4,Michael Koczwara | Darktrace | Levelblue | Microsoft Threat Intelligence
 ipv4,23.254.164.123,Lazarus Group; BlueNoroff,4,OpenSourceMalware | SafeDep | Microsoft Threat Intelligence | Snyk
 ipv4,23.254.164.92,Lazarus Group; BlueNoroff,4,OpenSourceMalware | SafeDep | Microsoft Threat Intelligence | Snyk
+domain,web01zoom.com,BlueNoroff; Lazarus Group,4,Validin | Michael Koczwara | Arctic Wolf | Symantec
 domain,api.nvidia-release.org,Contagious Interview; Lazarus Group,4,Cisco Talos | Silent Push | Moonlock | Validin
 domain,callnrwise.com,DPRK (unspecified cluster),4,Igloo | NVISO | Palo Alto Unit 42 | Invictus IR
 domain,n-e.kr,Kimsuky,4,Hunt.io | Genians | wezard4u (Sakai) | ENKI
 domain,journalide.org,Lazarus Group; AppleJeus,4,ESET Research | Volexity | CrowdStrike (r/crowdstrike) | Mandiant
+domain,thriddata.com,Lazarus Group; BlueNoroff,4,Michael Koczwara | Decryption Digest | Arctic Wolf | Symantec
 url,https://jsonkeeper.com/b/XRGF3,Contagious Interview,4,SafeDep | Panther | GitLab Threat Intelligence | kmsec DPRK npm tracker
 url,https://content.dropboxapi.com/2/files/download,Kimsuky; APT37; Konni,4,wezard4u (Sakai) | Seqrite | Genians | Logpresso
 url,https://content.dropboxapi.com/2/files/upload,Kimsuky; APT37; Konni,4,wezard4u (Sakai) | Seqrite | Genians | Logpresso
@@ -79,7 +81,7 @@ ipv4,151.243.101.229,Lazarus Group; Contagious Interview,3,wezard4u (Sakai) | AN
 domain,msedgepackageinfo.com,AppleJeus,3,Volexity | CrowdStrike (r/crowdstrike) | Mandiant
 domain,pbxphonenetwork.com,AppleJeus,3,Volexity | CrowdStrike (r/crowdstrike) | Mandiant
 domain,api.jz-aws.info,BlueNoroff; Contagious Interview,3,Kucoin | ENKI | dmpdump
-domain,web01zoom.com,BlueNoroff; Lazarus Group,3,Validin | Michael Koczwara | Arctic Wolf
+domain,uu03webzoom.us,BlueNoroff,3,Decryption Digest | Arctic Wolf | Symantec
 domain,chainlink-api-v3.cloud,Contagious Interview,3,ANY.RUN | Bitso Quetzal | GitLab Threat Intelligence
 domain,googlemail.com,Contagious Interview,3,Socket Threat Research | Panther | kmsec DPRK npm tracker
 domain,p-e.kr,Kimsuky,3,Genians | wezard4u (Sakai) | ENKI
@@ -92,7 +94,6 @@ domain,talentcompetency.com,Lazarus Group; Contagious Interview,3,Silent Push | 
 domain,willoassessment.com,Lazarus Group; Contagious Interview,3,Silent Push | Moonlock | Validin
 domain,getstockprice.info,Lazarus Group; TraderTraitor,3,Netlas | Palo Alto Unit 42 | Validin
 domain,calendly.com,Lazarus Group; Contagious Interview; UNC1069,3,ANY.RUN | Silent Push | Moonlock
-domain,thriddata.com,Lazarus Group; BlueNoroff,3,Michael Koczwara | Decryption Digest | Arctic Wolf
 domain,delay.servehttp.com,TraderTraitor,3,Michael Koczwara | ReversingLabs | Zscaler ThreatLabz
 domain,citalab.com,TraderTraitor,3,Doppel | FBI IC3 | Security Alliance (SEAL)
 domain,supportzm.com,UNC1069; Lazarus Group,3,Moonlock | Google GTIG/Mandiant | Daylight

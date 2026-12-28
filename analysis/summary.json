@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-25",
- "rows": 14898,
+ "generated": "2026-12-28",
+ "rows": 14959,
  "leads": 1009,
  "types": {
   "wallet": 1243,
   "package": 1907,
-  "ipv4": 1382,
-  "host": 676,
-  "domain": 2132,
-  "url": 1139,
+  "ipv4": 1384,
+  "host": 677,
+  "domain": 2148,
+  "url": 1161,
   "email": 1744,
-  "sha256": 3075,
-  "sha1": 779,
-  "md5": 813,
+  "sha256": 3093,
+  "sha1": 780,
+  "md5": 814,
   "filename": 8
  },
  "clusters": {
   "Contagious Interview": 7486,
-  "DPRK (unspecified cluster)": 387,
+  "DPRK (unspecified cluster)": 386,
   "DPRK laundering network": 146,
   "Lazarus Group": 1493,
   "TraderTraitor": 976,
@@ -25,12 +25,12 @@
   "Andariel": 563,
   "AppleJeus": 192,
   "APT37": 256,
-  "BlueNoroff": 435,
-  "Kimsuky": 1859,
+  "BlueNoroff": 492,
+  "Kimsuky": 1864,
   "Konni": 402,
   "Moonstone Sleet": 75
  },
- "unique_ipv4": 1386,
+ "unique_ipv4": 1388,
  "asns": 316,
  "top_asns": [
   [
@@ -107,7 +107,7 @@
  "countries": [
   [
    "US",
-   652
+   653
   ],
   [
    "KR",
@@ -178,11 +178,11 @@
    9
   ],
   [
-   "servehttp.com (No-IP)",
+   "p-e.kr (KR free DNS)",
    8
   ],
   [
-   "p-e.kr (KR free DNS)",
+   "servehttp.com (No-IP)",
    8
   ],
   [
@@ -259,8 +259,8 @@
   "Stake.com (2023)": 33,
   "Bybit (2025)": 56
  },
- "multi_source": 138,
- "cross_cluster": 461,
+ "multi_source": 139,
+ "cross_cluster": 475,
  "peak_months": [
   [
    "2026-10",
@@ -279,17 +279,17 @@
    546
   ],
   [
-   "2026-02",
-   477
+   "2026-12",
+   512
   ]
  ],
- "dated": 10214,
- "nonhost": 14222,
+ "dated": 10274,
+ "nonhost": 14282,
  "lag_median_days": 47,
  "tlds": [
   [
    "com",
-   956
+   963
   ],
   [
    "xyz",
@@ -305,7 +305,7 @@
   ],
   [
    "us",
-   97
+   104
   ],
   [
    "online",
@@ -317,7 +317,7 @@
   ],
   [
    "net",
-   36
+   37
   ],
   [
    "work",
@@ -338,12 +338,16 @@
    94
   ],
   [
+   "zoom",
+   86
+  ],
+  [
    "cloud",
    80
   ],
   [
-   "zoom",
-   79
+   "teams",
+   55
   ],
   [
    "naver",
@@ -352,10 +356,6 @@
   [
    "talent",
    52
-  ],
-  [
-   "teams",
-   51
   ],
   [
    "mail",

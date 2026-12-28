@@ -95,13 +95,15 @@ ipv4,198.54.119.94,Lazarus Group; Konni,Logpresso
 ipv4,45.89.53.54,Lazarus Group; Konni,Logpresso
 ipv4,69.10.53.86,Lazarus Group; Konni,Logpresso
 ipv4,144.172.114.220,Lazarus Group; UNC1069,ANY.RUN | Validin
-ipv4,104.145.210.107,Lazarus Group; BlueNoroff,Michael Koczwara | Darktrace | Levelblue | Decryption Digest | Arctic Wolf | Microsoft Threat Intelligence
+ipv4,104.145.210.107,Lazarus Group; BlueNoroff,Michael Koczwara | Darktrace | Levelblue | Decryption Digest | Arctic Wolf | Microsoft Threat Intelligence | Symantec
 ipv4,188.227.196.252,Lazarus Group; BlueNoroff,Michael Koczwara | Microsoft Threat Intelligence
 ipv4,83.136.208.48,Lazarus Group; BlueNoroff,Michael Koczwara | Darktrace | Levelblue | Microsoft Threat Intelligence
-ipv4,83.136.209.22,Lazarus Group; BlueNoroff,Michael Koczwara | Levelblue | Decryption Digest | Arctic Wolf | Microsoft Threat Intelligence
+ipv4,83.136.209.22,Lazarus Group; BlueNoroff,Michael Koczwara | Levelblue | Decryption Digest | Arctic Wolf | Microsoft Threat Intelligence | Symantec
 ipv4,83.136.210.180,Lazarus Group; BlueNoroff,Michael Koczwara | Darktrace | Levelblue | Microsoft Threat Intelligence
 ipv4,23.254.164.123,Lazarus Group; BlueNoroff,OpenSourceMalware | SafeDep | Microsoft Threat Intelligence | Snyk
 ipv4,23.254.164.92,Lazarus Group; BlueNoroff,OpenSourceMalware | SafeDep | Microsoft Threat Intelligence | Snyk
+ipv4,163.5.254.207,Lazarus Group; BlueNoroff,Michael Koczwara | Symantec
+ipv4,188.227.197.136,Lazarus Group; BlueNoroff,Michael Koczwara | Symantec
 ipv4,136.244.93.248,TraderTraitor; Lazarus Group,Palo Alto Unit 42 | Validin
 ipv4,185.236.231.224,TraderTraitor; Lazarus Group,Palo Alto Unit 42 | Validin
 ipv4,195.133.26.32,TraderTraitor; Lazarus Group,Palo Alto Unit 42 | Validin
@@ -160,13 +162,15 @@ host,192.64.119.25,Lazarus Group; Konni,Shodan (host lookup) | Logpresso
 host,198.54.116.177,Lazarus Group; Konni,Shodan (host lookup) | Logpresso
 host,198.54.119.94,Lazarus Group; Konni,Shodan (host lookup) | Logpresso
 host,69.10.53.86,Lazarus Group; Konni,Shodan (host lookup) | Logpresso
-host,104.145.210.107,Lazarus Group; BlueNoroff,Shodan (host lookup) | Michael Koczwara | Darktrace | Levelblue | Decryption Digest | Arctic Wolf | Microsoft Threat Intelligence
+host,104.145.210.107,Lazarus Group; BlueNoroff,Shodan (host lookup) | Michael Koczwara | Darktrace | Levelblue | Decryption Digest | Arctic Wolf | Microsoft Threat Intelligence | Symantec
 host,188.227.196.252,Lazarus Group; BlueNoroff,Shodan (host lookup) | Michael Koczwara | Microsoft Threat Intelligence
 host,83.136.208.48,Lazarus Group; BlueNoroff,Shodan (host lookup) | Michael Koczwara | Darktrace | Levelblue | Microsoft Threat Intelligence
-host,83.136.209.22,Lazarus Group; BlueNoroff,Shodan (host lookup) | Michael Koczwara | Levelblue | Decryption Digest | Arctic Wolf | Microsoft Threat Intelligence
+host,83.136.209.22,Lazarus Group; BlueNoroff,Shodan (host lookup) | Michael Koczwara | Levelblue | Decryption Digest | Arctic Wolf | Microsoft Threat Intelligence | Symantec
 host,83.136.210.180,Lazarus Group; BlueNoroff,Shodan (host lookup) | Michael Koczwara | Darktrace | Levelblue | Microsoft Threat Intelligence
 host,23.254.164.123,Lazarus Group; BlueNoroff,Shodan (host lookup) | OpenSourceMalware | SafeDep | Microsoft Threat Intelligence | Snyk
 host,23.254.164.92,Lazarus Group; BlueNoroff,Shodan (host lookup) | OpenSourceMalware | SafeDep | Microsoft Threat Intelligence | Snyk
+host,163.5.254.207,Lazarus Group; BlueNoroff,Shodan (host lookup) | Michael Koczwara | Symantec
+host,188.227.197.136,Lazarus Group; BlueNoroff,Shodan (host lookup) | Michael Koczwara | Symantec
 host,136.244.93.248,TraderTraitor; Lazarus Group,Shodan (host lookup) | Palo Alto Unit 42 | Validin
 host,195.133.26.32,TraderTraitor; Lazarus Group,Shodan (host lookup) | Palo Alto Unit 42 | Validin
 host,5.206.227.51,TraderTraitor; Lazarus Group,Shodan (host lookup) | Palo Alto Unit 42 | Validin
@@ -175,7 +179,7 @@ host,45.77.71.42,UNC1069; Lazarus Group,Shodan (host lookup) | ANY.RUN
 domain,blessdayservices.org,APT37; Kimsuky,wezard4u (Sakai)
 domain,caller.3utilities.com,APT37; Kimsuky,wezard4u (Sakai)
 domain,api.jz-aws.info,BlueNoroff; Contagious Interview,Kucoin | ENKI | dmpdump
-domain,web01zoom.com,BlueNoroff; Lazarus Group,Validin | Michael Koczwara | Arctic Wolf
+domain,web01zoom.com,BlueNoroff; Lazarus Group,Validin | Michael Koczwara | Arctic Wolf | Symantec
 domain,filedrive.online,BlueNoroff; Lazarus Group,Kaspersky GReAT | Michael Koczwara
 domain,safeupload.online,BlueNoroff; Lazarus Group,Kaspersky GReAT | Michael Koczwara
 domain,signsafe.xyz,BlueNoroff; Lazarus Group,Kaspersky GReAT | Michael Koczwara
@@ -223,6 +227,7 @@ domain,pokijhgcfsdfghnj.mywebcommunity.org,Konni; Kimsuky,Proofpoint | Genians
 domain,qweasdzxc.mygamesonline.org,Konni; Kimsuky,Proofpoint | Genians
 domain,wersdfxcv.mygamesonline.org,Konni; Kimsuky,Proofpoint | Genians
 domain,dofamini.com.ua,Konni; Kimsuky,Malspark | Genians
+domain,nhis.wuaze.com,Konni; Kimsuky,Malspark | wezard4u (Sakai)
 domain,journalide.org,Lazarus Group; AppleJeus,ESET Research | Volexity | CrowdStrike (r/crowdstrike) | Mandiant
 domain,hiringinterview.org,Lazarus Group; Contagious Interview,Silent Push | Moonlock | Validin
 domain,talentcompetency.com,Lazarus Group; Contagious Interview,Silent Push | Moonlock | Validin
@@ -234,14 +239,23 @@ domain,avalabs-digital.store,Lazarus Group; Konni,Logpresso
 domain,block-digital.online,Lazarus Group; Konni,Logpresso
 domain,webmail.driverservices.store,Lazarus Group; Konni,Logpresso
 domain,check02id.com,Lazarus Group; UNC1069; BlueNoroff,Michael Koczwara | Security Alliance (SEAL) | Darktrace | Levelblue | Decryption Digest | Arctic Wolf | Microsoft Threat Intelligence
-domain,thriddata.com,Lazarus Group; BlueNoroff,Michael Koczwara | Decryption Digest | Arctic Wolf
+domain,thriddata.com,Lazarus Group; BlueNoroff,Michael Koczwara | Decryption Digest | Arctic Wolf | Symantec
 domain,uw04webzoom.us,Lazarus Group; BlueNoroff,Michael Koczwara | Levelblue
+domain,termsliva.com,Lazarus Group; BlueNoroff,Michael Koczwara | Symantec
 domain,en.stocksindex.org,TraderTraitor; Lazarus Group,Palo Alto Unit 42 | Validin
 domain,en.wfinance.org,TraderTraitor; Lazarus Group,Palo Alto Unit 42 | Validin
 domain,hedgeweeks.online,TraderTraitor; UNC1069,Moonlock
 domain,update.nstlog.store,TraderTraitor; Kimsuky,AhnLab ASEC
+domain,taennslieve.com,TraderTraitor; BlueNoroff,Security Alliance (SEAL) | Symantec
+domain,teamslive.co,TraderTraitor; BlueNoroff,Security Alliance (SEAL) | Symantec
+domain,teennslieves.com,TraderTraitor; BlueNoroff,Security Alliance (SEAL) | Symantec
 domain,supportzm.com,UNC1069; Lazarus Group,Moonlock | Google GTIG/Mandiant | Daylight
 domain,sfrclak.com,UNC1069; BlueNoroff,OpenSourceMalware | Igloo | Decryption Digest | NVISO | Axios Http | Palo Alto Unit 42 | Hunt.io | CrowdStrike | Microsoft Threat Intelligence | Elastic Security Labs | Google GTIG/Mandiant | Symantec | Invictus IR | N3mes1s
+domain,teamslivc.com,UNC1069; BlueNoroff,Security Alliance (SEAL) | Symantec
+domain,teamslivex.com,UNC1069; BlueNoroff,Security Alliance (SEAL) | Symantec
+domain,teemsliivc.com,UNC1069; BlueNoroff,Security Alliance (SEAL) | Symantec
+domain,teemslive.com,UNC1069; BlueNoroff,Security Alliance (SEAL) | Symantec
+domain,tearnsliues.com,UNC1069; BlueNoroff,Security Alliance (SEAL) | Symantec
 url,http://146.4.21.94/tmp/tmp/comp.dat,Andariel; Lazarus Group,Cisco Talos
 url,http://146.4.21.94/tmp/tmp/log.php,Andariel; Lazarus Group,Cisco Talos
 url,http://146.4.21.94/tmp/tmp/logs.php,Andariel; Lazarus Group,Cisco Talos

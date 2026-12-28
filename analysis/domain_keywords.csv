@@ -1,11 +1,11 @@
 keyword,hostnames
 api,100
 meet,94
+zoom,86
 cloud,80
-zoom,79
+teams,55
 naver,54
 talent,52
-teams,51
 mail,49
 drive,42
 assess,38
@@ -35,10 +35,10 @@ dropbox,4
 cdn,3
 swap,3
 invest,3
+github,3
 mofa,3
 kakao,2
 camera,2
-github,2
 npm,2
 vercel,2
 verify,2

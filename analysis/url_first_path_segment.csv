@@ -14,7 +14,8 @@ first_segment,urls
 /uploads,11
 /index.php,11
 /pdown,10
-/upload,8
+/developer,9
+/upload,9
 /modules,8
 /download,7
 /v3,7
@@ -47,6 +48,7 @@ first_segment,urls
 /profiles,4
 /img,3
 /star,3
+/devcenter,3
 /nvidiawin.update,3
 /updrv8,3
 /v2,3
@@ -97,5 +99,3 @@ first_segment,urls
 /smltm,2
 /receive.php,2
 /shop,2
-/raw,2
-/guard-launcher-result,2

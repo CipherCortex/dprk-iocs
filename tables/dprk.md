@@ -2,7 +2,7 @@
 
 Aliases: Source attributes to North Korea without naming a cluster
 
-342 confirmed rows (wallets, packages and Shodan hosts are in [WALLETS.md](../WALLETS.md), [PACKAGES.md](../PACKAGES.md), [HOSTS.md](../HOSTS.md)). Indicators are defanged here; [iocs.csv](../iocs.csv) and [iocs.json](../iocs.json) hold raw values.
+341 confirmed rows (wallets, packages and Shodan hosts are in [WALLETS.md](../WALLETS.md), [PACKAGES.md](../PACKAGES.md), [HOSTS.md](../HOSTS.md)). Indicators are defanged here; [iocs.csv](../iocs.csv) and [iocs.json](../iocs.json) hold raw values.
 
 | Type | Indicator | Cluster | Date Reported | Date Observed | Source | Notes |
 |---|---|---|---|---|---|---|
@@ -119,7 +119,6 @@ Aliases: Source attributes to North Korea without naming a cluster
 | domain | `teasmliue[.]com` | DPRK (unspecified cluster) | 2026-09-09 |  | [Security Alliance (SEAL)](https://radar.securityalliance.org/seal-weekly-stats-sept-1-2026) | medium; SEAL weekly stats: Sept 1-8, 2026 (Security Alliance) tags=phishing,trend |
 | domain | `tecmslives[.]com` | DPRK (unspecified cluster) | 2026-09-09 |  | [Security Alliance (SEAL)](https://radar.securityalliance.org/seal-weekly-stats-sept-1-2026) | medium; SEAL weekly stats: Sept 1-8, 2026 (Security Alliance) tags=phishing,trend |
 | domain | `tevmslive[.]com` | DPRK (unspecified cluster) | 2026-09-09 |  | [Security Alliance (SEAL)](https://radar.securityalliance.org/seal-weekly-stats-sept-1-2026) | medium; SEAL weekly stats: Sept 1-8, 2026 (Security Alliance) tags=phishing,trend |
-| domain | `tezmslives[.]com` | DPRK (unspecified cluster) | 2026-09-09 |  | [Security Alliance (SEAL)](https://radar.securityalliance.org/seal-weekly-stats-sept-1-2026) | medium; SEAL weekly stats: Sept 1-8, 2026 (Security Alliance) tags=phishing,trend |
 | domain | `web02z[.]us` | DPRK (unspecified cluster) | 2026-09-09 |  | [Security Alliance (SEAL)](https://radar.securityalliance.org/seal-weekly-stats-sept-1-2026) | medium; SEAL weekly stats: Sept 1-8, 2026 (Security Alliance) tags=phishing,trend |
 | domain | `whereby[.]surf` | DPRK (unspecified cluster) | 2026-09-09 |  | [Security Alliance (SEAL)](https://radar.securityalliance.org/seal-weekly-stats-sept-1-2026) | medium; SEAL weekly stats: Sept 1-8, 2026 (Security Alliance) tags=phishing,trend |
 | domain | `chestsoi[.]ink` | DPRK (unspecified cluster) | 2026-12-06 |  | [research.veryserious.systems](https://research.veryserious.systems/dprk-infrastructure-mapped) | medium; Putting DPRK infrastructure on the map (Very Serious Systems, 2026-12-06): listed in the 'OverLord' table of DPRK-attributed infrastructure; report says every indicator is DPRK-attributed from veryserious investigations; |
