@@ -1,13 +1,13 @@
 cluster,sha256,sha1,md5
-Contagious Interview,1891,355,36
+Contagious Interview,1893,355,36
 Lazarus Group,301,189,100
 Andariel,192,140,193
-Kimsuky,264,12,211
-BlueNoroff,100,11,61
+Kimsuky,264,13,225
+BlueNoroff,101,11,61
 Konni,112,0,47
 APT37,44,15,79
-DPRK (unspecified cluster),76,22,29
+DPRK (unspecified cluster),55,20,22
 AppleJeus,38,25,31
-TraderTraitor,25,11,25
+TraderTraitor,43,11,18
+UNC1069,29,1,1
 Moonstone Sleet,26,0,1
-UNC1069,24,0,1

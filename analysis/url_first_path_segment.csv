@@ -1,5 +1,5 @@
 first_segment,urls
-/,142
+/,143
 /b,96
 /api,74
 /scl,33
@@ -13,17 +13,17 @@ first_segment,urls
 /board,11
 /uploads,11
 /index.php,11
+/upload,10
 /pdown,10
 /developer,9
-/upload,9
 /modules,8
 /download,7
+/v1,7
 /v3,7
 /ipfs,7
 /docs,7
 /js,7
 /drivers,7
-/v1,6
 /test,6
 /uploadfiles,6
 /checkStatus,6
