@@ -4,6 +4,9 @@
 
 | Type | Indicator | Cluster | Date Reported | Date Observed | Source | Notes |
 |---|---|---|---|---|---|---|
+| url | `hxxps://navigatorshub[.]com/api/validate/files` | Contagious Interview |  | 2026-03-28 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; network IOC in malicious npm release pretty-pino-loggers@1.0.1 |
+| url | `hxxps://navigatorshub[.]com/api/validate/project-env` | Contagious Interview |  | 2026-03-28 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; network IOC in malicious npm release pretty-pino-loggers@1.0.1 |
+| url | `hxxps://navigatorshub[.]com/api/validate/system-info` | Contagious Interview |  | 2026-03-28 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; network IOC in malicious npm release pretty-pino-loggers@1.0.1 |
 | url | `hxxps://response[.]edgeone[.]cool/data[.]json` | Contagious Interview |  | 2026-07-10 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; network IOC in malicious npm release vite-pwa-config@1.1.5 |
 | url | `hxxps://rest-icon-provider[.]link/icons/${token}` | Contagious Interview |  | 2025-11-19 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; network IOC in malicious npm release react-svg-render@1.0.2 |
 | url | `hxxps://rollup-bundle[.]surge[.]sh/bundle[.]v3[.]js` | Contagious Interview |  | 2025-01-27 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; network IOC in malicious npm release snore-log@1.0.0 |
@@ -1201,6 +1204,3 @@
 | email | `tirios.corp[@]gmail[.]com` | Contagious Interview |  | 2025-07-09 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; npm publisher email (george_gill) of malicious package postcss-minify-theme |
 | email | `titan121599[@]gmail[.]com` | Contagious Interview |  | 2026-05-25 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; npm publisher email (titan19992) of malicious package normalize-path-seq |
 | email | `tlgdrkl7942825[@]outlook[.]com` | Contagious Interview |  | 2026-05-22 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; npm publisher email (tlgdrkl7942825) of malicious package eo-terminal |
-| email | `tom.darcy2134[@]outlook[.]com` | Contagious Interview |  | 2026-07-07 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; npm publisher email (tomdarcy.eth) of malicious package chai-as-const |
-| email | `tomasmonry6[@]gmail[.]com` | Contagious Interview |  | 2025-06-04 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; npm publisher email (tomasmonry) of malicious package uiframebox |
-| email | `tomekpierscieniewski[@]gmail[.]com` | Contagious Interview |  | 2025-05-14 | [kmsec DPRK npm tracker](https://dprk-research.kmsec.uk/) | medium; npm publisher email (tomekpierscieniewski) of malicious package resize-plugins |

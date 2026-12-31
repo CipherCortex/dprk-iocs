@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-31 (sweep)
+
+- +6 confirmed domain rows from Security Alliance (SEAL), weekly stats for the week of 23-29 Dec 2026, published as an X article on 2026-12-30 (https://x.com/_SEAL_Org/status/2138350133595283759):
+  - Contagious Interview: rangertech[.]us, zoom[.]rangertech[.]us and device2[.]net, listed under a Contagious Interview report (a LinkedIn recruiter, a Calendly link and a fake Zoom update page).
+  - UNC1069: teannslive[.]xyz, teansliue[.]co and tearnsliue[.]co, listed as "UNC1069, new fake Teams domains".
+  - The same article lists nexaswap[.]me, helloworld[.]me, wegoexchange[.]site and easyswapnow[.]pro as infrastructure of an npm lure that SEAL says is "still not attributed", so those four were not added. SEAL gives no per-indicator observed dates, so observed dates were left blank.
+- lazarus.day listing parse: new reports pushed older entries down the 2026 listing, and the last item on some listing pages absorbed tags from following page content. That re-tagged 107 indexed reports and would have re-clustered about 420 existing rows and pulled in 1 domain and 5 emails from two reports lazarus.day had tagged only as IT-worker activity. The domain, naenara[.]com, is a bad extraction of naenara[.]com[.]kp, a North Korean news site the Flare IT-worker report says was visited, not attacker infrastructure. The 5 emails are from a meowmfer post about a DPRK IT worker, which is outside the IT-worker scope rule. The lazarus.day verified and unverified outputs were kept from the 2026-12-30 run, so none of that churn or those rows were published.
+- OFAC (2026-12-30 action is a Somalia executive order; no DPRK designation), IC3 (latest DPRK PSA still 2026-12-17), DOJ (nothing DPRK), FBI, CISA (KEV additions only), KrCERT (vendor patch notices only), NIS (no new DPRK indicator post), NPA, JPCERT, Socket, OpenSourceMalware, vendor feeds and X: no other new DPRK indicators. Several vendor RSS URLs still return 404, Securelist returned 403, and malspark.io did not respond.
+- Net: confirmed rows 14,940 -> 14,946 (+6). Unconfirmed leads 1,011 -> 1,011. Hosts 681 -> 681.
+- Shodan: free host lookups only, 0 new IPs to look up, 0 query credits used.
+
 ## 2026-12-29 (sweep)
 
 - lazarus.day index repair: the sweep refreshes only listing pages 1-3, so 4 newer reports pushed older entries onto stale cached pages and 48 entries of the 2026 listing were missing (752 of 800). All 54 pages of the 2026 listing were re-fetched; the index now has 2,254 entries (1,653 reports in window). This brought back reports that had silently dropped out of the index and refreshed lazarus.day tags, which re-clustered 282 existing rows (e.g. Wiz "threat actors target crypto orgs" DPRK unspecified -> TraderTraitor; Kelp DAO hack Lazarus -> TraderTraitor; Genians Kimsuky AI/LLM report no longer also tagged Contagious Interview) and changed confidence on 49 rows (47 medium -> confirmed).

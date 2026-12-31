@@ -1,16 +1,16 @@
 # dprk-iocs analysis
 
-Generated 2026-12-29 by `analyze.py` from the 14,940 confirmed rows in [iocs.csv](iocs.csv) (1,011 unconfirmed leads are excluded from every figure). ASN/country data: iptoasn.com. All numbers are computed; do not hand-edit. CSVs are in [analysis/](analysis/).
+Generated 2026-12-31 by `analyze.py` from the 14,946 confirmed rows in [iocs.csv](iocs.csv) (1,011 unconfirmed leads are excluded from every figure). ASN/country data: iptoasn.com. All numbers are computed; do not hand-edit. CSVs are in [analysis/](analysis/).
 
 ## 1. Clusters
 
 | Cluster | Total | wallet | package | ipv4 | host | domain | url | email | sha256 | sha1 | md5 | filename |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Contagious Interview | 7521 | 42 | 1896 | 606 | 252 | 444 | 414 | 1575 | 1893 | 355 | 36 | 8 |
+| Contagious Interview | 7524 | 42 | 1896 | 606 | 252 | 447 | 414 | 1575 | 1893 | 355 | 36 | 8 |
 | Kimsuky | 1917 | 0 | 0 | 306 | 191 | 613 | 227 | 78 | 264 | 13 | 225 | 0 |
 | Lazarus Group | 1479 | 301 | 11 | 152 | 61 | 165 | 194 | 5 | 301 | 189 | 100 | 0 |
 | TraderTraitor | 1011 | 719 | 0 | 68 | 35 | 95 | 22 | 0 | 43 | 11 | 18 | 0 |
-| UNC1069 | 573 | 1 | 0 | 87 | 78 | 368 | 7 | 1 | 29 | 1 | 1 | 0 |
+| UNC1069 | 576 | 1 | 0 | 87 | 78 | 371 | 7 | 1 | 29 | 1 | 1 | 0 |
 | Andariel | 563 | 0 | 0 | 14 | 5 | 4 | 15 | 0 | 192 | 140 | 193 | 0 |
 | BlueNoroff | 498 | 0 | 0 | 51 | 20 | 186 | 66 | 2 | 101 | 11 | 61 | 0 |
 | Konni | 402 | 0 | 0 | 31 | 20 | 106 | 80 | 6 | 112 | 0 | 47 | 0 |
@@ -70,7 +70,7 @@ Caveat: Cloudflare (67 IPs) and other CDN/shared-hosting addresses come from rep
 
 | /24 | IPs | ASN | Org | CC | Clusters |
 |---|---|---|---|---|---|
-| 192.64.119.0/24 | 12 | AS22612 | NAMECHEAP-NET - Namecheap, Inc. | US | UNC1069:10, Konni:1, Lazarus Group:1 |
+| 192.64.119.0/24 | 12 | AS22612 | NAMECHEAP-NET - Namecheap, Inc. | US | UNC1069:10, Lazarus Group:1, Konni:1 |
 | 27.102.137.0/24 | 11 | AS45996 | DAOU-AS-KR-KR - DAOU TECHNOLOGY | KR | Kimsuky:11 |
 | 162.255.119.0/24 | 10 | AS22612 | NAMECHEAP-NET - Namecheap, Inc. | US | UNC1069:10 |
 | 38.92.47.0/24 | 8 | AS397423 | TIER-NET - Tier.Net Technologies LLC | US | Contagious Interview:8 |
@@ -81,25 +81,25 @@ Caveat: Cloudflare (67 IPs) and other CDN/shared-hosting addresses come from rep
 | 66.235.168.0/24 | 6 | AS397423 | TIER-NET - Tier.Net Technologies LLC | US | Contagious Interview:6 |
 | 165.140.86.0/24 | 6 | AS397423 | TIER-NET - Tier.Net Technologies LLC | US | Contagious Interview:6 |
 | 185.27.134.0/24 | 6 | AS34119 | WILDCARD-AS Wildcard UK Limited | GB | Kimsuky:6, TraderTraitor:2 |
-| 23.254.164.0/24 | 5 | AS54290 | HOSTWINDS - HostPapa | US | BlueNoroff:3, TraderTraitor:2, Lazarus Group:2 |
+| 23.254.164.0/24 | 5 | AS54290 | HOSTWINDS - HostPapa | US | BlueNoroff:3, Lazarus Group:2, TraderTraitor:2 |
 
 Adjacent/consecutive IP runs (gap ≤1): 26 runs covering 55 IPs; longest 4 (198.54.117.197–198.54.117.200). 110 IPs are attributed to more than one cluster.
 
 ## 3. Domains and hostnames
 
-2,162 domains; 2,373 distinct hostnames across domains and URLs. Top TLDs: com (964), xyz (203), org (132), kr (128), us (105), online (56), ink (48), net (37), work (30), store (28), live (26), space (22).
+2,168 domains; 2,379 distinct hostnames across domains and URLs. Top TLDs: com (964), xyz (204), org (132), kr (128), us (107), online (56), ink (48), net (38), work (30), store (28), live (26), co (24).
 
-**Free DNS / free hosting / PaaS** (140 hostnames): kro.kr (KR free DNS) (23), o-r.kr (KR free DNS) (23), n-e.kr (KR free DNS) (15), linkpc.net (13), dothome.co.kr (12), onrender.com (9), r-e.kr (KR free DNS) (9), servehttp.com (No-IP) (8), p-e.kr (KR free DNS) (8), publicvm.com (4), kesug.com (InfinityFree) (3), atwebpages.com (3), pe.kr (2), trycloudflare.com (2). Korean free subdomain services (n-e.kr, o-r.kr, p-e.kr, r-e.kr, kro.kr) are a Kimsuky/Konni signature.
+**Free DNS / free hosting / PaaS** (140 hostnames): o-r.kr (KR free DNS) (23), kro.kr (KR free DNS) (23), n-e.kr (KR free DNS) (15), linkpc.net (13), dothome.co.kr (12), r-e.kr (KR free DNS) (9), onrender.com (9), servehttp.com (No-IP) (8), p-e.kr (KR free DNS) (8), publicvm.com (4), atwebpages.com (3), kesug.com (InfinityFree) (3), pe.kr (2), 000webhostapp.com (2). Korean free subdomain services (n-e.kr, o-r.kr, p-e.kr, r-e.kr, kro.kr) are a Kimsuky/Konni signature.
 
-**Lure keywords in hostnames:** api 101, meet 94, zoom 86, cloud 82, teams 55, naver 54, talent 52, mail 49, drive 42, assess 38, capital 25, driver 22, secure 19, crypto 18, update 17, wallet 15, login 15, interview 14.
+**Lure keywords in hostnames:** api 101, meet 94, zoom 87, cloud 82, teams 55, naver 54, talent 52, mail 49, drive 42, assess 38, capital 25, driver 22, secure 19, crypto 18, update 17, wallet 15, login 15, interview 14.
 
 Top TLDs per cluster:
 
 | Cluster | Domains | Top TLDs |
 |---|---|---|
 | Kimsuky | 623 | .com 172; .xyz 134; .kr 104; .org 29; .work 26 |
-| Contagious Interview | 462 | .com 238; .org 37; .ink 23; .us 21; .online 13 |
-| UNC1069 | 380 | .com 181; .us 54; .xyz 24; .online 20; .live 18 |
+| Contagious Interview | 465 | .com 238; .org 37; .us 23; .ink 23; .online 13 |
+| UNC1069 | 383 | .com 181; .us 54; .xyz 25; .online 20; .live 18 |
 | BlueNoroff | 203 | .com 95; .xyz 31; .us 22; .org 9; .online 7 |
 | Lazarus Group | 183 | .com 93; .org 23; .net 12; .xyz 9; .kr 6 |
 | TraderTraitor | 127 | .com 67; .org 12; .online 8; .net 4; .live 4 |
@@ -117,7 +117,7 @@ First path segments: `/` (143), `/b` (96), `/api` (74), `/scl` (33), `/wp-includ
 
 ## 5. Malicious packages
 
-1,907 packages (npm 1902, pypi 5). Registry state on 2026-12-29: security-holder 1328, live 572, n 5, removed 2. Common name substrings: log 189, tailwind 169, vite 115, react 114, logger 91, node 83, config 56, env 51, utils 45, express 42, form 33, pino 24, auth 23, sdk 23.
+1,907 packages (npm 1902, pypi 5). Registry state on 2026-12-31: security-holder 1328, live 572, n 5, removed 2. Common name substrings: log 189, tailwind 169, vite 115, react 114, logger 91, node 83, config 56, env 51, utils 45, express 42, form 33, pino 24, auth 23, sdk 23.
 First-release months (observed): 2025-10 117, 2025-11 112, 2025-12 38, 2026-01 51, 2026-02 141, 2026-03 179, 2026-04 126, 2026-05 89, 2026-06 180, 2026-07 180, 2026-08 51, 2026-09 51, 2026-10 13, 2026-11 2. Publisher email domains: gmail.com (521), outlook.com (384), hotmail.com (207), proton.me (24), googlemail.com (10), freyaglam.shop (9), tandlplith.se (6), ukr.net (5).
 
 ## 6. Emails
@@ -134,7 +134,7 @@ First-release months (observed): 2025-10 117, 2025-11 112, 2025-12 38, 2026-01 5
 
 ## 9. Sources and agreement
 
-Confidence: confirmed (7094), medium (5934), high (1912). Rows by number of independent sources: 1 source(s): 12,684, 2 source(s): 2,019, 3 source(s): 161, 4 source(s): 43, 5+ source(s): 33. 142 indicators are named by 3+ sources ([multi_source_indicators.csv](analysis/multi_source_indicators.csv)).
+Confidence: confirmed (7100), medium (5934), high (1912). Rows by number of independent sources: 1 source(s): 12,690, 2 source(s): 2,019, 3 source(s): 161, 4 source(s): 43, 5+ source(s): 33. 142 indicators are named by 3+ sources ([multi_source_indicators.csv](analysis/multi_source_indicators.csv)).
 
 Top sources: kmsec DPRK npm tracker (4989), Socket Threat Research (1196), FBI (916), CISA (joint advisory) (720), Shodan (host lookup) (681), Genians (656), Security Alliance (SEAL) (645), ReversingLabs (478), ENKI (346), Recorded Future (311), Cisco Talos (301), Symantec (264), Validin (255), wezard4u (Sakai) (253), Kaspersky GReAT (253).
 
@@ -151,9 +151,9 @@ Top sources: kmsec DPRK npm tracker (4989), Socket Threat Research (1196), FBI (
 
 ## 10. Timeline
 
-`date_reported` is filled for 10,252 of 14,259 non-host rows (71.9%); the gap is the kmsec npm tracker, which has no per-entry publish date (those rows carry observed npm release dates instead). `date_observed_first` is filled for 4,978 rows. Median lag from first observed to reported (non-package rows with both dates): 46 days.
+`date_reported` is filled for 10,258 of 14,265 non-host rows (71.9%); the gap is the kmsec npm tracker, which has no per-entry publish date (those rows carry observed npm release dates instead). `date_observed_first` is filled for 4,978 rows. Median lag from first observed to reported (non-package rows with both dates): 46 days.
 
-Rows reported per year: 2019 29, 2020 141, 2021 160, 2022 321, 2023 792, 2024 483, 2025 3,620, 2026 4,706. Peak months in the last 24 months: 2026-10 (1,060), 2025-10 (899), 2026-04 (705), 2025-11 (546), 2026-12 (512).
+Rows reported per year: 2019 29, 2020 141, 2021 160, 2022 321, 2023 792, 2024 483, 2025 3,620, 2026 4,712. Peak months in the last 24 months: 2026-10 (1,060), 2025-10 (899), 2026-04 (705), 2025-11 (546), 2026-12 (518).
 
 **Reported by month and cluster, last 24 months** (full series in [timeline_reported_by_month_cluster.csv](analysis/timeline_reported_by_month_cluster.csv); observed-date series in [timeline_observed_by_month_cluster.csv](analysis/timeline_observed_by_month_cluster.csv)):
 
@@ -183,7 +183,7 @@ Rows reported per year: 2019 29, 2020 141, 2021 160, 2022 321, 2023 792, 2024 48
 | 2026-09 | 213 | 53 | 35 |  | 2 | 55 |  | 1 | 15 | 33 | 19 |  |  |  |
 | 2026-10 | 1060 | 127 | 131 | 50 | 673 | 78 |  |  | 1 |  |  |  |  |  |
 | 2026-11 | 404 | 96 | 221 |  | 38 | 47 |  |  |  | 2 |  |  |  |  |
-| 2026-12 | 512 | 133 | 53 | 42 | 24 | 103 |  | 55 | 78 | 13 |  |  |  | 11 |
+| 2026-12 | 518 | 136 | 53 | 42 | 24 | 106 |  | 55 | 78 | 13 |  |  |  | 11 |
 
 ## 11. Shodan-pinned hosts
 

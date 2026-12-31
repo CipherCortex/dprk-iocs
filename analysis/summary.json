@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-29",
- "rows": 14940,
+ "generated": "2026-12-31",
+ "rows": 14946,
  "leads": 1011,
  "types": {
   "wallet": 1246,
   "package": 1907,
   "ipv4": 1389,
   "host": 681,
-  "domain": 2162,
+  "domain": 2168,
   "url": 1164,
   "email": 1691,
   "sha256": 3098,
@@ -16,12 +16,12 @@
   "filename": 8
  },
  "clusters": {
-  "Contagious Interview": 7521,
+  "Contagious Interview": 7524,
   "DPRK (unspecified cluster)": 307,
   "DPRK laundering network": 146,
   "Lazarus Group": 1479,
   "TraderTraitor": 1011,
-  "UNC1069": 573,
+  "UNC1069": 576,
   "Andariel": 563,
   "AppleJeus": 192,
   "APT37": 256,
@@ -150,11 +150,11 @@
  "runs": 26,
  "free_infra": [
   [
-   "kro.kr (KR free DNS)",
+   "o-r.kr (KR free DNS)",
    23
   ],
   [
-   "o-r.kr (KR free DNS)",
+   "kro.kr (KR free DNS)",
    23
   ],
   [
@@ -170,11 +170,11 @@
    12
   ],
   [
-   "onrender.com",
+   "r-e.kr (KR free DNS)",
    9
   ],
   [
-   "r-e.kr (KR free DNS)",
+   "onrender.com",
    9
   ],
   [
@@ -280,11 +280,11 @@
   ],
   [
    "2026-12",
-   512
+   518
   ]
  ],
- "dated": 10252,
- "nonhost": 14259,
+ "dated": 10258,
+ "nonhost": 14265,
  "lag_median_days": 46,
  "tlds": [
   [
@@ -293,7 +293,7 @@
   ],
   [
    "xyz",
-   203
+   204
   ],
   [
    "org",
@@ -305,7 +305,7 @@
   ],
   [
    "us",
-   105
+   107
   ],
   [
    "online",
@@ -317,7 +317,7 @@
   ],
   [
    "net",
-   37
+   38
   ],
   [
    "work",
@@ -339,7 +339,7 @@
   ],
   [
    "zoom",
-   86
+   87
   ],
   [
    "cloud",
